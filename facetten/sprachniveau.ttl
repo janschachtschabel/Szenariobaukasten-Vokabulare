@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> a skos:ConceptScheme ;
   dct:title "Sprachniveau"@de ;
@@ -24,7 +24,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
   skos:definition "Anfänger"@de ;
   skos:definition "Beginner"@en ;
-  fmt:rang 0 .
+  sbk:rang 0 .
 
 <https://w3id.org/szenariobaukasten/vocab/sprachniveau/a2> a skos:Concept ;
   skos:prefLabel "A2"@de ;
@@ -34,7 +34,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
   skos:definition "Grundlegende Kenntnisse"@de ;
   skos:definition "Basic knowledge"@en ;
-  fmt:rang 1 .
+  sbk:rang 1 .
 
 <https://w3id.org/szenariobaukasten/vocab/sprachniveau/b1> a skos:Concept ;
   skos:prefLabel "B1"@de ;
@@ -44,7 +44,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
   skos:definition "Fortgeschrittene Sprachverwendung"@de ;
   skos:definition "Advanced language use"@en ;
-  fmt:rang 2 .
+  sbk:rang 2 .
 
 <https://w3id.org/szenariobaukasten/vocab/sprachniveau/b2> a skos:Concept ;
   skos:prefLabel "B2"@de ;
@@ -54,7 +54,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
   skos:definition "Selbstständige Sprachverwendung"@de ;
   skos:definition "Independent language use"@en ;
-  fmt:rang 3 .
+  sbk:rang 3 .
 
 <https://w3id.org/szenariobaukasten/vocab/sprachniveau/c1> a skos:Concept ;
   skos:prefLabel "C1"@de ;
@@ -64,7 +64,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
   skos:definition "Fachkundige Sprachkenntnisse"@de ;
   skos:definition "Proficient language skills"@en ;
-  fmt:rang 4 .
+  sbk:rang 4 .
 
 <https://w3id.org/szenariobaukasten/vocab/sprachniveau/c2> a skos:Concept ;
   skos:prefLabel "C2"@de ;
@@ -74,5 +74,5 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
   skos:definition "Annähernd muttersprachliche Kenntnisse"@de ;
   skos:definition "Near-native skills"@en ;
-  fmt:rang 5 .
+  sbk:rang 5 .
 

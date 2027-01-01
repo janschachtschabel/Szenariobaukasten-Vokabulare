@@ -3,13 +3,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/solution_path/> a skos:ConceptScheme ;
   dct:title "Vorgabe des Bearbeitungswegs"@de ;
   dct:title "Specification of the solution path"@en ;
-  dct:description "Vokabular „Vorgabe des Bearbeitungswegs“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Specification of the solution path” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Vorgabe des Bearbeitungswegs“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Specification of the solution path” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/solution_path/" ;

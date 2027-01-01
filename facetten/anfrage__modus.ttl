@@ -3,13 +3,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> a skos:ConceptScheme ;
   dct:title "Planungsmodus"@de ;
   dct:title "Planning mode"@en ;
-  dct:description "Vokabular „Planungsmodus“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Planning mode” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Planungsmodus“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Planning mode” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anfrage__modus/" ;

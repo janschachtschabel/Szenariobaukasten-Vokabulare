@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung"@de ;
@@ -214,13 +214,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung – Bezugsnorm"@de ;
   dct:title "Feedback & assessment – Reference norm"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Bezugsnorm“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Reference norm” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Feedback & Bewertung – Bezugsnorm“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Feedback & assessment – Reference norm” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
@@ -263,13 +263,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung – Ebene"@de ;
   dct:title "Feedback & assessment – Level"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Ebene“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Level” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Feedback & Bewertung – Ebene“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Feedback & assessment – Level” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
@@ -304,13 +304,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung – Funktion"@de ;
   dct:title "Feedback & assessment – Function"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Funktion“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Function” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Feedback & Bewertung – Funktion“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Feedback & assessment – Function” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
@@ -348,13 +348,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung – Informationsgehalt"@de ;
   dct:title "Feedback & assessment – Information content"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Informationsgehalt“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Information content” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Feedback & Bewertung – Informationsgehalt“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Feedback & assessment – Information content” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
@@ -395,13 +395,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung – Quelle"@de ;
   dct:title "Feedback & assessment – Source"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Quelle“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Source” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Feedback & Bewertung – Quelle“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Feedback & assessment – Source” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
@@ -443,13 +443,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback__zeitpunkt/> a skos:ConceptScheme ;
   dct:title "Feedback & Bewertung – Zeitpunkt"@de ;
   dct:title "Feedback & assessment – Timing"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Zeitpunkt“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Timing” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Feedback & Bewertung – Zeitpunkt“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Feedback & assessment – Timing” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;

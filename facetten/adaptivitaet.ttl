@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> a skos:ConceptScheme ;
   dct:title "Adaptivität"@de ;
@@ -120,13 +120,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> a skos:ConceptScheme ;
   dct:title "Adaptivität – Differenzierung"@de ;
   dct:title "Adaptivity – Differentiation"@en ;
-  dct:description "Vokabular „Adaptivität – Differenzierung“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Adaptivity – Differentiation” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Adaptivität – Differenzierung“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Adaptivity – Differentiation” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/adaptivitaet/" ;
@@ -167,13 +167,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> a skos:ConceptScheme ;
   dct:title "Adaptivität – Angepasst wird"@de ;
   dct:title "Adaptivity – What is adapted"@en ;
-  dct:description "Vokabular „Adaptivität – Angepasst wird“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Adaptivity – What is adapted” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Adaptivität – Angepasst wird“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Adaptivity – What is adapted” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/adaptivitaet/" ;
@@ -223,13 +223,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__zugang/> a skos:ConceptScheme ;
   dct:title "Adaptivität – Zugangsoptionen"@de ;
   dct:title "Adaptivity – Access options"@en ;
-  dct:description "Vokabular „Adaptivität – Zugangsoptionen“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Adaptivity – Access options” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Adaptivität – Zugangsoptionen“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Adaptivity – Access options” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/adaptivitaet/" ;

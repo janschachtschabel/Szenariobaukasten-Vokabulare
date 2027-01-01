@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/> a skos:ConceptScheme ;
   dct:title "Lernzustand"@de ;
@@ -29,7 +29,7 @@
   skos:notation "fehlvorstellungen-sichtbar" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> a skos:Concept ;
   skos:prefLabel "Problem erschlossen"@de ;
@@ -37,7 +37,7 @@
   skos:notation "problem-erschlossen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> a skos:Concept ;
   skos:prefLabel "Eigene Lösungsversuche liegen vor"@de ;
@@ -45,7 +45,7 @@
   skos:notation "loesungsversuche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> a skos:Concept ;
   skos:prefLabel "Erstwissen erworben, ungesichert"@de ;
@@ -53,7 +53,7 @@
   skos:notation "erstwissen-ungesichert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> a skos:Concept ;
   skos:prefLabel "Konzept verstanden und gesichert"@de ;
@@ -61,7 +61,7 @@
   skos:notation "konzept-gesichert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig> a skos:Concept ;
   skos:prefLabel "Prozedur geläufig"@de ;
@@ -69,7 +69,7 @@
   skos:notation "prozedur-gelaeufig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/leistung-trainiert> a skos:Concept ;
   skos:prefLabel "Körperliche Leistungsfähigkeit trainiert"@de ;
@@ -77,7 +77,7 @@
   skos:notation "leistung-trainiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> a skos:Concept ;
   skos:prefLabel "Wissen konsolidiert"@de ;
@@ -87,7 +87,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
   skos:definition "Durch Abruf oder Übung gefestigt; verteilte Wiederholung verlängert das Behalten"@de ;
   skos:definition "Reinforced through retrieval or practice; spaced repetition prolongs retention"@en ;
-  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+  sbk:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> a skos:Concept ;
   skos:prefLabel "Transfer gezeigt / Produkt erstellt"@de ;

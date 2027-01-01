@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/reichweite/> a skos:ConceptScheme ;
   dct:title "Reichweite"@de ;
@@ -24,7 +24,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Sekunden bis Minuten"@de ;
   skos:definition "Seconds to minutes"@en ;
-  fmt:rang 1 .
+  sbk:rang 1 .
 
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r2> a skos:Concept ;
   skos:prefLabel "Szenario"@de ;
@@ -36,7 +36,7 @@
   skos:definition "Minutes to one lesson"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/41> ;
   skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/42> ;
-  fmt:rang 2 .
+  sbk:rang 2 .
 
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r3> a skos:Concept ;
   skos:prefLabel "Ensemble / Reihe"@de ;
@@ -48,7 +48,7 @@
   skos:definition "Lessons to weeks"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/43> ;
   skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/42> ;
-  fmt:rang 3 .
+  sbk:rang 3 .
 
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r4> a skos:Concept ;
   skos:prefLabel "Modul / Kurs"@de ;
@@ -59,7 +59,7 @@
   skos:definition "Halbjahr bis Jahr"@de ;
   skos:definition "Half year to year"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/44> ;
-  fmt:rang 4 .
+  sbk:rang 4 .
 
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r5> a skos:Concept ;
   skos:prefLabel "Curriculum"@de ;
@@ -69,5 +69,5 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Bildungsgang"@de ;
   skos:definition "Course of education"@en ;
-  fmt:rang 5 .
+  sbk:rang 5 .
 

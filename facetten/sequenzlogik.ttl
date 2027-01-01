@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> a skos:ConceptScheme ;
   dct:title "Sequenzlogik"@de ;
@@ -91,13 +91,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__blockung/> a skos:ConceptScheme ;
   dct:title "Sequenzlogik – Blockung"@de ;
   dct:title "Sequence logic – Blocking"@en ;
-  dct:description "Vokabular „Sequenzlogik – Blockung“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Sequence logic – Blocking” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Sequenzlogik – Blockung“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Sequence logic – Blocking” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;
@@ -126,13 +126,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__reihenfolge/> a skos:ConceptScheme ;
   dct:title "Sequenzlogik – Reihenfolge"@de ;
   dct:title "Sequence logic – Order"@en ;
-  dct:description "Vokabular „Sequenzlogik – Reihenfolge“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Sequence logic – Order” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Sequenzlogik – Reihenfolge“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Sequence logic – Order” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;
@@ -160,13 +160,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__verteilung/> a skos:ConceptScheme ;
   dct:title "Sequenzlogik – Verteilung"@de ;
   dct:title "Sequence logic – Spacing"@en ;
-  dct:description "Vokabular „Sequenzlogik – Verteilung“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Sequence logic – Spacing” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Sequenzlogik – Verteilung“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Sequence logic – Spacing” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;

@@ -3,13 +3,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> a skos:ConceptScheme ;
   dct:title "Was die Lernenden noch nicht können"@de ;
   dct:title "What the learners cannot do yet"@en ;
-  dct:description "Vokabular „Was die Lernenden noch nicht können“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “What the learners cannot do yet” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Was die Lernenden noch nicht können“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “What the learners cannot do yet” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/" ;

@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/anleitung/> a skos:ConceptScheme ;
   dct:title "Anleitungsgrad"@de ;
@@ -25,7 +25,7 @@
   skos:definition "Vollständige Information und Modellierung vor oder während der Bearbeitung"@de ;
   skos:definition "Complete information and modeling before or during the task"@en ;
   skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/31> ;
-  fmt:rang 2 .
+  sbk:rang 2 .
 
 <https://w3id.org/szenariobaukasten/vocab/anleitung/geleitet> a skos:Concept ;
   skos:prefLabel "geleitet-entdeckend"@de ;
@@ -36,7 +36,7 @@
   skos:definition "Eigene Erarbeitung mit Hinweisen, Strukturhilfen oder Rückmeldung"@de ;
   skos:definition "Independent work with hints, structural aids or feedback"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/14-1> ;
-  fmt:rang 1 .
+  sbk:rang 1 .
 
 <https://w3id.org/szenariobaukasten/vocab/anleitung/offen> a skos:Concept ;
   skos:prefLabel "offen-entdeckend"@de ;
@@ -47,5 +47,5 @@
   skos:definition "Eigene Erarbeitung ohne inhaltliche Hilfen"@de ;
   skos:definition "Independent work without content-related support"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/14-2> ;
-  fmt:rang 0 .
+  sbk:rang 0 .
 

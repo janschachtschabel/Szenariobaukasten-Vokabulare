@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> a skos:ConceptScheme ;
   dct:title "Agentenrolle"@de ;
@@ -131,13 +131,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> a skos:ConceptScheme ;
   dct:title "Agentenrolle – KI/System"@de ;
   dct:title "Agent role – AI/system"@en ;
-  dct:description "Vokabular „Agentenrolle – KI/System“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Agent role – AI/system” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Agentenrolle – KI/System“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Agent role – AI/system” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/agentenrolle/" ;
@@ -215,13 +215,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> a skos:ConceptScheme ;
   dct:title "Agentenrolle – Lehrkraft"@de ;
   dct:title "Agent role – Teacher"@en ;
-  dct:description "Vokabular „Agentenrolle – Lehrkraft“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Agent role – Teacher” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Agentenrolle – Lehrkraft“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Agent role – Teacher” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/agentenrolle/" ;

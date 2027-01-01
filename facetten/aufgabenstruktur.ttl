@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> a skos:ConceptScheme ;
   dct:title "Aufgabenstruktur"@de ;
@@ -166,13 +166,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> a skos:ConceptScheme ;
   dct:title "Aufgabenstruktur – Anforderungsbereich"@de ;
   dct:title "Task structure – Requirement level"@en ;
-  dct:description "Vokabular „Aufgabenstruktur – Anforderungsbereich“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Task structure – Requirement level” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Anforderungsbereich“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Task structure – Requirement level” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
@@ -213,13 +213,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> a skos:ConceptScheme ;
   dct:title "Aufgabenstruktur – Kontext"@de ;
   dct:title "Task structure – Context"@en ;
-  dct:description "Vokabular „Aufgabenstruktur – Kontext“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Task structure – Context” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Kontext“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Task structure – Context” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
@@ -261,13 +261,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__problemstruktur/> a skos:ConceptScheme ;
   dct:title "Aufgabenstruktur – Problemstruktur"@de ;
   dct:title "Task structure – Problem structure"@en ;
-  dct:description "Vokabular „Aufgabenstruktur – Problemstruktur“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Task structure – Problem structure” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Problemstruktur“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Task structure – Problem structure” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
@@ -295,13 +295,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> a skos:ConceptScheme ;
   dct:title "Aufgabenstruktur – Zielart"@de ;
   dct:title "Task structure – Goal type"@en ;
-  dct:description "Vokabular „Aufgabenstruktur – Zielart“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Task structure – Goal type” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Zielart“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Task structure – Goal type” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;

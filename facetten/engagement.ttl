@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/engagement/> a skos:ConceptScheme ;
   dct:title "Engagementmodus"@de ;
@@ -24,7 +24,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
   skos:definition "Aufnehmen ohne weitere sichtbare Handlung (zuhören, lesen, zusehen)"@de ;
   skos:definition "Taking in without any further visible action (listening, reading, watching)"@en ;
-  fmt:rang 0 .
+  sbk:rang 0 .
 
 <https://w3id.org/szenariobaukasten/vocab/engagement/aktiv> a skos:Concept ;
   skos:prefLabel "aktiv"@de ;
@@ -34,7 +34,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
   skos:definition "Material handhaben, ohne Neues zu erzeugen (markieren, abschreiben, wiederholen, auswählen)"@de ;
   skos:definition "Handling material without generating anything new (highlighting, copying, repeating, selecting)"@en ;
-  fmt:rang 1 .
+  sbk:rang 1 .
 
 <https://w3id.org/szenariobaukasten/vocab/engagement/konstruktiv> a skos:Concept ;
   skos:prefLabel "konstruktiv"@de ;
@@ -44,7 +44,7 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
   skos:definition "Äußerungen erzeugen, die über das Material hinausgehen (erklären, begründen, vergleichen, Fragen stellen)"@de ;
   skos:definition "Generating utterances that go beyond the material (explaining, justifying, comparing, asking questions)"@en ;
-  fmt:rang 2 .
+  sbk:rang 2 .
 
 <https://w3id.org/szenariobaukasten/vocab/engagement/interaktiv> a skos:Concept ;
   skos:prefLabel "interaktiv"@de ;
@@ -54,5 +54,5 @@
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
   skos:definition "Im Dialog wechselseitig konstruktiv aufeinander aufbauen"@de ;
   skos:definition "Building on each other constructively and reciprocally in dialogue"@en ;
-  fmt:rang 3 .
+  sbk:rang 3 .
 

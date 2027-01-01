@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> a skos:ConceptScheme ;
   dct:title "Komplexität des Inhalts"@de ;
@@ -22,7 +22,7 @@
   skos:notation "gering" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
-  fmt:rang 0 .
+  sbk:rang 0 .
 
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/mittel> a skos:Concept ;
   skos:prefLabel "mittel"@de ;
@@ -30,7 +30,7 @@
   skos:notation "mittel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
-  fmt:rang 1 .
+  sbk:rang 1 .
 
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/hoch> a skos:Concept ;
   skos:prefLabel "hoch"@de ;
@@ -38,5 +38,5 @@
   skos:notation "hoch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
-  fmt:rang 2 .
+  sbk:rang 2 .
 

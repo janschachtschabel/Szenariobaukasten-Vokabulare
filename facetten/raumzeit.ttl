@@ -3,7 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/raumzeit/> a skos:ConceptScheme ;
   dct:title "Raum-Zeit-Modus"@de ;
@@ -75,13 +75,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/raumzeit__ort/> a skos:ConceptScheme ;
   dct:title "Raum-Zeit-Modus – Ort"@de ;
   dct:title "Space-time mode – Place"@en ;
-  dct:description "Vokabular „Raum-Zeit-Modus – Ort“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Space-time mode – Place” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Raum-Zeit-Modus – Ort“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Space-time mode – Place” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/raumzeit/" ;
@@ -113,13 +113,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
-@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/raumzeit__zeit/> a skos:ConceptScheme ;
   dct:title "Raum-Zeit-Modus – Zeit"@de ;
   dct:title "Space-time mode – Time"@en ;
-  dct:description "Vokabular „Raum-Zeit-Modus – Zeit“ der Facettierten Methodentaxonomie."@de ;
-  dct:description "Vocabulary “Space-time mode – Time” of the Faceted Method Taxonomy."@en ;
+  dct:description "Vokabular „Raum-Zeit-Modus – Zeit“ des Szenariobaukastens."@de ;
+  dct:description "Vocabulary “Space-time mode – Time” of the Szenariobaukasten."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/raumzeit/" ;

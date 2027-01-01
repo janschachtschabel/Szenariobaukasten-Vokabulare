@@ -2179,8 +2179,8 @@
   skos:altLabel "Unguided web search"@en ;
   skos:altLabel "Freies Googeln"@de ;
   skos:altLabel "Googling freely"@en ;
-  skos:definition "Lernende recherchieren ohne vorgegebene Quellen, Kriterien oder Leitfragen frei im Internet – typisches Beispiel der FMT-Gefahrenzone (offen & passiv/oberflächlich)."@de ;
-  skos:definition "Learners search the internet freely without predefined sources, criteria or guiding questions – a typical example of the FMT danger zone (open & passive/superficial)."@en ;
+  skos:definition "Lernende recherchieren ohne vorgegebene Quellen, Kriterien oder Leitfragen frei im Internet – typisches Beispiel der Gefahrenzone (offen & passiv/oberflächlich)."@de ;
+  skos:definition "Learners search the internet freely without predefined sources, criteria or guiding questions – a typical example of the danger zone (open & passive/superficial)."@en ;
   skos:notation "freie-internetrecherche" ;
   skos:broadMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/15> ;
   skos:relatedMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/90a082d8-ee5f-4b33-bd5c-f1738262c47d> ;
