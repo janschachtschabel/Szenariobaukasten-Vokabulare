@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/vor-ort> a skos:Concept ;
   skos:prefLabel "alle am gleichen Ort"@de ;
   skos:prefLabel "everyone in the same place"@en ;
-  skos:notation "vor-ort" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/online-gleichzeitig> a skos:Concept ;
   skos:prefLabel "online zur gleichen Zeit"@de ;
   skos:prefLabel "online at the same time"@en ;
-  skos:notation "online-gleichzeitig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/zeitversetzt> a skos:Concept ;
   skos:prefLabel "jede Person zu ihrer Zeit"@de ;
   skos:prefLabel "each person at their own time"@en ;
-  skos:notation "zeitversetzt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> .

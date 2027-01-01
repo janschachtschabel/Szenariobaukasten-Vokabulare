@@ -27,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/spielbasiert> a skos:Concept ;
   skos:prefLabel "Spielbasiert"@de ;
   skos:prefLabel "Play-based"@en ;
-  skos:notation "spielbasiert" ;
   skos:definition "Kinder lernen im Spiel: Sie wählen frei, erproben Rollen, Regeln und Materialien und bauen dabei Wissen und Fähigkeiten auf. Die Fachkraft gestaltet die Umgebung und begleitet das Spiel. Kennzeichen: freiwillige Beteiligung der Kinder; vorbereitete Spielumgebung; Fachkraft beobachtet, begleitet und erweitert."@de ;
   skos:definition "Children learn through play: they choose freely, try out roles, rules and materials, and build knowledge and skills in the process. The educator designs the environment and accompanies the play. Characteristics: voluntary participation of the children; prepared play environment; educator observes, accompanies and extends."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/freispiel-primar> ;
@@ -40,7 +39,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/situationsorientiert> a skos:Concept ;
   skos:prefLabel "Situationsorientiert"@de ;
   skos:prefLabel "Situation-oriented"@en ;
-  skos:notation "situationsorientiert" ;
   skos:definition "Ausgangspunkt sind Situationen aus dem Leben der Kinder. Gemeinsam wird daraus ein Vorhaben, das an die Erfahrungen der Kinder anknüpft und sie im Alltag handlungsfähig macht. Kennzeichen: Thema aus der Lebenswelt der Kinder; Initiative und Mitbestimmung der Kinder; Vorhaben statt Lehrgang."@de ;
   skos:definition "The starting point is situations from the children's lives. Together, these become a project that builds on the children's experiences and enables them to act in everyday life. Characteristics: topic from the children's lifeworld; children's initiative and participation; project instead of a structured course."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/exkursion> ;
@@ -52,7 +50,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/selbstbildungsorientiert> a skos:Concept ;
   skos:prefLabel "Selbstbildungsorientiert"@de ;
   skos:prefLabel "Self-education-oriented"@en ;
-  skos:notation "selbstbildungsorientiert" ;
   skos:definition "Kinder bilden sich vor allem selbst, indem sie ihre Welt erkunden. Die Fachkraft beobachtet, deutet das Beobachtete und antwortet mit Anregungen und Material. Kennzeichen: Kreislauf Beobachten, Deuten, Antworten; Interessen des Kindes als Ausgangspunkt; Dokumentation der Lernwege."@de ;
   skos:definition "Children educate themselves primarily by exploring their world. The educator observes, interprets what is observed and responds with suggestions and materials. Characteristics: cycle of observing, interpreting, responding; the child's interests as the starting point; documentation of learning paths."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/beobachtungsbogen> ;
@@ -63,7 +60,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/sinnlich-aesthetisch> a skos:Concept ;
   skos:prefLabel "Sinnlich-ästhetisch"@de ;
   skos:prefLabel "Sensory-aesthetic"@en ;
-  skos:notation "sinnlich-aesthetisch" ;
   skos:definition "Lernen beginnt mit genauem Wahrnehmen mit allen Sinnen. Aus der Wahrnehmung entstehen eigene Gestaltungen, die ausgestellt und besprochen werden. Kennzeichen: Wahrnehmen als eigener Schritt; eigene Gestaltung statt Nachmachen; Austausch über die Werke."@de ;
   skos:definition "Learning begins with careful perception using all the senses. Perception gives rise to the learners' own creations, which are exhibited and discussed. Characteristics: perceiving as a separate step; own creation instead of copying; exchange about the works."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/aesthetische-forschung> ;
@@ -75,7 +71,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/handlungsorientiert-werkstueck> a skos:Concept ;
   skos:prefLabel "Handlungsorientiert (Werkstück)"@de ;
   skos:prefLabel "Action-oriented (workpiece)"@en ;
-  skos:notation "handlungsorientiert-werkstueck" ;
   skos:definition "Lernende planen, bauen und prüfen ein eigenes Werkstück. Das Produkt steuert den Lernweg; Fehler beim Bauen werden zum Anlass für die nächste Verbesserung. Kennzeichen: vereinbartes, greifbares Produkt als Ziel; Planen, Herstellen, Prüfen, Verbessern; Werkzeug- und Materialerfahrung."@de ;
   skos:definition "Learners plan, build and test their own workpiece. The product steers the learning path; mistakes in building become the occasion for the next improvement. Characteristics: agreed, tangible product as the goal; planning, making, testing, improving; experience with tools and materials."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/makerspace-tueftelwerkstatt> ;
@@ -88,7 +83,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/entdeckend> a skos:Concept ;
   skos:prefLabel "Entdeckend"@de ;
   skos:prefLabel "Discovery-based"@en ;
-  skos:notation "entdeckend" ;
   skos:definition "Lernende erschließen Zusammenhänge selbst, statt sie fertig zu erhalten. Die Lehrkraft stellt eine Ausgangssituation bereit und gibt Rückmeldung und Hilfen. Kennzeichen: Erkunden vor dem Erklären; Vermutungen äußern und prüfen; Rückmeldung und gestufte Hilfen."@de ;
   skos:definition "Learners work out relationships themselves instead of receiving them ready-made. The teacher provides an initial situation and gives feedback and support. Characteristics: exploring before explaining; stating and testing conjectures; feedback and graduated support."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lernwerkstatt> ;
@@ -100,7 +94,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/forschend> a skos:Concept ;
   skos:prefLabel "Forschend"@de ;
   skos:prefLabel "Inquiry-based"@en ;
-  skos:notation "forschend" ;
   skos:definition "Lernende gehen einer Frage nach wie Forschende: Sie vermuten, planen eine Untersuchung, erheben Daten, werten aus und berichten. Die Lehrkraft leitet das Untersuchen an. Kennzeichen: eigene oder gemeinsame Fragestellung; Untersuchung planen und durchführen; Ergebnis begründen und darstellen."@de ;
   skos:definition "Learners pursue a question like researchers: they form hypotheses, plan an investigation, collect data, analyze it and report. The teacher guides the investigation. Characteristics: own or shared research question; planning and conducting an investigation; justifying and presenting the result."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/experiment> ;
@@ -112,7 +105,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/projektorientiert> a skos:Concept ;
   skos:prefLabel "Projektorientiert"@de ;
   skos:prefLabel "Project-based"@en ;
-  skos:notation "projektorientiert" ;
   skos:definition "Eine Gruppe bearbeitet ein Vorhaben über längere Zeit von der Idee bis zum Ergebnis. Planung, Arbeitsteilung und Präsentation gehören zum Lernen dazu. Kennzeichen: gemeinsames Vorhaben mit Ergebnis; Lernende planen mit; Präsentation und Rückschau am Ende."@de ;
   skos:definition "A group works on a project over an extended period, from the idea to the outcome. Planning, division of labor and presentation are part of the learning. Characteristics: shared project with an outcome; learners share in the planning; presentation and review at the end."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/projektlernen> ;
@@ -123,7 +115,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/problemorientiert> a skos:Concept ;
   skos:prefLabel "Problemorientiert"@de ;
   skos:prefLabel "Problem-based"@en ;
-  skos:notation "problemorientiert" ;
   skos:definition "Ein offenes, bedeutsames Problem steht am Anfang. Lernende klären, was sie wissen und was ihnen fehlt, erarbeiten das Fehlende und lösen damit das Problem. Kennzeichen: Problem vor der Instruktion; Lernfragen aus dem Problem ableiten; Rückbezug auf das Ausgangsproblem."@de ;
   skos:definition "An open, meaningful problem comes first. Learners clarify what they know and what they are missing, work out what is missing and use it to solve the problem. Characteristics: problem before instruction; deriving learning questions from the problem; returning to the initial problem."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/pbl-siebensprung> ;
@@ -134,7 +125,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/fallbasiert> a skos:Concept ;
   skos:prefLabel "Fallbasiert"@de ;
   skos:prefLabel "Case-based"@en ;
-  skos:notation "fallbasiert" ;
   skos:definition "Lernende arbeiten an einem realistischen Fall, der eine Entscheidung oder Diagnose verlangt. Sie analysieren den Fall, wägen Lösungen ab und begründen ihre Wahl. Kennzeichen: realer oder realistischer Fall; Entscheidung oder Diagnose als Ziel; Abwägen und Begründen."@de ;
   skos:definition "Learners work on a realistic case that requires a decision or diagnosis. They analyze the case, weigh solutions and justify their choice. Characteristics: real or realistic case; decision or diagnosis as the goal; weighing and justifying."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/fallstudie> ;
@@ -147,7 +137,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/genetisch> a skos:Concept ;
   skos:prefLabel "Genetisch"@de ;
   skos:prefLabel "Genetic"@en ;
-  skos:notation "genetisch" ;
   skos:definition "Wissen wird so entwickelt, wie es entstanden ist: Ausgehend von einer ursprünglichen Frage vollziehen Lernende den Weg zur Erkenntnis im Gespräch nach. Kennzeichen: Ausgangsfrage aus der Entstehung des Wissens; Erkenntnis im Gespräch entwickeln; Begriff am Ende, nicht am Anfang."@de ;
   skos:definition "Knowledge is developed the way it originated: starting from an original question, learners retrace the path to insight through discussion. Characteristics: initial question drawn from the origin of the knowledge; developing insight through discussion; concept at the end, not at the beginning."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lehrkunst> ;
@@ -160,7 +149,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/kooperativ> a skos:Concept ;
   skos:prefLabel "Kooperativ"@de ;
   skos:prefLabel "Cooperative"@en ;
-  skos:notation "kooperativ" ;
   skos:definition "Lernende arbeiten in strukturierten Gruppen auf ein gemeinsames Ziel hin. Jede Person ist für den eigenen Beitrag und für das Lernen der Gruppe verantwortlich. Kennzeichen: gegenseitige Abhängigkeit in der Gruppe; individuelle Verantwortung; festgelegte Rollen und Schritte."@de ;
   skos:definition "Learners work in structured groups toward a common goal. Each person is responsible for their own contribution and for the group's learning. Characteristics: mutual interdependence within the group; individual accountability; defined roles and steps."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/placemat> ;
@@ -173,7 +161,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/kollaborativ> a skos:Concept ;
   skos:prefLabel "Kollaborativ"@de ;
   skos:prefLabel "Collaborative"@en ;
-  skos:notation "kollaborativ" ;
   skos:definition "Lernende erarbeiten gemeinsam ein Produkt, das keiner allein hätte erstellen können. Anders als beim kooperativen Lernen wird die Arbeit weniger aufgeteilt, sondern zusammen ausgehandelt. Kennzeichen: ein gemeinsames Produkt; Aushandeln statt Aufteilen; geteilte Verantwortung für das Ergebnis."@de ;
   skos:definition "Learners jointly create a product that none of them could have created alone. Unlike in cooperative learning, the work is not so much divided up as negotiated together. Characteristics: one shared product; negotiating instead of dividing up; shared responsibility for the outcome."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/kooperatives-lernen> ;
@@ -184,7 +171,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/peer-gestuetzt> a skos:Concept ;
   skos:prefLabel "Peer-gestützt"@de ;
   skos:prefLabel "Peer-supported"@en ;
-  skos:notation "peer-gestuetzt" ;
   skos:definition "Lernende unterstützen sich gegenseitig: Sie geben Rückmeldung zu Entwürfen, erklären einander oder üben zu zweit. Die Lehrkraft gibt dafür Kriterien und Abläufe vor. Kennzeichen: Rückmeldung unter Lernenden nach Kriterien; gegenseitig erklären oder zu zweit üben; Überarbeiten nach der Rückmeldung."@de ;
   skos:definition "Learners support each other: they give feedback on drafts, explain things to each other or practice in pairs. The teacher provides criteria and procedures for this. Characteristics: feedback among learners based on criteria; explaining to each other or practicing in pairs; revising after the feedback."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/schreibkonferenz> ;
@@ -197,7 +183,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/lernen-durch-lehren> a skos:Concept ;
   skos:prefLabel "Lernen durch Lehren"@de ;
   skos:prefLabel "Learning by teaching"@en ;
-  skos:notation "lernen-durch-lehren" ;
   skos:definition "Lernende übernehmen die Rolle der Lehrenden: Sie erarbeiten einen Teil des Stoffs und vermitteln ihn anderen. Das Erklären vertieft das eigene Verständnis. Kennzeichen: Expertenrolle für einen Teilbereich; Vorbereitung auf das Erklären; Vermitteln an Mitlernende."@de ;
   skos:definition "Learners take on the role of teachers: they work out part of the content and teach it to others. Explaining deepens their own understanding. Characteristics: expert role for a sub-area; preparation for explaining; teaching fellow learners."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lernen-durch-lehren> ;
@@ -210,7 +195,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/individualisiert> a skos:Concept ;
   skos:prefLabel "Individualisiert"@de ;
   skos:prefLabel "Individualized"@en ;
-  skos:notation "individualisiert" ;
   skos:definition "Jede lernende Person arbeitet an eigenen Zielen in eigenem Tempo. Lernstand, Plan und Rückmeldung werden für die einzelne Person geführt. Kennzeichen: Lernstand als Ausgangspunkt; eigener Plan und eigenes Tempo; regelmäßige Rückmeldung zum Fortschritt."@de ;
   skos:definition "Each learner works on their own goals at their own pace. Learning level, plan and feedback are kept for each individual. Characteristics: learning level as the starting point; individual plan and own pace; regular feedback on progress."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lernbuero> ;
@@ -223,7 +207,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/reflexiv> a skos:Concept ;
   skos:prefLabel "Reflexiv"@de ;
   skos:prefLabel "Reflective"@en ;
-  skos:notation "reflexiv" ;
   skos:definition "Lernende denken regelmäßig über ihr eigenes Lernen nach: was sie gelernt haben, wie sie vorgegangen sind und was sie als Nächstes tun. Kennzeichen: feste Zeiten für Rückschau; eigene Lernwege dokumentieren; nächste Schritte selbst planen."@de ;
   skos:definition "Learners regularly reflect on their own learning: what they have learned, how they went about it and what they will do next. Characteristics: fixed times for review; documenting their own learning paths; planning next steps themselves."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lernportfolio> ;
@@ -235,7 +218,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/arbeitsprozessorientiert> a skos:Concept ;
   skos:prefLabel "Arbeitsprozessorientiert"@de ;
   skos:prefLabel "Work-process-oriented"@en ;
-  skos:notation "arbeitsprozessorientiert" ;
   skos:definition "Ausgangspunkt sind reale Arbeits- und Geschäftsprozesse des Berufs. Lernende bearbeiten daraus Aufträge und durchlaufen die vollständige Handlung: informieren, planen, entscheiden, ausführen, kontrollieren, bewerten. Kennzeichen: Auftrag aus einem realen Arbeitsprozess; vollständige Handlung; Selbstkontrolle und Bewertung."@de ;
   skos:definition "The starting point is real work and business processes of the occupation. From these, learners work on assignments and go through the complete action cycle: informing, planning, deciding, executing, checking, evaluating. Characteristics: assignment from a real work process; complete action cycle; self-checking and evaluation."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/vollstaendige-handlung> ;
@@ -246,7 +228,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/arbeitsplatzbezogen> a skos:Concept ;
   skos:prefLabel "Arbeitsplatzbezogen"@de ;
   skos:prefLabel "Workplace-based"@en ;
-  skos:notation "arbeitsplatzbezogen" ;
   skos:definition "Lernen findet am oder nahe am Arbeitsplatz statt. Eine erfahrene Person macht vor, Lernende machen nach und übernehmen schrittweise mehr Verantwortung. Kennzeichen: Vormachen und Nachmachen; schrittweise Übergabe der Verantwortung; echte Arbeitsaufgaben."@de ;
   skos:definition "Learning takes place at or near the workplace. An experienced person demonstrates, learners imitate and gradually take on more responsibility. Characteristics: demonstrating and imitating; gradual handover of responsibility; real work tasks."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/cognitive-apprenticeship> ;
@@ -259,7 +240,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/simulationsbasiert> a skos:Concept ;
   skos:prefLabel "Simulationsbasiert"@de ;
   skos:prefLabel "Simulation-based"@en ;
-  skos:notation "simulationsbasiert" ;
   skos:definition "Lernende handeln in einer nachgebildeten Situation, etwa einem Planspiel oder einer Software. Fehler haben keine echten Folgen und werden in der Auswertung genutzt. Kennzeichen: realitätsnahe, geschützte Situation; Handeln mit Folgen im Modell; Auswertung nach dem Durchlauf."@de ;
   skos:definition "Learners act in a simulated situation, such as a simulation game or software. Mistakes have no real consequences and are used in the debriefing. Characteristics: realistic, protected situation; acting with consequences within the model; debriefing after the run."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/planspiel-simulation-computer> ;
@@ -270,7 +250,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/service-learning> a skos:Concept ;
   skos:prefLabel "Service Learning"@de ;
   skos:prefLabel "Service learning"@en ;
-  skos:notation "service-learning" ;
   skos:definition "Lernende verbinden fachliches Lernen mit einem Engagement für die Gemeinschaft. Ihr Ergebnis wird für andere sichtbar und nützlich. Kennzeichen: Einsatz für einen realen Bedarf; Verknüpfung mit fachlichem Lernen; Reflexion des Engagements."@de ;
   skos:definition "Learners combine subject learning with engagement for the community. Their outcome becomes visible and useful to others. Characteristics: commitment to a real need; link with subject learning; reflection on the engagement."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/service-learning> ;
@@ -281,7 +260,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/selbstgesteuert> a skos:Concept ;
   skos:prefLabel "Selbstgesteuert"@de ;
   skos:prefLabel "Self-directed"@en ;
-  skos:notation "selbstgesteuert" ;
   skos:definition "Lernende bestimmen Ziele, Wege und Zeitpunkte ihres Lernens weitgehend selbst und überprüfen ihren Fortschritt. Begleitung gibt es auf Anfrage. Kennzeichen: eigene Lernziele; eigene Wahl der Wege und Mittel; Selbstkontrolle des Fortschritts."@de ;
   skos:definition "Learners largely determine the goals, paths and timing of their learning themselves and check their own progress. Support is available on request. Characteristics: own learning goals; own choice of paths and means; self-monitoring of progress."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lernvertrag> ;
@@ -292,7 +270,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/selbstorganisiert> a skos:Concept ;
   skos:prefLabel "Selbstorganisiert"@de ;
   skos:prefLabel "Self-organized"@en ;
-  skos:notation "selbstorganisiert" ;
   skos:definition "Ein Team organisiert seine Arbeit selbst in kurzen Zyklen mit Planung, Umsetzung und Rückschau. Die Lehrperson setzt den Rahmen und berät. Kennzeichen: kurze Arbeitszyklen; Team plant und verteilt Aufgaben; regelmäßige Rückschau."@de ;
   skos:definition "A team organizes its own work in short cycles with planning, implementation and review. The teacher sets the framework and advises. Characteristics: short work cycles; the team plans and distributes tasks; regular review."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/eduscrum> ;
@@ -304,7 +281,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/transformativ> a skos:Concept ;
   skos:prefLabel "Transformativ"@de ;
   skos:prefLabel "Transformative"@en ;
-  skos:notation "transformativ" ;
   skos:definition "Lernende hinterfragen eigene Annahmen und Sichtweisen, etwa an einem Dilemma, und entwickeln daraus neue Haltungen und einen Plan für ihr Handeln. Kennzeichen: Irritation eigener Annahmen; kritische Reflexion im Austausch; Handlungsplan als Ergebnis."@de ;
   skos:definition "Learners question their own assumptions and perspectives, for example by means of a dilemma, and from this develop new attitudes and a plan for their actions. Characteristics: disruption of one's own assumptions; critical reflection in exchange with others; action plan as the outcome."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/dilemmadiskussion> ;
@@ -316,7 +292,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/biografieorientiert> a skos:Concept ;
   skos:prefLabel "Biografieorientiert"@de ;
   skos:prefLabel "Biography-oriented"@en ;
-  skos:notation "biografieorientiert" ;
   skos:definition "Die eigene Lebens- und Lerngeschichte wird zum Ausgangspunkt. Lernende verknüpfen neue Inhalte mit ihren Erfahrungen. Persönliche Angaben brauchen Schutz. Kennzeichen: eigene Erfahrungen als Material; Verknüpfung mit neuen Inhalten; Schutz persönlicher Daten."@de ;
   skos:definition "One's own life and learning history becomes the starting point. Learners connect new content with their experiences. Personal information needs protection. Characteristics: own experiences as material; connection with new content; protection of personal data."@en ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.biografieorientiert> ;
@@ -326,7 +301,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/erfahrungsorientiert> a skos:Concept ;
   skos:prefLabel "Erfahrungsorientiert"@de ;
   skos:prefLabel "Experiential"@en ;
-  skos:notation "erfahrungsorientiert" ;
   skos:definition "Lernen geht von einer konkreten Erfahrung aus, die reflektiert, verallgemeinert und in neuen Situationen erprobt wird. Kennzeichen: konkrete Erfahrung als Anfang; Reflexion und Verallgemeinerung; Erprobung in neuen Situationen."@de ;
   skos:definition "Learning starts from a concrete experience that is reflected upon, generalized and tested in new situations. Characteristics: concrete experience as the beginning; reflection and generalization; testing in new situations."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/supervision-gruppe> ;
@@ -338,7 +312,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/situiert> a skos:Concept ;
   skos:prefLabel "Situiert"@de ;
   skos:prefLabel "Situated"@en ;
-  skos:notation "situiert" ;
   skos:definition "Lernen findet in authentischen Zusammenhängen statt, in denen das Wissen später gebraucht wird. So bleibt es nicht träge, sondern anwendbar. Kennzeichen: authentischer Anwendungszusammenhang; mehrere Kontexte und Perspektiven; Austausch in einer Gemeinschaft."@de ;
   skos:definition "Learning takes place in authentic contexts in which the knowledge will later be needed. This keeps it from remaining inert and makes it applicable. Characteristics: authentic context of application; multiple contexts and perspectives; exchange within a community."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/projektlernen> ;
@@ -349,7 +322,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/adaptiv> a skos:Concept ;
   skos:prefLabel "Adaptiv"@de ;
   skos:prefLabel "Adaptive"@en ;
-  skos:notation "adaptiv" ;
   skos:definition "Ein System passt Aufgaben, Hilfen und Reihenfolge laufend an den Lernstand an. Lernende üben, bis ein Ziel erreicht ist, und gehen dann weiter. Kennzeichen: Lernpfad vom System gesteuert; laufende Diagnose des Lernstands; Weiter erst nach Erreichen des Ziels."@de ;
   skos:definition "A system continuously adapts tasks, support and sequence to the learning level. Learners practice until a goal is reached and then move on. Characteristics: learning path controlled by the system; ongoing diagnosis of the learning level; moving on only after the goal has been reached."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/computerunterstuetztes-lernen> ;
@@ -360,7 +332,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/direkte-instruktion> a skos:Concept ;
   skos:prefLabel "Direkte Instruktion"@de ;
   skos:prefLabel "Direct instruction"@en ;
-  skos:notation "direkte-instruktion" ;
   skos:definition "Die Lehrkraft führt planvoll durch kleine Lernschritte: Sie wiederholt Vorwissen, erklärt und zeigt vor, leitet die Übung an und gibt sie schrittweise an die Lernenden ab. Kennzeichen: kleine Schritte mit Modellieren und lautem Denken; angeleitete Übung mit häufiger Verständnisprüfung; Abgabe an selbstständige Übung und Wiederholung."@de ;
   skos:definition "The teacher leads systematically through small learning steps: they review prior knowledge, explain and demonstrate, guide the practice and gradually hand it over to the learners. Characteristics: small steps with modeling and thinking aloud; guided practice with frequent checks for understanding; handover to independent practice and review."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/direkte-instruktion> ;
@@ -374,7 +345,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/offener-unterricht> a skos:Concept ;
   skos:prefLabel "Offener Unterricht"@de ;
   skos:prefLabel "Open education"@en ;
-  skos:notation "offener-unterricht" ;
   skos:definition "Lernende bestimmen in einem vorbereiteten Rahmen mit, was, wann, wie und mit wem sie lernen. Der Grad der Öffnung reicht von organisatorischer bis zu inhaltlicher Mitbestimmung. Kennzeichen: Wahl von Aufgaben, Zeit und Sozialform; vorbereitete Lernumgebung und Material; Lehrkraft berät und begleitet."@de ;
   skos:definition "Within a prepared framework, learners have a say in what, when, how and with whom they learn. The degree of openness ranges from organizational to content-related participation. Characteristics: choice of tasks, time and grouping format; prepared learning environment and materials; the teacher advises and accompanies."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/freiarbeit> ;
@@ -388,7 +358,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/montessori> a skos:Concept ;
   skos:prefLabel "Montessori-Pädagogik"@de ;
   skos:prefLabel "Montessori education"@en ;
-  skos:notation "montessori" ;
   skos:definition "Kinder arbeiten in einer vorbereiteten Umgebung frei mit didaktischem Material, das Fehler selbst sichtbar macht. Die Lehrkraft führt Material in kurzen Lektionen ein und beobachtet. Kennzeichen: vorbereitete Umgebung mit Sinnesmaterial; Freiarbeit mit Fehlerkontrolle im Material; altersgemischte Gruppen."@de ;
   skos:definition "Children work freely in a prepared environment with didactic materials that make errors visible by themselves. The teacher introduces materials in short lessons and observes. Characteristics: prepared environment with sensorial materials; free work with control of error built into the materials; mixed-age groups."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/freiarbeit> ;
@@ -400,7 +369,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/freinet> a skos:Concept ;
   skos:prefLabel "Freinet-Pädagogik"@de ;
   skos:prefLabel "Freinet pedagogy"@en ;
-  skos:notation "freinet" ;
   skos:definition "Lernende schreiben freie Texte, drucken und veröffentlichen sie, korrespondieren mit anderen Klassen und regeln das Zusammenleben im Klassenrat. Lernen geht von echten Anlässen aus. Kennzeichen: freier Text und Klassendruckerei; Korrespondenz und Veröffentlichung; Klassenrat und Arbeitsplan."@de ;
   skos:definition "Learners write free texts, print and publish them, correspond with other classes and regulate their life together in the class council. Learning starts from real occasions. Characteristics: free text and class printing press; correspondence and publication; class council and work plan."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/freinet-druckerei> ;
@@ -414,7 +382,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/aufgabenbasiert> a skos:Concept ;
   skos:prefLabel "Aufgabenbasiert (TBLT)"@de ;
   skos:prefLabel "Task-based (TBLT)"@en ;
-  skos:notation "aufgabenbasiert" ;
   skos:definition "Im Fremdsprachenunterricht steht eine bedeutungsvolle Aufgabe im Mittelpunkt. Lernende lösen sie mit den Mitteln, die sie haben, berichten darüber und betrachten danach gezielt Sprachformen. Kennzeichen: Aufgabe mit echtem Ergebnis vor der Formarbeit; Bedeutung vor Form; Sprachfokus nach der Aufgabe."@de ;
   skos:definition "In foreign language teaching, a meaningful task is at the center. Learners complete it with the resources they have, report on it and then focus specifically on language forms. Characteristics: task with a real outcome before work on form; meaning before form; language focus after the task."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/mystery-methode> ;
@@ -427,7 +394,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/gesicherter-transfer> a skos:Concept ;
   skos:prefLabel "Transfer nach gemeinsamer Sicherung"@de ;
   skos:prefLabel "Transfer after joint consolidation"@en ;
-  skos:notation "gesicherter-transfer" ;
   skos:definition "Lernende bearbeiten nach einer Einführung einen ersten Fall. Sie vergleichen die Lösungswege, sichern eine Regel und passen sie an eine veränderte Bedingung an. Eine Einzelaufgabe zeigt, was sie selbstständig übertragen können. Kennzeichen: Erste Anwendung vor dem gemeinsamen Abgleich; Zweiter Fall mit veränderter Bedingung nach der Sicherung; Individuell zurechenbarer Nachweis nach dem Fallwechsel."@de ;
   skos:definition "After an introduction, learners work on a first case. They compare solution paths, consolidate a rule and adapt it to a changed condition. An individual task shows what they can transfer independently. Characteristics: first application before the joint comparison; second case with a changed condition after consolidation; individually attributable evidence after the change of case."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/transferaufgabe> ;
@@ -442,7 +408,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/kontrastbildung> a skos:Concept ;
   skos:prefLabel "Lernen durch gezielten Kontrast"@de ;
   skos:prefLabel "Learning through targeted contrast"@en ;
-  skos:notation "kontrastbildung" ;
   skos:definition "Lernende untersuchen gezielt ausgewählte Gegenbeispiele und Vergleichsfälle. Sie begründen den entscheidenden Unterschied und prüfen das gewonnene Merkmal an einem weiteren Beispiel. Kennzeichen: Gezielt variierte Merkmale; Begründete Unterscheidung; Prüfung an weiterem Beispiel."@de ;
   skos:definition "Learners examine deliberately selected counterexamples and comparison cases. They justify the decisive difference and test the feature they have identified on a further example. Characteristics: deliberately varied features; justified distinction; testing on a further example."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/kriterien-kartensortierung> ;
@@ -457,7 +422,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/rueckmeldegestuetzte-revision> a skos:Concept ;
   skos:prefLabel "Lernen durch rückmeldegestützte Revision"@de ;
   skos:prefLabel "Learning through feedback-based revision"@en ;
-  skos:notation "rueckmeldegestuetzte-revision" ;
   skos:definition "Eine erste Leistung wird anhand eines transparenten Kriteriums besprochen. Lernende setzen einen konkreten Hinweis im nächsten Versuch um und beurteilen die Wirkung der Änderung. Kennzeichen: Erstversuch; Rückmeldung am Kriterium; Überarbeitung und Vergleich."@de ;
   skos:definition "A first performance is discussed against a transparent criterion. Learners implement a specific suggestion in the next attempt and assess the effect of the change. Characteristics: first attempt; feedback on the criterion; revision and comparison."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/revision-zweitversuch> ;
@@ -471,7 +435,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/konzeptwechsel-konflikt> a skos:Concept ;
   skos:prefLabel "Konzeptwechsel durch kognitiven Konflikt"@de ;
   skos:prefLabel "Conceptual change through cognitive conflict"@en ;
-  skos:notation "konzeptwechsel-konflikt" ;
   skos:definition "Die Lernenden machen ihre bisherige Erklärung sichtbar. Ein widersprechender Befund fordert sie heraus, die Erklärung zu revidieren und an einem weiteren Beispiel zu prüfen. Kennzeichen: Ausgangsvorstellung vor dem Gegenbefund; Erklärungsbedürftiger Widerspruch; Begründete Revision und erneute Prüfung."@de ;
   skos:definition "The learners make their existing explanation visible. A contradictory finding challenges them to revise the explanation and test it on a further example. Characteristics: initial conception before the counter-finding; contradiction that needs explaining; justified revision and renewed testing."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/vorhersage-aufgabe> ;
@@ -487,7 +450,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/schrittweise-verhaltensformung> a skos:Concept ;
   skos:prefLabel "Schrittweise Verhaltensformung (Shaping)"@de ;
   skos:prefLabel "Gradual behavior shaping (shaping)"@en ;
-  skos:notation "schrittweise-verhaltensformung" ;
   skos:definition "Für ein gemeinsam vereinbartes, beobachtbares Ziel wird eine erreichbare Annäherung festgelegt. Die Lehrkraft bestärkt diese unmittelbar. Erst wenn der Schritt gelingt, wird das Kriterium in Richtung des Ziels verändert. Kennzeichen: Beobachtbares Zielverhalten; Gezielte positive Verstärkung der aktuellen Annäherung; Schrittweise Veränderung des Erfolgskriteriums."@de ;
   skos:definition "For a jointly agreed, observable goal, an achievable approximation is set. The teacher reinforces it immediately. Only when the step succeeds is the criterion shifted toward the goal. Characteristics: observable target behavior; targeted positive reinforcement of the current approximation; gradual change of the success criterion."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/methodische-uebungsreihe> ;
@@ -501,7 +463,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/kommunikativ-sprache> a skos:Concept ;
   skos:prefLabel "Kommunikativer Sprachunterricht"@de ;
   skos:prefLabel "Communicative language teaching"@en ;
-  skos:notation "kommunikativ-sprache" ;
   skos:definition "Verständigung steht im Mittelpunkt. Grammatik und Korrektur dienen dazu, etwas mitteilen zu können. Kennzeichen: Echte oder glaubhafte Sprechanlässe; Verständlichkeit vor Fehlerfreiheit; Grammatik im Dienst der Mitteilung."@de ;
   skos:definition "Communication is at the center. Grammar and correction serve the ability to convey something. Characteristics: real or plausible occasions for speaking; intelligibility before accuracy; grammar in the service of communication."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/informationsluecke> ;
@@ -515,7 +476,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/bilingualer-sachfachunterricht> a skos:Concept ;
   skos:prefLabel "Bilingualer Sachfachunterricht (CLIL)"@de ;
   skos:prefLabel "Bilingual subject teaching (CLIL)"@en ;
-  skos:notation "bilingualer-sachfachunterricht" ;
   skos:definition "Ein Sachfach wird ganz oder teilweise in einer Fremdsprache unterrichtet. Fachlernen und Sprachlernen haben eigene Ziele, bewertet wird vor allem die Leistung im Fach. Kennzeichen: Fachziele und Sprachziele getrennt benannt; Sprachliche Hilfen für Fachaufgaben; Deutsch gezielt, wo es dem Verstehen dient."@de ;
   skos:definition "A content subject is taught wholly or partly in a foreign language. Subject learning and language learning have their own goals; assessment focuses mainly on performance in the subject. Characteristics: subject goals and language goals named separately; language support for subject tasks; German used deliberately where it aids understanding."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/satzmuster-redemittel> ;
@@ -527,7 +487,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/diskursiv> a skos:Concept ;
   skos:prefLabel "Diskursiv"@de ;
   skos:prefLabel "Discursive"@en ;
-  skos:notation "diskursiv" ;
   skos:definition "Eine strittige Frage steht im Mittelpunkt. Lernende tauschen Positionen und Gründe aus, wägen ab und kommen zu einem eigenen Urteil. Kennzeichen: Streitfrage oder Dilemma als Anlass; Argumente und Gegenargumente im Austausch; begründetes eigenes Urteil am Ende."@de ;
   skos:definition "A controversial question is at the center. Learners exchange positions and reasons, weigh them up and arrive at their own judgment. Characteristics: controversial question or dilemma as the occasion; arguments and counterarguments in exchange; a justified judgment of one's own at the end."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/pro-contra-debatte> ;
@@ -542,7 +501,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/uebend> a skos:Concept ;
   skos:prefLabel "Übend und festigend"@de ;
   skos:prefLabel "Practicing and reinforcing"@en ;
-  skos:notation "uebend" ;
   skos:definition "Schon Bekanntes wird wiederholt, gefestigt oder abgerufen, zum Beispiel mit Aufgabenserien oder vor einer Prüfung. Kennzeichen: kein neuer Inhalt; viele Gelegenheiten zum Üben und Abrufen; Rückmeldung zur Richtigkeit."@de ;
   skos:definition "Material that is already known is reviewed, reinforced or retrieved, for example with series of tasks or before an exam. Characteristics: no new content; many opportunities for practice and retrieval; feedback on correctness."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/abrufquiz> ;
@@ -559,7 +517,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/fragend-entwickelnd> a skos:Concept ;
   skos:prefLabel "Fragend-entwickelnd"@de ;
   skos:prefLabel "Guided questioning (fragend-entwickelnd)"@en ;
-  skos:notation "fragend-entwickelnd" ;
   skos:definition "Die Lehrkraft entwickelt den Inhalt mit der Klasse Schritt für Schritt im gelenkten Gespräch, ohne ihn vorher zu erklären. Kennzeichen: Lehrkraft führt mit Fragen und Impulsen; Ergebnis steht vorher fest; gemeinsame Sicherung im Plenum."@de ;
   skos:definition "The teacher develops the content with the class step by step in a guided discussion, without explaining it beforehand. Characteristics: the teacher leads with questions and prompts; the outcome is fixed in advance; joint consolidation in the whole class."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lehrgespraech> ;
@@ -572,7 +529,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/flipped> a skos:Concept ;
   skos:prefLabel "Flipped Classroom"@de ;
   skos:prefLabel "Flipped classroom"@en ;
-  skos:notation "flipped" ;
   skos:definition "Lernende erarbeiten den neuen Inhalt vor der Stunde selbst. Die gemeinsame Zeit dient Fragen, Anwendung und Vertiefung. Kennzeichen: Vorbereitung mit Video oder Text zu Hause; Klärung offener Fragen zu Beginn; Anwendung in der gemeinsamen Zeit."@de ;
   skos:definition "Learners work through the new content themselves before the lesson. The time together is used for questions, application and deepening. Characteristics: preparation at home with a video or text; clarification of open questions at the beginning; application during the time together."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/flipped> ;
@@ -594,7 +550,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/bewegt> a skos:Concept ;
   skos:prefLabel "Bewegt"@de ;
   skos:prefLabel "Movement-based"@en ;
-  skos:notation "bewegt" ;
   skos:definition "Bewegung wird bewusst in das Lernen eingebaut: als Teil der Aufgabe, als Wechsel der Lernorte oder als kurze Pause. Gilt für jeden Schritt eines Ablaufs. Kennzeichen: Bewegungsanteile in Erarbeitung und Übung; Wechsel von Sitzen und Bewegen; Lernen an Stationen oder im Raum."@de ;
   skos:definition "Movement is deliberately built into learning: as part of the task, as a change of learning location or as a short break. Applies to every step of a sequence. Characteristics: movement in the development and practice phases; alternating between sitting and moving; learning at stations or around the room."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/stationenlernen> ;
@@ -605,7 +560,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/anschaulich> a skos:Concept ;
   skos:prefLabel "Anschaulich"@de ;
   skos:prefLabel "Illustrative"@en ;
-  skos:notation "anschaulich" ;
   skos:definition "Vom konkreten Phänomen zum Begriff: Lernende begegnen der Sache zuerst über Wahrnehmung, Handlung oder Bild, bevor sie sie in Worte und Symbole fassen. Kennzeichen: Reihenfolge Phänomen, dann Begriff; Wechsel der Darstellungsformen; Gegenstand, Modell oder Bild vor dem Fachwort."@de ;
   skos:definition "From the concrete phenomenon to the concept: learners first encounter the subject through perception, action or images before putting it into words and symbols. Characteristics: order of phenomenon, then concept; switching between forms of representation; object, model or image before the technical term."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/demonstrationsexperiment> ;
@@ -616,7 +570,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/exemplarisch> a skos:Concept ;
   skos:prefLabel "Exemplarisch"@de ;
   skos:prefLabel "Exemplary"@en ;
-  skos:notation "exemplarisch" ;
   skos:definition "Statt vieles oberflächlich zu behandeln, wird an wenigen gut gewählten Beispielen gründlich gelernt. Das Beispiel steht für ein allgemeines Prinzip, das sich übertragen lässt. Kennzeichen: Auswahl weniger, tragender Beispiele; Tiefe vor Vollständigkeit; Übertragung auf weitere Fälle."@de ;
   skos:definition "Instead of covering many things superficially, learners study a few well-chosen examples thoroughly. The example stands for a general principle that can be transferred. Characteristics: selection of a few key examples; depth over completeness; transfer to further cases."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lehrkunst> ;
@@ -626,7 +579,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/induktiv> a skos:Concept ;
   skos:prefLabel "Induktiv"@de ;
   skos:prefLabel "Inductive"@en ;
-  skos:notation "induktiv" ;
   skos:definition "Vom Einzelfall zur Regel: Lernende untersuchen Beispiele oder lösen zuerst ein Problem und leiten daraus das Allgemeine ab. Die Erklärung folgt danach. Kennzeichen: Beispiele oder Problem zuerst; Regel selbst ableiten; Instruktion nach dem Problemlösen."@de ;
   skos:definition "From the individual case to the rule: learners examine examples or solve a problem first and derive the general principle from it. The explanation follows afterwards. Characteristics: examples or problem first; deriving the rule oneself; instruction after problem solving."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-querschnittsprinzipien> ;
@@ -635,7 +587,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/deduktiv> a skos:Concept ;
   skos:prefLabel "Deduktiv"@de ;
   skos:prefLabel "Deductive"@en ;
-  skos:notation "deduktiv" ;
   skos:definition "Von der Regel zum Einzelfall: Die Lehrkraft erklärt zuerst das Prinzip, dann wenden Lernende es auf Beispiele und Aufgaben an. Kennzeichen: Erklärung zuerst; Anwenden an Beispielen; angeleitetes, dann selbstständiges Üben."@de ;
   skos:definition "From the rule to the individual case: the teacher first explains the principle, then learners apply it to examples and tasks. Characteristics: explanation first; application to examples; guided, then independent practice."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/direkte-instruktion> ;
@@ -646,7 +597,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/differenziert> a skos:Concept ;
   skos:prefLabel "Differenziert"@de ;
   skos:prefLabel "Differentiated"@en ;
-  skos:notation "differenziert" ;
   skos:definition "Unterricht passt Ziele, Wege, Hilfen oder Tempo an unterschiedliche Lernvoraussetzungen an, ohne die Lerngruppe zu trennen. Gilt für jeden Schritt eines Ablaufs. Kennzeichen: gemeinsames Ziel, verschiedene Wege; gestufte Hilfen und Materialien; Anpassung je Schritt und Teilgruppe."@de ;
   skos:definition "Teaching adapts goals, paths, support or pace to different learning prerequisites without separating the learning group. Applies to every step of a sequence. Characteristics: common goal, different paths; tiered support and materials; adaptation per step and subgroup."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/scaffolding-hilfen> ;
@@ -656,7 +606,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/inklusiv> a skos:Concept ;
   skos:prefLabel "Inklusiv"@de ;
   skos:prefLabel "Inclusive"@en ;
-  skos:notation "inklusiv" ;
   skos:definition "Alle lernen am gemeinsamen Gegenstand, aber auf unterschiedlichen Zugangsebenen. Barrieren in Material, Raum und Ablauf werden von vornherein mitgedacht. Kennzeichen: gemeinsamer Lerngegenstand; mehrere Zugangsebenen; Barrieren abbauen statt Lernende aussondern."@de ;
   skos:definition "Everyone learns about the same subject matter, but at different levels of access. Barriers in materials, space and sequence are considered from the outset. Characteristics: common subject matter; several levels of access; removing barriers instead of excluding learners."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-querschnittsprinzipien> ;
@@ -665,7 +614,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/sprachsensibel> a skos:Concept ;
   skos:prefLabel "Sprachsensibel"@de ;
   skos:prefLabel "Language-sensitive"@en ;
-  skos:notation "sprachsensibel" ;
   skos:definition "Fachlernen und Sprachlernen werden verbunden. Bevor Lernende sprechen oder schreiben sollen, bekommen sie die nötigen Wörter, Satzmuster und Beispiele. Kennzeichen: Sprachgerüst vor dem Sprechen oder Schreiben; Fachwortschatz sichtbar machen; Wechsel zwischen Alltags- und Fachsprache."@de ;
   skos:definition "Subject learning and language learning are combined. Before learners are expected to speak or write, they are given the necessary words, sentence patterns and examples. Characteristics: language scaffolding before speaking or writing; making technical vocabulary visible; switching between everyday and academic language."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-querschnittsprinzipien> ;
@@ -674,7 +622,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/mehrsprachig> a skos:Concept ;
   skos:prefLabel "Mehrsprachig"@de ;
   skos:prefLabel "Multilingual"@en ;
-  skos:notation "mehrsprachig" ;
   skos:definition "Die Sprachen, die Lernende mitbringen, werden als Ressource genutzt: zum Verstehen, zum Vergleichen und zum Ausdrücken von Gedanken. Kennzeichen: Herkunftssprachen sind erlaubt und erwünscht; Sprachvergleich als Lernanlass; mehrsprachige Materialien."@de ;
   skos:definition "The languages learners bring with them are used as a resource: for understanding, for comparing and for expressing thoughts. Characteristics: home languages are allowed and welcome; comparing languages as an opportunity to learn; multilingual materials."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-querschnittsprinzipien> ;
@@ -683,7 +630,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/konstruktivistisch> a skos:Concept ;
   skos:prefLabel "Konstruktivistisch"@de ;
   skos:prefLabel "Constructivist"@en ;
-  skos:notation "konstruktivistisch" ;
   skos:definition "Wissen wird von den Lernenden selbst aufgebaut, nicht übertragen. Unterricht knüpft an Vorstellungen an, lässt sie erproben und im Austausch verändern. Kennzeichen: Anknüpfen an Vorwissen und Vorstellungen; eigene Konstruktion statt Übernahme; Aushandeln von Bedeutungen im Austausch."@de ;
   skos:definition "Knowledge is built up by the learners themselves, not transmitted. Teaching builds on their ideas, lets them test these ideas and change them through exchange. Characteristics: building on prior knowledge and ideas; own construction instead of adoption; negotiating meanings through exchange."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/entdeckendes-lernen> ;
@@ -694,7 +640,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/kompetenzorientiert> a skos:Concept ;
   skos:prefLabel "Kompetenzorientiert"@de ;
   skos:prefLabel "Competency-based"@en ;
-  skos:notation "kompetenzorientiert" ;
   skos:definition "Unterricht richtet sich auf Kompetenzen, also auf Wissen und Können, das Lernende in neuen Anforderungssituationen anwenden. Ziele, Aufgaben und Überprüfung beziehen sich darauf. Kennzeichen: Ziele als Können in Situationen formuliert; Anwendungs- und Transferaufgaben; Lernstand an Kompetenzerwartungen gemessen."@de ;
   skos:definition "Teaching is geared to competencies, that is, to knowledge and skills that learners apply in new situations. Goals, tasks and assessment relate to them. Characteristics: goals formulated as being able to do something in situations; application and transfer tasks; learning progress measured against expected competencies."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/transferaufgabe> ;
@@ -705,7 +650,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/didaktische-reduktion> a skos:Concept ;
   skos:prefLabel "Didaktische Reduktion"@de ;
   skos:prefLabel "Didactic reduction"@en ;
-  skos:notation "didaktische-reduktion" ;
   skos:definition "Die Lehrkraft wählt eine fachlich tragfähige Kernstruktur und stellt Sonderfälle zunächst zurück. Die Lernenden bearbeiten den vereinfachten Fall und benennen anschließend die Grenzen des Modells. Kennzeichen: Kernstruktur bleibt erhalten; Vereinfachungen werden kenntlich gemacht; Geltungsgrenzen werden angesprochen."@de ;
   skos:definition "The teacher selects a core structure that is sound in terms of the subject and initially leaves special cases aside. Learners work on the simplified case and then name the limits of the model. Characteristics: core structure is preserved; simplifications are made clear; limits of validity are addressed."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/modellbildung> ;
@@ -717,7 +661,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/transparente-kriterien> a skos:Concept ;
   skos:prefLabel "Transparente Erfolgskriterien"@de ;
   skos:prefLabel "Transparent success criteria"@en ;
-  skos:notation "transparente-kriterien" ;
   skos:definition "Lernende kennen vor der Arbeit die Merkmale eines gelungenen Ergebnisses. Dieselben Kriterien leiten Bearbeitung, Rückmeldung und Beurteilung. Kennzeichen: Kriterien vor der Bearbeitung sichtbar; Kriterien in der Sprache der Lernenden; Rückmeldung bezieht sich auf dieselben Kriterien."@de ;
   skos:definition "Before starting work, learners know the features of a successful result. The same criteria guide the work, the feedback and the assessment. Characteristics: criteria visible before the work begins; criteria in the learners' language; feedback refers to the same criteria."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/peer-feedback-rubric> ;
@@ -729,7 +672,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/geschuetzte-beteiligung> a skos:Concept ;
   skos:prefLabel "Freiwillige und geschützte Beteiligung"@de ;
   skos:prefLabel "Voluntary and protected participation"@en ;
-  skos:notation "geschuetzte-beteiligung" ;
   skos:definition "Lernende können sich beteiligen, ohne Persönliches preiszugeben oder unter Druck zu geraten. Es gibt gleichwertige Wege, sich einzubringen oder auszusetzen. Kennzeichen: Persönliche Angaben sind freiwillig; Fiktive Beispiele oder stille Beiträge sind gleichwertig; Aussetzen hat keine Nachteile."@de ;
   skos:definition "Learners can participate without revealing anything personal or coming under pressure. There are equivalent ways to contribute or to sit out. Characteristics: personal information is voluntary; fictional examples or silent contributions are equivalent; sitting out has no disadvantages."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/redestabrunde> ;
@@ -741,7 +683,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/belegorientiert> a skos:Concept ;
   skos:prefLabel "Belegorientiert"@de ;
   skos:prefLabel "Evidence-oriented"@en ;
-  skos:notation "belegorientiert" ;
   skos:definition "Aussagen, Deutungen und Urteile werden an Material, Daten oder Textstellen gebunden. Lernende benennen auch, was sich nicht belegen lässt. Kennzeichen: Aussage und Beleg stehen zusammen; Reichweite des Belegs wird benannt; Vermutungen sind als solche gekennzeichnet."@de ;
   skos:definition "Statements, interpretations and judgments are tied to material, data or passages of text. Learners also name what cannot be supported by evidence. Characteristics: statement and evidence appear together; the scope of the evidence is stated; assumptions are marked as such."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/aussagen-pruefen> ;
@@ -753,7 +694,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/beobachtung-deutung> a skos:Concept ;
   skos:prefLabel "Beobachtung und Deutung trennen"@de ;
   skos:prefLabel "Separating observation and interpretation"@en ;
-  skos:notation "beobachtung-deutung" ;
   skos:definition "Lernende halten zuerst fest, was wahrnehmbar ist, und deuten es erst danach. So bleiben Befund, Vermutung und Wertung unterscheidbar. Kennzeichen: Beschreiben vor Deuten; Getrennte Felder oder Gesprächsphasen; Mehrere Deutungen eines Befunds sind möglich."@de ;
   skos:definition "Learners first record what can be perceived and only then interpret it. This keeps findings, assumptions and evaluations distinguishable. Characteristics: describing before interpreting; separate fields or phases of discussion; several interpretations of one finding are possible."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/bild-leitfrage> ;
@@ -765,7 +705,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/fehler-als-lernanlass> a skos:Concept ;
   skos:prefLabel "Fehler als Lernanlass"@de ;
   skos:prefLabel "Mistakes as learning opportunities"@en ;
-  skos:notation "fehler-als-lernanlass" ;
   skos:definition "Fehler werden erwartet, ohne Bloßstellung untersucht und für den nächsten Versuch genutzt. Kennzeichen: Fehler werden sachlich und ohne Namen besprochen; Ursache statt nur Berichtigung; Gelegenheit zu einem neuen Versuch."@de ;
   skos:definition "Mistakes are expected, examined without embarrassing anyone and used for the next attempt. Characteristics: mistakes are discussed objectively and without names; cause instead of mere correction; opportunity for a new attempt."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/fehleranalyse> ;
@@ -776,7 +715,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/hilfen-abbauen> a skos:Concept ;
   skos:prefLabel "Hilfen schrittweise abbauen"@de ;
   skos:prefLabel "Gradually reducing support"@en ;
-  skos:notation "hilfen-abbauen" ;
   skos:definition "Die Unterstützung ist zu Beginn eng und wird zurückgenommen, sobald Lernende den nächsten Schritt allein bewältigen. Kennzeichen: Vormachen, gemeinsam tun, allein tun; Rücknahme richtet sich nach gezeigtem Können; Hilfe kann bei Bedarf wieder aufgenommen werden."@de ;
   skos:definition "Support is close at the beginning and is withdrawn as soon as learners can manage the next step on their own. Characteristics: demonstrating, doing together, doing alone; withdrawal depends on demonstrated ability; support can be resumed if needed."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/scaffolding-hilfen> ;
@@ -788,7 +726,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/multiperspektivisch> a skos:Concept ;
   skos:prefLabel "Multiperspektivisch"@de ;
   skos:prefLabel "Multi-perspective"@en ;
-  skos:notation "multiperspektivisch" ;
   skos:definition "Ein Gegenstand wird aus mehreren begründeten Sichtweisen erschlossen. Unterschiede bleiben sichtbar und werden am Gegenstand geprüft. Kennzeichen: Mindestens zwei begründete Sichtweisen; Herkunft und Interessen der Sichtweisen werden geklärt; Nicht jede Sichtweise ist gleich gut begründet."@de ;
   skos:definition "A subject is explored from several well-founded points of view. Differences remain visible and are examined against the subject itself. Characteristics: at least two well-founded points of view; origin and interests of the points of view are clarified; not every point of view is equally well founded."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/quelleninterpretation> ;
@@ -800,7 +737,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/prozess-vor-produkt> a skos:Concept ;
   skos:prefLabel "Prozess vor Produkt"@de ;
   skos:prefLabel "Process before product"@en ;
-  skos:notation "prozess-vor-produkt" ;
   skos:definition "Beachtet und gewürdigt werden Vorgehen, Ideen und Entwicklung, nicht allein das fertige oder schöne Ergebnis. Kennzeichen: Offener Ausgang ohne Vorlage zum Nachmachen; Rückmeldung gilt Vorgehen und Ideen; Bewertung berücksichtigt den Weg."@de ;
   skos:definition "What is noticed and valued is the approach, ideas and development, not only the finished or attractive result. Characteristics: open outcome without a template to copy; feedback addresses approach and ideas; assessment takes the process into account."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/aesthetische-forschung> ;
@@ -812,7 +748,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/minimale-hilfe> a skos:Concept ;
   skos:prefLabel "Minimale Hilfe"@de ;
   skos:prefLabel "Minimal help"@en ;
-  skos:notation "minimale-hilfe" ;
   skos:definition "Die Lehrkraft hilft nur so viel wie nötig, zuerst mit Ermutigung und Rückfragen. Die Lösung bleibt bei den Lernenden. Kennzeichen: Hilfe erst nach eigenem Versuch; Von der Ermutigung bis zur inhaltlichen Hilfe gestuft; Lernende führen den Lösungsweg selbst fort."@de ;
   skos:definition "The teacher helps only as much as necessary, starting with encouragement and questions. The solution remains with the learners. Characteristics: help only after one's own attempt; graded from encouragement to content-related help; learners continue the solution path themselves."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/entdeckendes-lernen> ;
@@ -833,7 +768,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/interkulturell> a skos:Concept ;
   skos:prefLabel "Interkulturell"@de ;
   skos:prefLabel "Intercultural"@en ;
-  skos:notation "interkulturell" ;
   skos:definition "Lernende setzen sich mit unterschiedlichen kulturellen Perspektiven auseinander, begegnen anderen Sichtweisen und reflektieren die eigene. Kennzeichen: Begegnung und Perspektivwechsel; Reflexion eigener Selbstverständlichkeiten; Umgang mit Vielfalt und Konflikt."@de ;
   skos:definition "Learners engage with different cultural perspectives, encounter other points of view and reflect on their own. Characteristics: encounter and change of perspective; reflection on what one takes for granted; dealing with diversity and conflict."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/experteninterview> ;
@@ -843,7 +777,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/global-bne> a skos:Concept ;
   skos:prefLabel "Global (BNE)"@de ;
   skos:prefLabel "Global (ESD)"@en ;
-  skos:notation "global-bne" ;
   skos:definition "Bildung für nachhaltige Entwicklung: Lernende erkennen globale Zusammenhänge, bewerten Folgen von Entscheidungen und planen eigenes Handeln. Kennzeichen: Erkennen, Bewerten, Handeln; ökologische, soziale und wirtschaftliche Sicht; Bezug zum eigenen Umfeld."@de ;
   skos:definition "Education for sustainable development: learners recognize global connections, assess the consequences of decisions and plan their own actions. Characteristics: recognizing, assessing, acting; ecological, social and economic view; connection to one's own surroundings."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/urteilsbildung> ;
@@ -853,7 +786,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/demokratisch> a skos:Concept ;
   skos:prefLabel "Demokratisch"@de ;
   skos:prefLabel "Democratic"@en ;
-  skos:notation "demokratisch" ;
   skos:definition "Lernende erleben und üben demokratisches Handeln: Sie bilden sich ein Urteil, vertreten Positionen, verhandeln und entscheiden gemeinsam. Strittiges bleibt im Unterricht strittig, niemand wird zu einer Meinung gedrängt. Kennzeichen: Urteilsbildung zu einer strittigen Frage; Mitbestimmung und Aushandeln; Simulation politischer Abläufe."@de ;
   skos:definition "Learners experience and practice democratic action: they form a judgment, represent positions, negotiate and decide together. Controversial issues remain controversial in class, and no one is pushed towards an opinion. Characteristics: forming a judgment on a controversial question; participation and negotiation; simulation of political processes."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/planspiel> ;
@@ -865,7 +797,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/sozial> a skos:Concept ;
   skos:prefLabel "Sozial"@de ;
   skos:prefLabel "Social"@en ;
-  skos:notation "sozial" ;
   skos:definition "Soziale und emotionale Fähigkeiten sind selbst das Lernziel: Lernende üben, Gefühle wahrzunehmen, Konflikte zu lösen und mit anderen umzugehen. Kennzeichen: sozial-emotionales Lernziel; Üben in Rollen und Situationen; Rückmeldung und Reflexion des Verhaltens."@de ;
   skos:definition "Social and emotional skills are themselves the learning goal: learners practice perceiving feelings, resolving conflicts and interacting with others. Characteristics: social-emotional learning goal; practicing in roles and situations; feedback and reflection on behavior."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/rollenspiel> ;
@@ -876,7 +807,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/berufsorientiert> a skos:Concept ;
   skos:prefLabel "Berufsorientiert"@de ;
   skos:prefLabel "Career-oriented"@en ;
-  skos:notation "berufsorientiert" ;
   skos:definition "Lernende erkunden Berufe und Arbeitswelt, erkennen eigene Interessen und Stärken und bereiten Entscheidungen für ihren beruflichen Weg vor. Kennzeichen: Erkundung von Berufsfeldern; Abgleich mit eigenen Interessen; Begleitung über längere Zeit."@de ;
   skos:definition "Learners explore occupations and the world of work, recognize their own interests and strengths and prepare decisions about their career path. Characteristics: exploration of occupational fields; comparison with one's own interests; guidance over a longer period."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-bildungsaufgaben> ;
@@ -885,7 +815,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/ethisch-religioes> a skos:Concept ;
   skos:prefLabel "Ethische und religiöse Bildung"@de ;
   skos:prefLabel "Ethical and religious education"@en ;
-  skos:notation "ethisch-religioes" ;
   skos:definition "Lernende klären Werte und lernen Religionen und Weltanschauungen kennen, ohne auf ein Bekenntnis festgelegt zu werden. Kennzeichen: Begründete Urteile zu Wertfragen; Kenntnis von Religionen und Weltanschauungen; Respekt vor anderen Überzeugungen."@de ;
   skos:definition "Learners clarify values and get to know religions and worldviews without being committed to a particular faith. Characteristics: reasoned judgments on questions of value; knowledge of religions and worldviews; respect for other beliefs."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/dilemmadiskussion> ;
@@ -897,7 +826,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/diskriminierungssensibel> a skos:Concept ;
   skos:prefLabel "Diskriminierungssensible Bildung"@de ;
   skos:prefLabel "Discrimination-sensitive education"@en ;
-  skos:notation "diskriminierungssensibel" ;
   skos:definition "Lernende erkennen Klischees und Ausgrenzung. Beispiele und Material zeigen Vielfalt als selbstverständlich. Kennzeichen: Klischees und Ausgrenzung werden benannt; Material zeigt verschiedene Lebensweisen; Lernende üben, Benachteiligung zu widersprechen."@de ;
   skos:definition "Learners recognize stereotypes and exclusion. Examples and materials show diversity as a matter of course. Characteristics: stereotypes and exclusion are named; materials show different ways of life; learners practice objecting to discrimination."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/aussagen-pruefen> ;
@@ -909,7 +837,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/gesundheitsbildung> a skos:Concept ;
   skos:prefLabel "Gesundheitsbildung und Prävention"@de ;
   skos:prefLabel "Health education and prevention"@en ;
-  skos:notation "gesundheitsbildung" ;
   skos:definition "Lernende verstehen, was gesund hält und was gefährdet, und üben, sich und andere zu schützen. Kennzeichen: Wissen über Gesundheit und Risiken; Einüben von Schutz und Hilfe; Stärkung statt Abschreckung."@de ;
   skos:definition "Learners understand what keeps them healthy and what puts them at risk, and practice protecting themselves and others. Characteristics: knowledge about health and risks; practicing protection and help; strengthening instead of deterring."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/wenn-dann-planung> ;
@@ -929,7 +856,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/faecheruebergreifend> a skos:Concept ;
   skos:prefLabel "Fächerübergreifend"@de ;
   skos:prefLabel "Cross-curricular"@en ;
-  skos:notation "faecheruebergreifend" ;
   skos:definition "Ein Thema wird aus mehreren Fächern zugleich bearbeitet. Die Fachperspektiven laufen nebeneinander und werden am Ende zusammengeführt. Kennzeichen: mehrere Fachbereiche an einem Thema; parallele Arbeitsstränge; Zusammenführung am Ende."@de ;
   skos:definition "A topic is worked on from several subjects at the same time. The subject perspectives run side by side and are brought together at the end. Characteristics: several subject areas on one topic; parallel strands of work; bringing together at the end."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-rahmenformen> ;
@@ -938,7 +864,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/interdisziplinaer> a skos:Concept ;
   skos:prefLabel "Interdisziplinär"@de ;
   skos:prefLabel "Interdisciplinary"@en ;
-  skos:notation "interdisziplinaer" ;
   skos:definition "Mehrere Fächer arbeiten nicht nur nebeneinander, sondern verbinden ihre Methoden und Begriffe zu einer gemeinsamen Sicht auf eine Frage. Kennzeichen: gemeinsame Leitfrage; Methoden mehrerer Fächer verbinden; integriertes Ergebnis."@de ;
   skos:definition "Several subjects not only work side by side but combine their methods and concepts into a shared view of a question. Characteristics: shared guiding question; combining the methods of several subjects; integrated result."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-rahmenformen> ;
@@ -947,7 +872,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/dual> a skos:Concept ;
   skos:prefLabel "Dual"@de ;
   skos:prefLabel "Dual (workplace and school)"@en ;
-  skos:notation "dual" ;
   skos:definition "Lernen wechselt zwischen Betrieb und Schule. Was im Betrieb erlebt wird, wird in der Schule eingeordnet und wieder in den Betrieb mitgenommen. Kennzeichen: zwei Lernorte im Wechsel; Erfahrung aus dem Betrieb als Ausgangspunkt; Rückführung in die Praxis."@de ;
   skos:definition "Learning alternates between the company and the school. What is experienced in the company is put into context at school and taken back into the company. Characteristics: two alternating places of learning; experience from the company as the starting point; feeding back into practice."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-rahmenformen> ;
@@ -956,7 +880,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/digital> a skos:Concept ;
   skos:prefLabel "Digital"@de ;
   skos:prefLabel "Digital"@en ;
-  skos:notation "digital" ;
   skos:definition "Lernen findet ganz oder überwiegend in digitalen Räumen statt. Kommunikation und Material laufen über digitale Werkzeuge. Kennzeichen: Lernen auf Distanz; digitale Werkzeuge für Austausch und Material; zeitgleiche und zeitversetzte Phasen."@de ;
   skos:definition "Learning takes place entirely or mainly in digital spaces. Communication and materials are handled through digital tools. Characteristics: distance learning; digital tools for exchange and materials; synchronous and asynchronous phases."@en ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/art-rahmenformen> ;
@@ -965,7 +888,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/hybrid-blended> a skos:Concept ;
   skos:prefLabel "Hybrid / Blended"@de ;
   skos:prefLabel "Hybrid / blended"@en ;
-  skos:notation "hybrid-blended" ;
   skos:definition "Präsenz- und Onlinephasen werden verzahnt: Eine Vorphase online bereitet die Präsenz vor, eine Nachphase vertieft sie. Kennzeichen: Vorphase, Präsenz, Nachphase; klare Aufgaben je Phase; Präsenzzeit für Austausch und Anwendung."@de ;
   skos:definition "Face-to-face and online phases are interlinked: an online phase beforehand prepares the face-to-face session, and a follow-up phase deepens it. Characteristics: preparatory phase, face-to-face session, follow-up phase; clear tasks for each phase; face-to-face time for exchange and application."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/flipped> ;
@@ -977,7 +899,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/mobil> a skos:Concept ;
   skos:prefLabel "Mobil"@de ;
   skos:prefLabel "Mobile"@en ;
-  skos:notation "mobil" ;
   skos:definition "Lernen mit mobilen Geräten an verschiedenen Orten und in kurzen Einheiten, etwa zum Wiederholen oder Erkunden vor Ort. Kennzeichen: kurze Lerneinheiten; Lernen unabhängig vom Ort; Gerät als Werkzeug vor Ort."@de ;
   skos:definition "Learning with mobile devices in different places and in short units, for example for review or for exploring on site. Characteristics: short learning units; learning independent of place; device as a tool on site."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/faktenwissen> ;
@@ -987,7 +908,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/gamebasiert-escape-room> a skos:Concept ;
   skos:prefLabel "Gamebasiert / Escape-Room"@de ;
   skos:prefLabel "Game-based / escape room"@en ;
-  skos:notation "gamebasiert-escape-room" ;
   skos:definition "Ein Spielrahmen mit Mission, Rätseln, Leveln oder Belohnungen umschließt die Lernaufgaben. Nach dem Spiel wird das Gelernte ausgewertet. Kennzeichen: Spielgeschichte und Mission; Rätsel und Aufgaben als Spielzüge; Auswertung nach dem Spiel."@de ;
   skos:definition "A game framework with a mission, puzzles, levels or rewards encloses the learning tasks. After the game, what has been learned is reviewed. Characteristics: game story and mission; puzzles and tasks as game moves; debriefing after the game."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/gamification> ;
@@ -998,7 +918,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/ki-gestuetzt> a skos:Concept ;
   skos:prefLabel "KI-gestützt"@de ;
   skos:prefLabel "AI-supported"@en ;
-  skos:notation "ki-gestuetzt" ;
   skos:definition "KI-Werkzeuge unterstützen das Lernen, etwa als Tutor, Feedbackgeber oder Schreibhilfe. Der kritische Umgang mit den Ergebnissen gehört selbst zum Lernen. Kennzeichen: KI als Werkzeug, nicht als Ersatz; Ergebnisse prüfen und hinterfragen; Regeln für Nutzung und Kennzeichnung."@de ;
   skos:definition "AI tools support learning, for example as a tutor, feedback provider or writing aid. Dealing critically with the results is itself part of learning. Characteristics: AI as a tool, not a substitute; checking and questioning results; rules for use and disclosure."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ki-tutor> ;
@@ -1010,7 +929,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/waldorf> a skos:Concept ;
   skos:prefLabel "Waldorfpädagogik"@de ;
   skos:prefLabel "Waldorf education"@en ;
-  skos:notation "waldorf" ;
   skos:definition "Unterricht in Epochen, mit künstlerischen und handwerklichen Anteilen und einem Lehrplan nach Entwicklungsstufen. Grundlage ist die Anthroposophie Rudolf Steiners, die wissenschaftlich umstritten ist. Kennzeichen: Epochenunterricht im Hauptunterricht; künstlerisch-handwerkliche Tätigkeit; Lehrplan nach Entwicklungsstufen."@de ;
   skos:definition "Teaching in blocks, with artistic and craft elements and a curriculum based on developmental stages. It is based on Rudolf Steiner's anthroposophy, which is scientifically controversial. Characteristics: block teaching in the main lesson; artistic and craft activity; curriculum based on developmental stages."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/epochenunterricht> ;
@@ -1020,7 +938,6 @@
 <https://w3id.org/szenariobaukasten/vocab/didaktischer-ansatz/jenaplan> a skos:Concept ;
   skos:prefLabel "Jenaplan-Pädagogik"@de ;
   skos:prefLabel "Jena Plan education"@en ;
-  skos:notation "jenaplan" ;
   skos:definition "Die Schule als Lebensgemeinschaft: altersgemischte Stammgruppen, ein Wochenplan im Rhythmus von Gespräch, Spiel, Arbeit und Feier, der Kreis als Ort des Gesprächs. Kennzeichen: altersgemischte Stammgruppen; Rhythmus aus Gespräch, Spiel, Arbeit und Feier; Kreisgespräch."@de ;
   skos:definition "The school as a living community: mixed-age core groups, a weekly plan in the rhythm of conversation, play, work and celebration, the circle as the place for conversation. Characteristics: mixed-age core groups; rhythm of conversation, play, work and celebration; circle discussion."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/jenaplan-kreis> ;

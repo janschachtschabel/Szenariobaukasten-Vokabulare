@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/nichts> a skos:Concept ;
   skos:prefLabel "es bleibt alles gleich"@de ;
   skos:prefLabel "everything stays the same"@en ;
-  skos:notation "nichts" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/partner> a skos:Concept ;
   skos:prefLabel "die Gesprächspartner"@de ;
   skos:prefLabel "the conversation partners"@en ;
-  skos:notation "partner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/gruppen> a skos:Concept ;
   skos:prefLabel "die Gruppen werden neu gebildet"@de ;
   skos:prefLabel "the groups are re-formed"@en ;
-  skos:notation "gruppen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/stationen> a skos:Concept ;
   skos:prefLabel "Personen gehen zu anderen Stationen oder Ergebnissen"@de ;
   skos:prefLabel "people move to other stations or results"@en ;
-  skos:notation "stationen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/material> a skos:Concept ;
   skos:prefLabel "Blätter, Aufgaben oder Gegenstände wandern"@de ;
   skos:prefLabel "sheets, tasks or objects are passed around"@en ;
-  skos:notation "material" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/rollen> a skos:Concept ;
   skos:prefLabel "die Rollen"@de ;
   skos:prefLabel "the roles"@en ;
-  skos:notation "rollen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> .

@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/> a skos:ConceptScheme ;
-  dct:title "Zielart"@de ;
-  dct:title "Goal type"@en ;
-  dct:description "Art des Lernziels; legt fest, welche Wissensarten (D1) und welche Nachweisformen dazugehören."@de ;
-  dct:description "Type of learning objective; determines which types of knowledge (D1) and which forms of evidence belong to it."@en ;
+  dct:title "Art des Lernziels"@de ;
+  dct:title "Type of learning objective"@en ;
+  dct:description "Für welche Art von Lernziel ist die Stunde oder Methode gedacht?"@de ;
+  dct:description "For which type of learning objective is the lesson or method intended?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,84 +19,95 @@
 <https://w3id.org/szenariobaukasten/vocab/zielart/fakten> a skos:Concept ;
   skos:prefLabel "Faktenwissen"@de ;
   skos:prefLabel "Factual knowledge"@en ;
-  skos:notation "fakten" ;
+  skos:definition "Einzelne Kenntnisse behalten und abrufen."@de ;
+  skos:definition "Retain and retrieve individual facts."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/konzepte> a skos:Concept ;
   skos:prefLabel "Konzepte verstehen"@de ;
   skos:prefLabel "Understanding concepts"@en ;
-  skos:notation "konzepte" ;
+  skos:definition "Begriffe und Zusammenhänge verstehen."@de ;
+  skos:definition "Understand terms and relationships."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/prozeduren> a skos:Concept ;
   skos:prefLabel "Verfahren beherrschen"@de ;
   skos:prefLabel "Mastering procedures"@en ;
-  skos:notation "prozeduren" ;
+  skos:definition "Ein Verfahren sicher und geläufig ausführen."@de ;
+  skos:definition "Carry out a procedure confidently and fluently."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/problemloesen> a skos:Concept ;
   skos:prefLabel "Problemlösen und Transfer"@de ;
   skos:prefLabel "Problem solving and transfer"@en ;
-  skos:notation "problemloesen" ;
+  skos:definition "Für neue Probleme selbst einen Weg finden."@de ;
+  skos:definition "Find one's own way to solve new problems."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/bewegung> a skos:Concept ;
   skos:prefLabel "Bewegung und praktische Fertigkeit"@de ;
   skos:prefLabel "Movement and practical skill"@en ;
-  skos:notation "bewegung" ;
+  skos:definition "Eine Bewegung oder einen Handgriff lernen."@de ;
+  skos:definition "Learn a movement or manual skill."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/kondition> a skos:Concept ;
   skos:prefLabel "Kondition"@de ;
   skos:prefLabel "Physical fitness"@en ;
-  skos:notation "kondition" ;
+  skos:definition "Körperliche Leistungsfähigkeit verbessern."@de ;
+  skos:definition "Improve physical performance."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/urteilen> a skos:Concept ;
-  skos:prefLabel "Urteilen und Werten, auch Werkbetrachtung"@de ;
-  skos:prefLabel "Judging and valuing, including work appreciation (Werkbetrachtung)"@en ;
-  skos:notation "urteilen" ;
+  skos:prefLabel "Urteilen und Werten"@de ;
+  skos:prefLabel "Judging and valuing"@en ;
+  skos:definition "Zu einer strittigen Frage oder einem Werk begründet Stellung nehmen."@de ;
+  skos:definition "Take a reasoned position on a controversial question or a work."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/gestalten> a skos:Concept ;
   skos:prefLabel "Gestalten und Produzieren"@de ;
   skos:prefLabel "Designing and producing"@en ;
-  skos:notation "gestalten" ;
+  skos:definition "Ein eigenes Werk oder Produkt herstellen."@de ;
+  skos:definition "Produce a work or product of one's own."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/handlung> a skos:Concept ;
   skos:prefLabel "Berufliche Handlung"@de ;
   skos:prefLabel "Vocational action"@en ;
-  skos:notation "handlung" ;
+  skos:definition "Eine berufliche Aufgabe vollständig ausführen."@de ;
+  skos:definition "Carry out a vocational task in full."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/erfahrung> a skos:Concept ;
-  skos:prefLabel "Erfahrungen und Haltungen reflektieren (Entwurf)"@de ;
-  skos:prefLabel "Reflecting on experiences and attitudes (draft)"@en ;
-  skos:notation "erfahrung" ;
+  skos:prefLabel "Erfahrungen und Haltungen reflektieren"@de ;
+  skos:prefLabel "Reflecting on experiences and attitudes"@en ;
+  skos:definition "Eigene Erfahrungen und Haltungen zum Ausgangspunkt nehmen und überdenken."@de ;
+  skos:definition "Take one's own experiences and attitudes as the starting point and reflect on them."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/simulation> a skos:Concept ;
-  skos:prefLabel "In Simulation und Planspiel handeln (Entwurf)"@de ;
-  skos:prefLabel "Acting in simulations and simulation games (draft)"@en ;
-  skos:notation "simulation" ;
+  skos:prefLabel "In Simulation und Planspiel handeln"@de ;
+  skos:prefLabel "Acting in simulations and simulation games"@en ;
+  skos:definition "In einer nachgebildeten Situation handeln und die Folgen auswerten."@de ;
+  skos:definition "Act in a recreated situation and evaluate the consequences."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/zielart/rezeption> a skos:Concept ;
-  skos:prefLabel "Werke und Texte erschließen (Entwurf)"@de ;
-  skos:prefLabel "Interpreting works and texts (draft)"@en ;
-  skos:notation "rezeption" ;
+  skos:prefLabel "Werke und Texte erschließen"@de ;
+  skos:prefLabel "Interpreting works and texts"@en ;
+  skos:definition "Ein Werk oder einen Text aufnehmen, verstehen und deuten."@de ;
+  skos:definition "Take in, understand and interpret a work or text."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/zielart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/zielart/> .
-

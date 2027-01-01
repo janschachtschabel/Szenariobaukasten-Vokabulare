@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/aufnehmend> a skos:Concept ;
   skos:prefLabel "zuhören, zusehen, lesen"@de ;
   skos:prefLabel "listening, watching, reading"@en ;
-  skos:notation "aufnehmend" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/aktiv> a skos:Concept ;
   skos:prefLabel "ausführen, üben, markieren, nachmachen"@de ;
   skos:prefLabel "carrying out, practicing, highlighting, imitating"@en ;
-  skos:notation "aktiv" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/konstruktiv> a skos:Concept ;
   skos:prefLabel "selbst etwas erzeugen, erklären, folgern"@de ;
   skos:prefLabel "producing, explaining, inferring something themselves"@en ;
-  skos:notation "konstruktiv" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/interaktiv> a skos:Concept ;
   skos:prefLabel "gemeinsam im Austausch etwas erzeugen, das keiner allein hätte"@de ;
   skos:prefLabel "producing something together through exchange that no one would have produced alone"@en ;
-  skos:notation "interaktiv" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .

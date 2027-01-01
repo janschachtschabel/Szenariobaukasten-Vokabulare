@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/strukturiert> a skos:Concept ;
   skos:prefLabel "feste Rollen oder geregelter Wechsel, jede Person trägt etwas bei"@de ;
   skos:prefLabel "fixed roles or regulated rotation, each person contributes something"@en ;
-  skos:notation "strukturiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/einfach> a skos:Concept ;
   skos:prefLabel "Partner- oder Gruppenarbeit ohne besondere Regelung"@de ;
   skos:prefLabel "pair or group work without special rules"@en ;
-  skos:notation "einfach" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/gemeinschaft> a skos:Concept ;
   skos:prefLabel "Miteinander, Regeln oder Konflikte sind selbst das Thema"@de ;
   skos:prefLabel "getting along, rules or conflicts are themselves the topic"@en ;
-  skos:notation "gemeinschaft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/keine> a skos:Concept ;
   skos:prefLabel "einzeln oder im Plenum"@de ;
   skos:prefLabel "individually or as a whole class"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> .

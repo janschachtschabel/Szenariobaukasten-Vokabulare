@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/lehrkraft> a skos:Concept ;
   skos:prefLabel "alles Wesentliche ist vorgegeben"@de ;
   skos:prefLabel "everything essential is specified"@en ;
-  skos:notation "lehrkraft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/auswahl> a skos:Concept ;
   skos:prefLabel "die Lernenden wählen aus Vorgaben"@de ;
   skos:prefLabel "learners choose from given options"@en ;
-  skos:notation "auswahl" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/lernende> a skos:Concept ;
   skos:prefLabel "die Lernenden entscheiden Wesentliches selbst"@de ;
   skos:prefLabel "learners decide essential matters themselves"@en ;
-  skos:notation "lernende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> .

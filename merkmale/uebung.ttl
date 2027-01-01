@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/keine> a skos:Concept ;
   skos:prefLabel "kommt nicht vor"@de ;
   skos:prefLabel "does not occur"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/einmal> a skos:Concept ;
   skos:prefLabel "das Neue wird kurz angewendet"@de ;
   skos:prefLabel "the new content is briefly applied"@en ;
-  skos:notation "einmal" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/wiederholt> a skos:Concept ;
   skos:prefLabel "Üben oder Automatisieren trägt die Stunde"@de ;
   skos:prefLabel "practice or automatization carries the lesson"@en ;
-  skos:notation "wiederholt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> .

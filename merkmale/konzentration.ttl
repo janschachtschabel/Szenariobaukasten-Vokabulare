@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/kurz> a skos:Concept ;
   skos:prefLabel "nur kurze Abschnitte gelingen"@de ;
   skos:prefLabel "only short segments work"@en ;
-  skos:notation "kurz" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/lang> a skos:Concept ;
   skos:prefLabel "lange ruhige Arbeit gelingt"@de ;
   skos:prefLabel "long, quiet work is possible"@en ;
-  skos:notation "lang" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> .

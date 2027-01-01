@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> a skos:ConceptScheme ;
-  dct:title "Agentenrolle"@de ;
-  dct:title "Agent role"@en ;
-  dct:description "Rollen von Lehrkraft und technischen Agenten (Facette C4)."@de ;
-  dct:description "Roles of the teacher and of technical agents (facet C4)."@en ;
+  dct:title "Rollen von Lehrkraft und KI"@de ;
+  dct:title "Roles of teacher and AI"@en ;
+  dct:description "Welche Rolle die Lehrkraft und welche Rolle ein KI-System oder anderes technisches System in einer Methode übernimmt."@de ;
+  dct:description "Which role the teacher and which role an AI system or other technical system takes on in a method."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -17,242 +17,117 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/agentenrolle/lehrkraftrolle>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/lehrkraftrolle> a skos:Concept ;
-  skos:prefLabel "Lehrkraft"@de ;
-  skos:prefLabel "Teacher"@en ;
-  skos:notation "lehrkraftrolle" ;
+  skos:prefLabel "Rolle der Lehrkraft"@de ;
+  skos:prefLabel "Role of the teacher"@en ;
+  skos:definition "Was die Lehrkraft in der Methode überwiegend tut."@de ;
+  skos:definition "What the teacher mainly does in the method."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/agentenrolle/instrukteur>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/moderator>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/coach>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ko-lernende> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/instrukteur> a skos:Concept ;
-  skos:prefLabel "Instrukteur"@de ;
+  skos:prefLabel "Erklärende Person"@de ;
   skos:prefLabel "Instructor"@en ;
-  skos:notation "instrukteur" ;
+  skos:definition "Erklärt, macht vor und leitet an."@de ;
+  skos:definition "Explains, demonstrates and instructs."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/lehrkraftrolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/moderator> a skos:Concept ;
-  skos:prefLabel "Moderator"@de ;
+  skos:prefLabel "Moderation"@de ;
   skos:prefLabel "Facilitator"@en ;
-  skos:notation "moderator" ;
+  skos:definition "Leitet Gespräch und Austausch, ohne den Inhalt vorzugeben."@de ;
+  skos:definition "Guides discussion and exchange without dictating the content."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/lehrkraftrolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/coach> a skos:Concept ;
-  skos:prefLabel "Coach"@de ;
+  skos:prefLabel "Lernbegleitung"@de ;
   skos:prefLabel "Coach"@en ;
-  skos:notation "coach" ;
+  skos:definition "Begleitet und berät, während die Lernenden selbst arbeiten."@de ;
+  skos:definition "Supports and advises while the learners work on their own."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/lehrkraftrolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ko-lernende> a skos:Concept ;
-  skos:prefLabel "Ko-Lernende"@de ;
+  skos:prefLabel "Mitlernende Person"@de ;
   skos:prefLabel "Co-learner"@en ;
-  skos:notation "ko-lernende" ;
+  skos:definition "Arbeitet gleichberechtigt an einer offenen Frage mit."@de ;
+  skos:definition "Works on an open question as an equal participant."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/lehrkraftrolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> a skos:Concept ;
-  skos:prefLabel "KI/System"@de ;
-  skos:prefLabel "AI/system"@en ;
-  skos:notation "ki-rolle" ;
+  skos:prefLabel "Rolle eines KI-Systems"@de ;
+  skos:prefLabel "Role of an AI system"@en ;
+  skos:definition "Wozu eine KI oder ein anderes technisches System eingesetzt wird."@de ;
+  skos:definition "What an AI or other technical system is used for."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-keine>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/werkzeug>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/tutor>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/feedbackgeber>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/dialogpartner>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/simulationsrolle>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/belehrbarer-agent>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/antwortgeber> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-keine> a skos:Concept ;
-  skos:prefLabel "keine"@de ;
-  skos:prefLabel "none"@en ;
-  skos:notation "ki-keine" ;
+  skos:prefLabel "keine KI"@de ;
+  skos:prefLabel "no AI"@en ;
+  skos:definition "Die Methode kommt ohne KI-System aus."@de ;
+  skos:definition "The method works without an AI system."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/werkzeug> a skos:Concept ;
   skos:prefLabel "Werkzeug"@de ;
   skos:prefLabel "Tool"@en ;
-  skos:notation "werkzeug" ;
+  skos:definition "Erzeugt, sucht oder verarbeitet Inhalte, die die Lernenden weiterverwenden."@de ;
+  skos:definition "Generates, searches for or processes content that the learners go on to use."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/tutor> a skos:Concept ;
   skos:prefLabel "Tutor"@de ;
   skos:prefLabel "Tutor"@en ;
-  skos:notation "tutor" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> ;
   skos:definition "Führt mit Hinweisen und Rückfragen, gibt keine Lösung aus"@de ;
   skos:definition "Guides with hints and follow-up questions, does not give out the solution"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/feedbackgeber> a skos:Concept ;
-  skos:prefLabel "Feedbackgeber"@de ;
+  skos:prefLabel "Rückmeldung"@de ;
   skos:prefLabel "Feedback provider"@en ;
-  skos:notation "feedbackgeber" ;
+  skos:definition "Gibt Rückmeldung zu einer Arbeit oder Antwort."@de ;
+  skos:definition "Gives feedback on a piece of work or an answer."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/dialogpartner> a skos:Concept ;
-  skos:prefLabel "Dialogpartner"@de ;
+  skos:prefLabel "Gesprächspartner"@de ;
   skos:prefLabel "Dialogue partner"@en ;
-  skos:notation "dialogpartner" ;
+  skos:definition "Führt mit den Lernenden ein Gespräch zum Inhalt."@de ;
+  skos:definition "Holds a conversation about the content with the learners."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/simulationsrolle> a skos:Concept ;
-  skos:prefLabel "Simulationsrolle"@de ;
-  skos:prefLabel "Simulation role"@en ;
-  skos:notation "simulationsrolle" ;
+  skos:prefLabel "Simulierte Figur"@de ;
+  skos:prefLabel "Simulated character"@en ;
+  skos:definition "Spielt eine Person oder Rolle, mit der die Lernenden umgehen."@de ;
+  skos:definition "Plays a person or role that the learners interact with."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/belehrbarer-agent> a skos:Concept ;
   skos:prefLabel "Belehrbarer Agent"@de ;
   skos:prefLabel "Teachable agent"@en ;
-  skos:notation "belehrbarer-agent" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> ;
-  skos:definition "Lernende erklären dem Agenten den Stoff (Lernen durch Lehren)"@de ;
-  skos:definition "Learners explain the content to the agent (learning by teaching)"@en ;
+  skos:definition "Lernende erklären dem System den Stoff und lernen dabei selbst."@de ;
+  skos:definition "Learners explain the content to the system and learn by doing so."@en ;
   skos:altLabel "Teachable Agent"@de ;
   skos:altLabel "Teachable Agent"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/agentenrolle/antwortgeber> a skos:Concept ;
   skos:prefLabel "Antwortgeber"@de ;
   skos:prefLabel "Answer provider"@en ;
-  skos:notation "antwortgeber" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-rolle> ;
-  skos:definition "Gibt Lösungen aus; die kognitive Arbeit wird ausgelagert"@de ;
-  skos:definition "Gives out solutions; the cognitive work is offloaded"@en .
-
-
-# Teilvokabular agentenrolle__ki-rolle
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> a skos:ConceptScheme ;
-  dct:title "Agentenrolle – KI/System"@de ;
-  dct:title "Agent role – AI/system"@en ;
-  dct:description "Vokabular „Agentenrolle – KI/System“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Agent role – AI/system” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/agentenrolle/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-keine>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/werkzeug>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/tutor>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/feedbackgeber>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/dialogpartner>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/simulationsrolle>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/belehrbarer-agent>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/antwortgeber> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/ki-keine> a skos:Concept ;
-  skos:prefLabel "keine"@de ;
-  skos:prefLabel "none"@en ;
-  skos:notation "ki-keine" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/werkzeug> a skos:Concept ;
-  skos:prefLabel "Werkzeug"@de ;
-  skos:prefLabel "Tool"@en ;
-  skos:notation "werkzeug" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/tutor> a skos:Concept ;
-  skos:prefLabel "Tutor"@de ;
-  skos:prefLabel "Tutor"@en ;
-  skos:notation "tutor" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:definition "Führt mit Hinweisen und Rückfragen, gibt keine Lösung aus"@de ;
-  skos:definition "Guides with hints and follow-up questions, does not give out the solution"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/feedbackgeber> a skos:Concept ;
-  skos:prefLabel "Feedbackgeber"@de ;
-  skos:prefLabel "Feedback provider"@en ;
-  skos:notation "feedbackgeber" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/dialogpartner> a skos:Concept ;
-  skos:prefLabel "Dialogpartner"@de ;
-  skos:prefLabel "Dialogue partner"@en ;
-  skos:notation "dialogpartner" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/simulationsrolle> a skos:Concept ;
-  skos:prefLabel "Simulationsrolle"@de ;
-  skos:prefLabel "Simulation role"@en ;
-  skos:notation "simulationsrolle" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/belehrbarer-agent> a skos:Concept ;
-  skos:prefLabel "Belehrbarer Agent"@de ;
-  skos:prefLabel "Teachable agent"@en ;
-  skos:notation "belehrbarer-agent" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:definition "Lernende erklären dem Agenten den Stoff (Lernen durch Lehren)"@de ;
-  skos:definition "Learners explain the content to the agent (learning by teaching)"@en ;
-  skos:altLabel "Teachable Agent"@de ;
-  skos:altLabel "Teachable Agent"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/antwortgeber> a skos:Concept ;
-  skos:prefLabel "Antwortgeber"@de ;
-  skos:prefLabel "Answer provider"@en ;
-  skos:notation "antwortgeber" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__ki-rolle/> ;
-  skos:definition "Gibt Lösungen aus; die kognitive Arbeit wird ausgelagert"@de ;
-  skos:definition "Gives out solutions; the cognitive work is offloaded"@en .
-
-
-# Teilvokabular agentenrolle__lehrkraftrolle
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> a skos:ConceptScheme ;
-  dct:title "Agentenrolle – Lehrkraft"@de ;
-  dct:title "Agent role – Teacher"@en ;
-  dct:description "Vokabular „Agentenrolle – Lehrkraft“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Agent role – Teacher” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/agentenrolle/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/agentenrolle/instrukteur>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/moderator>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/coach>, <https://w3id.org/szenariobaukasten/vocab/agentenrolle/ko-lernende> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/instrukteur> a skos:Concept ;
-  skos:prefLabel "Instrukteur"@de ;
-  skos:prefLabel "Instructor"@en ;
-  skos:notation "instrukteur" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/moderator> a skos:Concept ;
-  skos:prefLabel "Moderator"@de ;
-  skos:prefLabel "Facilitator"@en ;
-  skos:notation "moderator" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/coach> a skos:Concept ;
-  skos:prefLabel "Coach"@de ;
-  skos:prefLabel "Coach"@en ;
-  skos:notation "coach" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/agentenrolle/ko-lernende> a skos:Concept ;
-  skos:prefLabel "Ko-Lernende"@de ;
-  skos:prefLabel "Co-learner"@en ;
-  skos:notation "ko-lernende" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/agentenrolle__lehrkraftrolle/> .
-
+  skos:definition "Gibt fertige Lösungen aus. Die Denkarbeit wird ausgelagert."@de ;
+  skos:definition "Provides finished solutions. The thinking is outsourced."@en .

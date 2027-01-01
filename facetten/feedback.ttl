@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung"@de ;
-  dct:title "Feedback & assessment"@en ;
-  dct:description "Quelle, Zeitpunkt, Ebene, Informationsgehalt, Funktion und Bezugsnorm von Rückmeldung (Facette B4)."@de ;
-  dct:description "Source, timing, level, information content, function and reference norm of feedback (facet B4)."@en ;
+  dct:title "Feedback und Bewertung"@de ;
+  dct:title "Feedback and assessment"@en ;
+  dct:description "Wie eine Rückmeldung gestaltet ist: von wem sie kommt, wann sie kommt, worauf sie sich bezieht, was sie sagt, welchem Zweck sie dient und woran sie misst."@de ;
+  dct:description "How feedback is designed: who gives it, when it comes, what it refers to, what it says, what purpose it serves and what it measures against."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,8 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/quelle> a skos:Concept ;
   skos:prefLabel "Quelle"@de ;
   skos:prefLabel "Source"@en ;
-  skos:notation "quelle" ;
+  skos:definition "Von wem oder wovon die Rückmeldung kommt."@de ;
+  skos:definition "Who or what the feedback comes from."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/feedback/fb-lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/feedback/peer>, <https://w3id.org/szenariobaukasten/vocab/feedback/selbstkontrolle>, <https://w3id.org/szenariobaukasten/vocab/feedback/system> .
@@ -27,35 +28,34 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/fb-lehrkraft> a skos:Concept ;
   skos:prefLabel "Lehrkraft"@de ;
   skos:prefLabel "Teacher"@en ;
-  skos:notation "fb-lehrkraft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/quelle> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/peer> a skos:Concept ;
-  skos:prefLabel "Peer"@de ;
-  skos:prefLabel "Peer"@en ;
-  skos:notation "peer" ;
+  skos:prefLabel "Mitlernende"@de ;
+  skos:prefLabel "Peers"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/quelle> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/selbstkontrolle> a skos:Concept ;
-  skos:prefLabel "Selbst"@de ;
-  skos:prefLabel "Self"@en ;
-  skos:notation "selbstkontrolle" ;
+  skos:prefLabel "Lernende selbst"@de ;
+  skos:prefLabel "Learners themselves"@en ;
+  skos:definition "Die Lernenden prüfen ihre Arbeit selbst."@de ;
+  skos:definition "The learners check their own work."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/quelle> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/system> a skos:Concept ;
-  skos:prefLabel "System/KI"@de ;
-  skos:prefLabel "System/AI"@en ;
-  skos:notation "system" ;
+  skos:prefLabel "Programm oder KI"@de ;
+  skos:prefLabel "Program or AI"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/quelle> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/zeitpunkt> a skos:Concept ;
   skos:prefLabel "Zeitpunkt"@de ;
   skos:prefLabel "Timing"@en ;
-  skos:notation "zeitpunkt" ;
+  skos:definition "Wann die Rückmeldung kommt."@de ;
+  skos:definition "When the feedback comes."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/feedback/unmittelbar>, <https://w3id.org/szenariobaukasten/vocab/feedback/verzoegert> .
@@ -63,21 +63,24 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/unmittelbar> a skos:Concept ;
   skos:prefLabel "unmittelbar"@de ;
   skos:prefLabel "immediate"@en ;
-  skos:notation "unmittelbar" ;
+  skos:definition "Während der Arbeit oder direkt danach."@de ;
+  skos:definition "During the work or immediately afterwards."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/zeitpunkt> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/verzoegert> a skos:Concept ;
   skos:prefLabel "verzögert"@de ;
   skos:prefLabel "delayed"@en ;
-  skos:notation "verzoegert" ;
+  skos:definition "Mit zeitlichem Abstand."@de ;
+  skos:definition "After a delay."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/zeitpunkt> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/ebene> a skos:Concept ;
   skos:prefLabel "Ebene"@de ;
   skos:prefLabel "Level"@en ;
-  skos:notation "ebene" ;
+  skos:definition "Worauf sich die Rückmeldung richtet, nach Hattie und Timperley (2007)."@de ;
+  skos:definition "What the feedback is directed at, according to Hattie and Timperley (2007)."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/feedback/aufgabenebene>, <https://w3id.org/szenariobaukasten/vocab/feedback/prozessebene>, <https://w3id.org/szenariobaukasten/vocab/feedback/selbstregulationsebene> .
@@ -85,28 +88,32 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/aufgabenebene> a skos:Concept ;
   skos:prefLabel "Aufgabe"@de ;
   skos:prefLabel "Task"@en ;
-  skos:notation "aufgabenebene" ;
+  skos:definition "Auf das Ergebnis: richtig, falsch, vollständig."@de ;
+  skos:definition "At the result: correct, incorrect, complete."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/ebene> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/prozessebene> a skos:Concept ;
   skos:prefLabel "Prozess"@de ;
   skos:prefLabel "Process"@en ;
-  skos:notation "prozessebene" ;
+  skos:definition "Auf den Lösungsweg und die Strategie."@de ;
+  skos:definition "At the solution path and the strategy."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/ebene> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/selbstregulationsebene> a skos:Concept ;
   skos:prefLabel "Selbstregulation"@de ;
-  skos:prefLabel "self-regulation"@en ;
-  skos:notation "selbstregulationsebene" ;
+  skos:prefLabel "Self-regulation"@en ;
+  skos:definition "Auf das eigene Planen, Überwachen und Prüfen."@de ;
+  skos:definition "At one's own planning, monitoring and checking."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/ebene> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/informationsgehalt> a skos:Concept ;
   skos:prefLabel "Informationsgehalt"@de ;
   skos:prefLabel "Information content"@en ;
-  skos:notation "informationsgehalt" ;
+  skos:definition "Was die Rückmeldung mitteilt."@de ;
+  skos:definition "What the feedback communicates."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/feedback/fb-kr>, <https://w3id.org/szenariobaukasten/vocab/feedback/fb-kcr>, <https://w3id.org/szenariobaukasten/vocab/feedback/fb-elaboriert> .
@@ -114,7 +121,6 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/fb-kr> a skos:Concept ;
   skos:prefLabel "richtig/falsch"@de ;
   skos:prefLabel "correct/incorrect"@en ;
-  skos:notation "fb-kr" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/informationsgehalt> ;
   skos:definition "Nur Auskunft, ob die Antwort stimmt"@de ;
@@ -123,16 +129,14 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/fb-kcr> a skos:Concept ;
   skos:prefLabel "korrekte Lösung"@de ;
   skos:prefLabel "correct solution"@en ;
-  skos:notation "fb-kcr" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/informationsgehalt> ;
   skos:definition "Mitteilung der richtigen Lösung"@de ;
   skos:definition "Communication of the correct solution"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/fb-elaboriert> a skos:Concept ;
-  skos:prefLabel "elaboriert"@de ;
+  skos:prefLabel "ausführlich erklärend"@de ;
   skos:prefLabel "elaborated"@en ;
-  skos:notation "fb-elaboriert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/informationsgehalt> ;
   skos:definition "Hinweise, Erklärungen oder Strategien zum Weiterarbeiten"@de ;
@@ -141,7 +145,8 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/funktion> a skos:Concept ;
   skos:prefLabel "Funktion"@de ;
   skos:prefLabel "Function"@en ;
-  skos:notation "funktion" ;
+  skos:definition "Wozu die Rückmeldung dient."@de ;
+  skos:definition "What the feedback is for."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/feedback/formativ>, <https://w3id.org/szenariobaukasten/vocab/feedback/summativ>, <https://w3id.org/szenariobaukasten/vocab/feedback/diagnostisch> .
@@ -149,7 +154,8 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/formativ> a skos:Concept ;
   skos:prefLabel "formativ"@de ;
   skos:prefLabel "formative"@en ;
-  skos:notation "formativ" ;
+  skos:definition "Hilft beim Weiterlernen, ohne zu benoten."@de ;
+  skos:definition "Helps with further learning without grading."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/funktion> ;
   skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/26-2> .
@@ -157,14 +163,14 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/summativ> a skos:Concept ;
   skos:prefLabel "summativ"@de ;
   skos:prefLabel "summative"@en ;
-  skos:notation "summativ" ;
+  skos:definition "Stellt am Ende fest, was erreicht wurde."@de ;
+  skos:definition "Establishes at the end what has been achieved."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/funktion> .
 
 <https://w3id.org/szenariobaukasten/vocab/feedback/diagnostisch> a skos:Concept ;
   skos:prefLabel "diagnostisch"@de ;
   skos:prefLabel "diagnostic"@en ;
-  skos:notation "diagnostisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/funktion> ;
   skos:definition "Standortbestimmung vor dem Lernen"@de ;
@@ -173,7 +179,8 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/bezugsnorm> a skos:Concept ;
   skos:prefLabel "Bezugsnorm"@de ;
   skos:prefLabel "Reference norm"@en ;
-  skos:notation "bezugsnorm" ;
+  skos:definition "Womit eine Leistung verglichen wird."@de ;
+  skos:definition "What an achievement is compared with."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/feedback/bn-kriterial>, <https://w3id.org/szenariobaukasten/vocab/feedback/bn-individuell>, <https://w3id.org/szenariobaukasten/vocab/feedback/bn-sozial> .
@@ -181,7 +188,6 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/bn-kriterial> a skos:Concept ;
   skos:prefLabel "kriterial"@de ;
   skos:prefLabel "criterion-referenced"@en ;
-  skos:notation "bn-kriterial" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/bezugsnorm> ;
   skos:definition "Vergleich mit einem sachlichen Kriterium"@de ;
@@ -190,7 +196,6 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/bn-individuell> a skos:Concept ;
   skos:prefLabel "individuell"@de ;
   skos:prefLabel "individual"@en ;
-  skos:notation "bn-individuell" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/bezugsnorm> ;
   skos:definition "Vergleich mit der eigenen früheren Leistung"@de ;
@@ -201,272 +206,7 @@
 <https://w3id.org/szenariobaukasten/vocab/feedback/bn-sozial> a skos:Concept ;
   skos:prefLabel "sozial"@de ;
   skos:prefLabel "social"@en ;
-  skos:notation "bn-sozial" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/feedback/bezugsnorm> ;
   skos:definition "Vergleich mit der Lerngruppe"@de ;
   skos:definition "Comparison with the learning group"@en .
-
-
-# Teilvokabular feedback__bezugsnorm
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung – Bezugsnorm"@de ;
-  dct:title "Feedback & assessment – Reference norm"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Bezugsnorm“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Reference norm” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/feedback/bn-kriterial>, <https://w3id.org/szenariobaukasten/vocab/feedback/bn-individuell>, <https://w3id.org/szenariobaukasten/vocab/feedback/bn-sozial> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/bn-kriterial> a skos:Concept ;
-  skos:prefLabel "kriterial"@de ;
-  skos:prefLabel "criterion-referenced"@en ;
-  skos:notation "bn-kriterial" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> ;
-  skos:definition "Vergleich mit einem sachlichen Kriterium"@de ;
-  skos:definition "Comparison with an objective criterion"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/bn-individuell> a skos:Concept ;
-  skos:prefLabel "individuell"@de ;
-  skos:prefLabel "individual"@en ;
-  skos:notation "bn-individuell" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> ;
-  skos:definition "Vergleich mit der eigenen früheren Leistung"@de ;
-  skos:definition "Comparison with one's own previous performance"@en ;
-  skos:altLabel "ipsativ"@de ;
-  skos:altLabel "ipsative"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/bn-sozial> a skos:Concept ;
-  skos:prefLabel "sozial"@de ;
-  skos:prefLabel "social"@en ;
-  skos:notation "bn-sozial" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__bezugsnorm/> ;
-  skos:definition "Vergleich mit der Lerngruppe"@de ;
-  skos:definition "Comparison with the learning group"@en .
-
-
-# Teilvokabular feedback__ebene
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung – Ebene"@de ;
-  dct:title "Feedback & assessment – Level"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Ebene“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Level” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/feedback/aufgabenebene>, <https://w3id.org/szenariobaukasten/vocab/feedback/prozessebene>, <https://w3id.org/szenariobaukasten/vocab/feedback/selbstregulationsebene> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/aufgabenebene> a skos:Concept ;
-  skos:prefLabel "Aufgabe"@de ;
-  skos:prefLabel "Task"@en ;
-  skos:notation "aufgabenebene" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/prozessebene> a skos:Concept ;
-  skos:prefLabel "Prozess"@de ;
-  skos:prefLabel "Process"@en ;
-  skos:notation "prozessebene" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/selbstregulationsebene> a skos:Concept ;
-  skos:prefLabel "Selbstregulation"@de ;
-  skos:prefLabel "self-regulation"@en ;
-  skos:notation "selbstregulationsebene" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__ebene/> .
-
-
-# Teilvokabular feedback__funktion
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung – Funktion"@de ;
-  dct:title "Feedback & assessment – Function"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Funktion“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Function” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/feedback/formativ>, <https://w3id.org/szenariobaukasten/vocab/feedback/summativ>, <https://w3id.org/szenariobaukasten/vocab/feedback/diagnostisch> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/formativ> a skos:Concept ;
-  skos:prefLabel "formativ"@de ;
-  skos:prefLabel "formative"@en ;
-  skos:notation "formativ" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> ;
-  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/26-2> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/summativ> a skos:Concept ;
-  skos:prefLabel "summativ"@de ;
-  skos:prefLabel "summative"@en ;
-  skos:notation "summativ" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/diagnostisch> a skos:Concept ;
-  skos:prefLabel "diagnostisch"@de ;
-  skos:prefLabel "diagnostic"@en ;
-  skos:notation "diagnostisch" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__funktion/> ;
-  skos:definition "Standortbestimmung vor dem Lernen"@de ;
-  skos:definition "Determining the starting point before learning"@en .
-
-
-# Teilvokabular feedback__informationsgehalt
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung – Informationsgehalt"@de ;
-  dct:title "Feedback & assessment – Information content"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Informationsgehalt“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Information content” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/feedback/fb-kr>, <https://w3id.org/szenariobaukasten/vocab/feedback/fb-kcr>, <https://w3id.org/szenariobaukasten/vocab/feedback/fb-elaboriert> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/fb-kr> a skos:Concept ;
-  skos:prefLabel "richtig/falsch"@de ;
-  skos:prefLabel "correct/incorrect"@en ;
-  skos:notation "fb-kr" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> ;
-  skos:definition "Nur Auskunft, ob die Antwort stimmt"@de ;
-  skos:definition "Only information on whether the answer is correct"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/fb-kcr> a skos:Concept ;
-  skos:prefLabel "korrekte Lösung"@de ;
-  skos:prefLabel "correct solution"@en ;
-  skos:notation "fb-kcr" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> ;
-  skos:definition "Mitteilung der richtigen Lösung"@de ;
-  skos:definition "Communication of the correct solution"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/fb-elaboriert> a skos:Concept ;
-  skos:prefLabel "elaboriert"@de ;
-  skos:prefLabel "elaborated"@en ;
-  skos:notation "fb-elaboriert" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__informationsgehalt/> ;
-  skos:definition "Hinweise, Erklärungen oder Strategien zum Weiterarbeiten"@de ;
-  skos:definition "Hints, explanations or strategies for continuing the work"@en .
-
-
-# Teilvokabular feedback__quelle
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung – Quelle"@de ;
-  dct:title "Feedback & assessment – Source"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Quelle“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Source” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/feedback/fb-lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/feedback/peer>, <https://w3id.org/szenariobaukasten/vocab/feedback/selbstkontrolle>, <https://w3id.org/szenariobaukasten/vocab/feedback/system> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/fb-lehrkraft> a skos:Concept ;
-  skos:prefLabel "Lehrkraft"@de ;
-  skos:prefLabel "Teacher"@en ;
-  skos:notation "fb-lehrkraft" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/peer> a skos:Concept ;
-  skos:prefLabel "Peer"@de ;
-  skos:prefLabel "Peer"@en ;
-  skos:notation "peer" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/selbstkontrolle> a skos:Concept ;
-  skos:prefLabel "Selbst"@de ;
-  skos:prefLabel "Self"@en ;
-  skos:notation "selbstkontrolle" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/system> a skos:Concept ;
-  skos:prefLabel "System/KI"@de ;
-  skos:prefLabel "System/AI"@en ;
-  skos:notation "system" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__quelle/> .
-
-
-# Teilvokabular feedback__zeitpunkt
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback__zeitpunkt/> a skos:ConceptScheme ;
-  dct:title "Feedback & Bewertung – Zeitpunkt"@de ;
-  dct:title "Feedback & assessment – Timing"@en ;
-  dct:description "Vokabular „Feedback & Bewertung – Zeitpunkt“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Feedback & assessment – Timing” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/feedback/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/feedback/unmittelbar>, <https://w3id.org/szenariobaukasten/vocab/feedback/verzoegert> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/unmittelbar> a skos:Concept ;
-  skos:prefLabel "unmittelbar"@de ;
-  skos:prefLabel "immediate"@en ;
-  skos:notation "unmittelbar" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__zeitpunkt/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__zeitpunkt/> .
-
-<https://w3id.org/szenariobaukasten/vocab/feedback/verzoegert> a skos:Concept ;
-  skos:prefLabel "verzögert"@de ;
-  skos:prefLabel "delayed"@en ;
-  skos:notation "verzoegert" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/feedback__zeitpunkt/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/feedback__zeitpunkt/> .
-

@@ -18,15 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/gering> a skos:Concept ;
   skos:prefLabel "wenig, etwa bis 15 Minuten"@de ;
   skos:prefLabel "little, about 15 minutes at most"@en ;
-  skos:notation "gering" ;
-  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/gering> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/hoch> a skos:Concept ;
   skos:prefLabel "viel, etwa eigenes Material oder Absprachen"@de ;
   skos:prefLabel "a lot, such as creating own material or coordinating with others"@en ;
-  skos:notation "hoch" ;
-  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/hoch> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> .

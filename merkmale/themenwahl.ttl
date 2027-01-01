@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/lehrkraft> a skos:Concept ;
   skos:prefLabel "Thema und Frage sind vorgegeben"@de ;
   skos:prefLabel "topic and question are specified"@en ;
-  skos:notation "lehrkraft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/auswahl> a skos:Concept ;
   skos:prefLabel "die Lernenden wählen aus einer Liste oder innerhalb eines Rahmens"@de ;
   skos:prefLabel "learners choose from a list or within a framework"@en ;
-  skos:notation "auswahl" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/lernende> a skos:Concept ;
   skos:prefLabel "sie bringen Thema oder Frage selbst ein"@de ;
   skos:prefLabel "they bring in the topic or question themselves"@en ;
-  skos:notation "lernende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> .

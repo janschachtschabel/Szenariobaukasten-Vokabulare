@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/sitzplatz> a skos:Concept ;
   skos:prefLabel "sie bleiben am Platz"@de ;
   skos:prefLabel "they stay in their seats"@en ;
-  skos:notation "sitzplatz" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/kreis> a skos:Concept ;
   skos:prefLabel "Kreis, Stuhlkreis, zwei Kreise"@de ;
   skos:prefLabel "circle, chair circle, two circles"@en ;
-  skos:notation "kreis" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/aufstellen> a skos:Concept ;
   skos:prefLabel "sie stellen sich zu einer Meinung oder Lösung auf"@de ;
   skos:prefLabel "they position themselves according to an opinion or solution"@en ;
-  skos:notation "aufstellen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/rundgang> a skos:Concept ;
   skos:prefLabel "sie gehen zu Ergebnissen oder Stationen"@de ;
   skos:prefLabel "they walk to results or stations"@en ;
-  skos:notation "rundgang" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/frei> a skos:Concept ;
   skos:prefLabel "sie bewegen sich frei oder treiben Sport"@de ;
   skos:prefLabel "they move freely or do sports"@en ;
-  skos:notation "frei" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .

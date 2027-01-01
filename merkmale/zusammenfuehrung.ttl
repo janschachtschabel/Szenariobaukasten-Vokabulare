@@ -18,55 +18,47 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/keine> a skos:Concept ;
   skos:prefLabel "sie bleiben bei den Einzelnen"@de ;
   skos:prefLabel "they stay with the individuals"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/vorstellen> a skos:Concept ;
   skos:prefLabel "sie werden nacheinander vorgestellt"@de ;
   skos:prefLabel "they are presented one after another"@en ;
-  skos:notation "vorstellen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/sammeln-ordnen> a skos:Concept ;
   skos:prefLabel "sie werden gesammelt und geordnet"@de ;
   skos:prefLabel "they are collected and organized"@en ;
-  skos:notation "sammeln-ordnen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/ergaenzen> a skos:Concept ;
   skos:prefLabel "andere führen sie weiter oder ergänzen sie"@de ;
   skos:prefLabel "others continue or add to them"@en ;
-  skos:notation "ergaenzen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/einigen> a skos:Concept ;
   skos:prefLabel "die Gruppe einigt sich auf ein Ergebnis"@de ;
   skos:prefLabel "the group agrees on a result"@en ;
-  skos:notation "einigen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/abstimmen> a skos:Concept ;
   skos:prefLabel "es wird abgestimmt oder ausgewählt"@de ;
   skos:prefLabel "a vote or selection is made"@en ;
-  skos:notation "abstimmen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/zusammensetzen> a skos:Concept ;
   skos:prefLabel "Teile ergeben zusammen das Ganze"@de ;
   skos:prefLabel "parts together make up the whole"@en ;
-  skos:notation "zusammensetzen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/vergleichen> a skos:Concept ;
   skos:prefLabel "Lösungen werden verglichen oder geprüft"@de ;
   skos:prefLabel "solutions are compared or checked"@en ;
-  skos:notation "vergleichen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> .

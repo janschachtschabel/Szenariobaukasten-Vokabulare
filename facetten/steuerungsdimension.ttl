@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> a skos:ConceptScheme ;
-  dct:title "Steuerungsdimension"@de ;
-  dct:title "Control dimension"@en ;
-  dct:description "Entscheidungsdimensionen in Anlehnung an Peschel (2002: organisatorisch, methodisch, inhaltlich, sozial, persönlich). „Bewertung“ ist ergänzt, „persönliche Offenheit“ nicht übernommen (Facette B2)."@de ;
-  dct:description "Decision dimensions based on Peschel (2002: organizational, methodological, content-related, social, personal). “Assessment” has been added, “personal openness” has not been adopted (facet B2)."@en ;
+  dct:title "Gegenstand der Entscheidung"@de ;
+  dct:title "Subject of the decision"@en ;
+  dct:description "Worüber im Unterricht entschieden wird. Zusammen mit „Wer entscheidet“ beschreibt es den Grad der Öffnung, angelehnt an Peschel (2002)."@de ;
+  dct:description "What is decided in teaching. Together with “Who decides” it describes the degree of openness, based on Peschel (2002)."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/organisation> a skos:Concept ;
   skos:prefLabel "Organisation"@de ;
   skos:prefLabel "Organization"@en ;
-  skos:notation "organisation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:definition "Zeit, Ort, Sozialform"@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/lernweg> a skos:Concept ;
   skos:prefLabel "Lernweg"@de ;
   skos:prefLabel "Learning path"@en ;
-  skos:notation "lernweg" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:definition "Vorgehen und Methode der Bearbeitung"@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/inhalt> a skos:Concept ;
   skos:prefLabel "Inhalt"@de ;
   skos:prefLabel "Content"@en ;
-  skos:notation "inhalt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:definition "Thema und Lernstoff"@de ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/sozial> a skos:Concept ;
   skos:prefLabel "Sozialbeziehung"@de ;
   skos:prefLabel "Social relations"@en ;
-  skos:notation "sozial" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:definition "Regeln, Zusammenarbeit, gemeinsame Vorhaben"@de ;
@@ -55,9 +51,7 @@
 <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/bewertung> a skos:Concept ;
   skos:prefLabel "Bewertung"@de ;
   skos:prefLabel "Assessment"@en ;
-  skos:notation "bewertung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
   skos:definition "Kriterien und Urteil über die Leistung"@de ;
   skos:definition "Criteria and judgment of performance"@en .
-

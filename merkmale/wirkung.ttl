@@ -18,83 +18,71 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/vorwissen-aktiviert> a skos:Concept ;
   skos:prefLabel "Vorwissen ist aktiviert"@de ;
   skos:prefLabel "prior knowledge has been activated"@en ;
-  skos:notation "vorwissen-aktiviert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/fehlvorstellungen-sichtbar> a skos:Concept ;
   skos:prefLabel "falsche Vorstellungen sind sichtbar"@de ;
   skos:prefLabel "misconceptions are visible"@en ;
-  skos:notation "fehlvorstellungen-sichtbar" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/problem-erschlossen> a skos:Concept ;
   skos:prefLabel "das Problem ist verstanden"@de ;
   skos:prefLabel "the problem is understood"@en ;
-  skos:notation "problem-erschlossen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/loesungsversuche> a skos:Concept ;
   skos:prefLabel "eigene Lösungsversuche liegen vor"@de ;
   skos:prefLabel "learners' own attempts at a solution are available"@en ;
-  skos:notation "loesungsversuche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/erstwissen> a skos:Concept ;
   skos:prefLabel "erstes Wissen ist da, aber nicht gesichert"@de ;
   skos:prefLabel "initial knowledge is there, but not yet consolidated"@en ;
-  skos:notation "erstwissen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/konzept-gesichert> a skos:Concept ;
   skos:prefLabel "der Zusammenhang ist verstanden und gesichert"@de ;
   skos:prefLabel "the relationship is understood and consolidated"@en ;
-  skos:notation "konzept-gesichert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/verfahren-gelaeufig> a skos:Concept ;
   skos:prefLabel "das Verfahren sitzt"@de ;
   skos:prefLabel "the procedure is mastered"@en ;
-  skos:notation "verfahren-gelaeufig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/wissen-gefestigt> a skos:Concept ;
   skos:prefLabel "Wissen ist durch Abruf oder Übung gefestigt"@de ;
   skos:prefLabel "knowledge is consolidated through retrieval or practice"@en ;
-  skos:notation "wissen-gefestigt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/produkt-transfer> a skos:Concept ;
   skos:prefLabel "ein Produkt liegt vor oder Übertragung ist gezeigt"@de ;
   skos:prefLabel "a product is available or transfer has been shown"@en ;
-  skos:notation "produkt-transfer" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/lernstand-bekannt> a skos:Concept ;
   skos:prefLabel "der Lernstand ist bekannt"@de ;
   skos:prefLabel "the learning level is known"@en ;
-  skos:notation "lernstand-bekannt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/lernen-reflektiert> a skos:Concept ;
   skos:prefLabel "das eigene Lernen ist durchdacht"@de ;
   skos:prefLabel "learners have thought through their own learning"@en ;
-  skos:notation "lernen-reflektiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/koerper-trainiert> a skos:Concept ;
   skos:prefLabel "die körperliche Leistung ist trainiert"@de ;
   skos:prefLabel "physical performance has been trained"@en ;
-  skos:notation "koerper-trainiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> .

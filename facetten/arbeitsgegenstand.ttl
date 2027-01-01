@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> a skos:ConceptScheme ;
-  dct:title "Arbeitsgegenstand der Stunde"@de ;
-  dct:title "Object of work in the lesson"@en ;
-  dct:description "Woran arbeiten die Lernenden hauptsächlich? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
-  dct:description "What do the learners mainly work on? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:title "Arbeitsgegenstand"@de ;
+  dct:title "Object of work"@en ;
+  dct:description "Woran arbeiten die Lernenden in der Stunde hauptsächlich?"@de ;
+  dct:description "What do the learners mainly work on in the lesson?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/sachinformation> a skos:Concept ;
   skos:prefLabel "Sachinformation"@de ;
   skos:prefLabel "Factual information"@en ;
-  skos:notation "sachinformation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Texte, Erklärungen, Vorträge oder Medien dienen nur als Informationsquelle zu einer Sache."@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/werk-medium> a skos:Concept ;
   skos:prefLabel "Werk oder Medium"@de ;
   skos:prefLabel "Work or medium"@en ;
-  skos:notation "werk-medium" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Ein Text, Kunstwerk, Musikstück, Film oder Medienprodukt ist selbst Gegenstand: es wird gedeutet, analysiert oder einstudiert und aufgeführt."@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/quelle-daten> a skos:Concept ;
   skos:prefLabel "Quellen oder Daten"@de ;
   skos:prefLabel "Sources or data"@en ;
-  skos:notation "quelle-daten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Historische Quellen, Daten, Statistiken, Karten oder Primärmaterial werden ausgewertet."@de ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/fall-problem> a skos:Concept ;
   skos:prefLabel "Fall oder Problemsituation"@de ;
   skos:prefLabel "Case or problem situation"@en ;
-  skos:notation "fall-problem" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Ein konkreter realer oder simulierter Fall, ein Problem oder eine Handlungssituation (auch im Planspiel oder Rollenspiel), für den die Lernenden eine Lösung, Entscheidung oder Handlung entwickeln; nicht reine Übungsaufgaben."@de ;
@@ -55,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/positionen> a skos:Concept ;
   skos:prefLabel "Positionen zu einer Streitfrage"@de ;
   skos:prefLabel "Positions on a controversial issue"@en ;
-  skos:notation "positionen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Eine strittige Frage mit Positionen, Argumenten und Gegenargumenten, die ausgetauscht und abgewogen werden."@de ;
@@ -64,7 +59,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/versuch> a skos:Concept ;
   skos:prefLabel "Versuch"@de ;
   skos:prefLabel "Experiment"@en ;
-  skos:notation "versuch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Versuche, Messungen, Beobachtungen oder der Umgang mit Geräten am Gegenstand."@de ;
@@ -73,7 +67,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/ort-umgebung> a skos:Concept ;
   skos:prefLabel "Ort oder Umgebung"@de ;
   skos:prefLabel "Place or surroundings"@en ;
-  skos:notation "ort-umgebung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Ein realer Ort, Betrieb, Lebensraum oder die Umgebung, die vor Ort erkundet wird."@de ;
@@ -82,7 +75,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/aufgaben> a skos:Concept ;
   skos:prefLabel "Aufgaben"@de ;
   skos:prefLabel "Tasks"@en ;
-  skos:notation "aufgaben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Übungs-, Rechen- oder Problemaufgaben mit bestimmter Lösung."@de ;
@@ -91,7 +83,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/sprache> a skos:Concept ;
   skos:prefLabel "Sprache"@de ;
   skos:prefLabel "Language"@en ;
-  skos:notation "sprache" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Kommunikation in einer (Fremd-)Sprache als Übungsgegenstand."@de ;
@@ -100,7 +91,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/koerper> a skos:Concept ;
   skos:prefLabel "Körper"@de ;
   skos:prefLabel "Body"@en ;
-  skos:notation "koerper" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Bewegung, Belastung, Körperwahrnehmung, Bewegungsabläufe."@de ;
@@ -109,7 +99,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/eigenes-produkt> a skos:Concept ;
   skos:prefLabel "Eigenes Produkt"@de ;
   skos:prefLabel "Own product"@en ;
-  skos:notation "eigenes-produkt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Ein Produkt, das die Lernenden selbst herstellen oder gestalten."@de ;
@@ -118,7 +107,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/produkte-anderer> a skos:Concept ;
   skos:prefLabel "Arbeiten anderer"@de ;
   skos:prefLabel "Work of others"@en ;
-  skos:notation "produkte-anderer" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Arbeiten von Mitlernenden werden begutachtet oder besprochen."@de ;
@@ -127,7 +115,6 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/eigenes-erleben> a skos:Concept ;
   skos:prefLabel "Eigenes Erleben"@de ;
   skos:prefLabel "Own experience"@en ;
-  skos:notation "eigenes-erleben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Eigene Erfahrungen, Gefühle, Einstellungen und das Miteinander in der Gruppe."@de ;
@@ -136,10 +123,8 @@
 <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/eigenes-lernen> a skos:Concept ;
   skos:prefLabel "Eigenes Lernen"@de ;
   skos:prefLabel "Own learning"@en ;
-  skos:notation "eigenes-lernen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/> ;
   skos:definition "Der eigene Lernstand, das Vorwissen, Lernstrategien oder der eigene Lern- und Arbeitsprozess."@de ;
   skos:definition "One's own learning level, prior knowledge, learning strategies or one's own learning and work process."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> .
-

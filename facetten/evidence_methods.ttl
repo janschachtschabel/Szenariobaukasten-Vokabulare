@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> a skos:ConceptScheme ;
-  dct:title "Art einer geplanten Erhebung"@de ;
-  dct:title "Type of planned evidence collection"@en ;
-  dct:description "Vokabular „Art einer geplanten Erhebung“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Type of planned evidence collection” of the Szenariobaukasten."@en ;
+  dct:title "Erhebung eines Lernnachweises"@de ;
+  dct:title "Collecting evidence of learning"@en ;
+  dct:description "Auf welchem Weg in einer Aufgabe festgestellt wird, was jemand kann."@de ;
+  dct:description "How a task establishes what someone is able to do."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/evidence_methods/" ;
@@ -19,44 +19,39 @@
 <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.work_sample> a skos:Concept ;
   skos:prefLabel "Arbeitsprodukt erheben"@de ;
   skos:prefLabel "Collect work product"@en ;
-  skos:notation "evidence.work_sample" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
-  skos:definition "Ein bezeichnetes Produkt oder ein Ausschnitt wird als möglicher Beleg erhoben."@de ;
-  skos:definition "A specified product or excerpt is collected as possible evidence."@en ;
+  skos:definition "Ein Produkt oder ein Ausschnitt daraus dient als Beleg."@de ;
+  skos:definition "A product or an excerpt of it serves as evidence."@en ;
   skos:altLabel "Produktnachweis"@de ;
   skos:altLabel "product evidence"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.performance> a skos:Concept ;
   skos:prefLabel "Ausführung beobachten"@de ;
   skos:prefLabel "Observe performance"@en ;
-  skos:notation "evidence.performance" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
-  skos:definition "Eine bezeichnete Tätigkeit wird unter benannten Bedingungen beobachtet."@de ;
-  skos:definition "A specified activity is observed under named conditions."@en ;
+  skos:definition "Eine Tätigkeit wird unter festgelegten Bedingungen beobachtet."@de ;
+  skos:definition "An activity is observed under defined conditions."@en ;
   skos:altLabel "praktischer Nachweis"@de ;
   skos:altLabel "practical evidence"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.response> a skos:Concept ;
   skos:prefLabel "Antwort erheben"@de ;
   skos:prefLabel "Collect response"@en ;
-  skos:notation "evidence.response" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
-  skos:definition "Eine Antwort auf eine bezeichnete Aufgabe oder Frage wird erhoben."@de ;
-  skos:definition "A response to a specified task or question is collected."@en ;
+  skos:definition "Die Antwort auf eine Aufgabe oder Frage wird erfasst."@de ;
+  skos:definition "The response to a task or question is recorded."@en ;
   skos:altLabel "Abfrage"@de ;
   skos:altLabel "query"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.self_report> a skos:Concept ;
   skos:prefLabel "Selbstauskunft erheben"@de ;
   skos:prefLabel "Collect self-report"@en ;
-  skos:notation "evidence.self_report" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
   skos:definition "Eine Person berichtet ihre eigene Einschätzung, Erfahrung oder ihr Vorgehen."@de ;
   skos:definition "A person reports their own assessment, experience or approach."@en ;
   skos:altLabel "Selbsteinschätzung"@de ;
   skos:altLabel "self-assessment"@en .
-

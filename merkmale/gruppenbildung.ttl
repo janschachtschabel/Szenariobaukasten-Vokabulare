@@ -18,55 +18,47 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/keine> a skos:Concept ;
   skos:prefLabel "es gibt keine Paare oder Gruppen"@de ;
   skos:prefLabel "there are no pairs or groups"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/fest> a skos:Concept ;
   skos:prefLabel "feste Gruppen"@de ;
   skos:prefLabel "fixed groups"@en ;
-  skos:notation "fest" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/wechselnd> a skos:Concept ;
   skos:prefLabel "wechselnde Partner oder Gruppen"@de ;
   skos:prefLabel "changing partners or groups"@en ;
-  skos:notation "wechselnd" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/gemischt> a skos:Concept ;
   skos:prefLabel "bewusst verschieden zusammengesetzt"@de ;
   skos:prefLabel "deliberately mixed composition"@en ;
-  skos:notation "gemischt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/nach-stand> a skos:Concept ;
   skos:prefLabel "nach Lernstand oder Tempo"@de ;
   skos:prefLabel "by learning level or pace"@en ;
-  skos:notation "nach-stand" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/nach-interesse> a skos:Concept ;
   skos:prefLabel "nach Interesse oder Thema"@de ;
   skos:prefLabel "by interest or topic"@en ;
-  skos:notation "nach-interesse" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/zufall> a skos:Concept ;
   skos:prefLabel "nach Zufall"@de ;
   skos:prefLabel "at random"@en ;
-  skos:notation "zufall" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/frei> a skos:Concept ;
   skos:prefLabel "die Lernenden wählen selbst"@de ;
   skos:prefLabel "learners choose themselves"@en ;
-  skos:notation "frei" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> .

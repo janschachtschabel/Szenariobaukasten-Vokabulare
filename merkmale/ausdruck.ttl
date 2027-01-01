@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/muendlich> a skos:Concept ;
   skos:prefLabel "sprechen, erzählen, diskutieren"@de ;
   skos:prefLabel "speaking, telling, discussing"@en ;
-  skos:notation "muendlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/schriftlich> a skos:Concept ;
   skos:prefLabel "schreiben, rechnen, notieren"@de ;
   skos:prefLabel "writing, calculating, taking notes"@en ;
-  skos:notation "schriftlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/bildlich> a skos:Concept ;
   skos:prefLabel "zeichnen, ordnen, grafisch darstellen"@de ;
   skos:prefLabel "drawing, arranging, representing graphically"@en ;
-  skos:notation "bildlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/koerperlich> a skos:Concept ;
   skos:prefLabel "bewegen, darstellen, musizieren"@de ;
   skos:prefLabel "moving, acting out, making music"@en ;
-  skos:notation "koerperlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/hantieren> a skos:Concept ;
   skos:prefLabel "bauen, versuchen, Geräte bedienen"@de ;
   skos:prefLabel "building, experimenting, operating equipment"@en ;
-  skos:notation "hantieren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/digital> a skos:Concept ;
   skos:prefLabel "am Gerät erstellen oder bearbeiten"@de ;
   skos:prefLabel "creating or editing on a device"@en ;
-  skos:notation "digital" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .

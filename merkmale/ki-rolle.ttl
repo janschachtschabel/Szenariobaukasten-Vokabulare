@@ -18,48 +18,41 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/keine> a skos:Concept ;
   skos:prefLabel "keine KI"@de ;
   skos:prefLabel "no AI"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/werkzeug> a skos:Concept ;
   skos:prefLabel "Texte, Bilder oder Code erzeugen"@de ;
   skos:prefLabel "generating texts, images or code"@en ;
-  skos:notation "werkzeug" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/gespraechspartner> a skos:Concept ;
   skos:prefLabel "Gegenüber in einem Gespräch oder einer Rolle"@de ;
   skos:prefLabel "counterpart in a conversation or a role"@en ;
-  skos:notation "gespraechspartner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/rueckmeldung> a skos:Concept ;
   skos:prefLabel "gibt Rückmeldung"@de ;
   skos:prefLabel "gives feedback"@en ;
-  skos:notation "rueckmeldung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/erklaerhilfe> a skos:Concept ;
   skos:prefLabel "erklärt oder berät"@de ;
   skos:prefLabel "explains or advises"@en ;
-  skos:notation "erklaerhilfe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/lernende-ki> a skos:Concept ;
   skos:prefLabel "die Lernenden erklären der KI etwas"@de ;
   skos:prefLabel "learners explain something to the AI"@en ;
-  skos:notation "lernende-ki" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/gegenstand> a skos:Concept ;
   skos:prefLabel "KI ist selbst das Thema"@de ;
   skos:prefLabel "AI itself is the topic"@en ;
-  skos:notation "gegenstand" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> .

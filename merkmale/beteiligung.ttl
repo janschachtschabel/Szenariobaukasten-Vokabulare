@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/alle> a skos:Concept ;
   skos:prefLabel "alle zugleich"@de ;
   skos:prefLabel "everyone at once"@en ;
-  skos:notation "alle" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/reihum> a skos:Concept ;
   skos:prefLabel "alle nacheinander"@de ;
   skos:prefLabel "everyone in turn"@en ;
-  skos:notation "reihum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/einige> a skos:Concept ;
   skos:prefLabel "einzelne für alle, die anderen hören zu"@de ;
   skos:prefLabel "some on behalf of everyone, the others listen"@en ;
-  skos:notation "einige" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> .

@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/frei> a skos:Concept ;
   skos:prefLabel "die Lernenden gestalten ihn selbst"@de ;
   skos:prefLabel "learners shape it themselves"@en ;
-  skos:notation "frei" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/auftrag> a skos:Concept ;
   skos:prefLabel "ein Arbeitsauftrag gibt das Ziel, wenig zum Ablauf"@de ;
   skos:prefLabel "an assignment sets the goal, with little on the procedure"@en ;
-  skos:notation "auftrag" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/schritte> a skos:Concept ;
   skos:prefLabel "feste Arbeitsschritte"@de ;
   skos:prefLabel "fixed work steps"@en ;
-  skos:notation "schritte" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/regeln> a skos:Concept ;
   skos:prefLabel "feste Spiel-, Rede- oder Zeitregeln"@de ;
   skos:prefLabel "fixed rules for play, speaking or time"@en ;
-  skos:notation "regeln" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> .

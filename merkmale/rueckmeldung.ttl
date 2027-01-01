@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/lehrkraft> a skos:Concept ;
   skos:prefLabel "die Lehrkraft"@de ;
   skos:prefLabel "the teacher"@en ;
-  skos:notation "lehrkraft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/peer> a skos:Concept ;
   skos:prefLabel "die Lernenden einander"@de ;
   skos:prefLabel "learners, to each other"@en ;
-  skos:notation "peer" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/selbst> a skos:Concept ;
   skos:prefLabel "Selbstkontrolle, Lösungen, eigene Einschätzung"@de ;
   skos:prefLabel "self-checking, answer keys, self-assessment"@en ;
-  skos:notation "selbst" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/programm> a skos:Concept ;
   skos:prefLabel "ein Programm oder eine KI"@de ;
   skos:prefLabel "a program or an AI"@en ;
-  skos:notation "programm" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/sache> a skos:Concept ;
   skos:prefLabel "das Ergebnis selbst zeigt es, etwa Versuch oder Spiel"@de ;
   skos:prefLabel "the result itself shows it, such as an experiment or a game"@en ;
-  skos:notation "sache" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/keine> a skos:Concept ;
   skos:prefLabel "Rückmeldung gehört nicht dazu"@de ;
   skos:prefLabel "feedback is not part of it"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> .

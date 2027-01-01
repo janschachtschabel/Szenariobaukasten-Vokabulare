@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/keine> a skos:Concept ;
   skos:prefLabel "nein"@de ;
   skos:prefLabel "no"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/arbeitsrollen> a skos:Concept ;
   skos:prefLabel "Aufgaben in der Gruppe, etwa Leitung oder Protokoll"@de ;
   skos:prefLabel "tasks in the group, such as leading or taking minutes"@en ;
-  skos:notation "arbeitsrollen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/experten> a skos:Concept ;
   skos:prefLabel "sie vertreten ein Teilthema"@de ;
   skos:prefLabel "they represent a subtopic"@en ;
-  skos:notation "experten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/lehrende> a skos:Concept ;
   skos:prefLabel "sie unterrichten oder leiten andere an"@de ;
   skos:prefLabel "they teach or guide others"@en ;
-  skos:notation "lehrende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/figuren> a skos:Concept ;
   skos:prefLabel "sie spielen Personen, Gruppen oder Ämter"@de ;
   skos:prefLabel "they play people, groups or offices"@en ;
-  skos:notation "figuren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/beobachtende> a skos:Concept ;
   skos:prefLabel "ein Teil beobachtet und gibt Rückmeldung"@de ;
   skos:prefLabel "some observe and give feedback"@en ;
-  skos:notation "beobachtende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> .

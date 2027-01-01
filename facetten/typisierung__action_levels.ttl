@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> a skos:ConceptScheme ;
   dct:title "Handlungsebene"@de ;
   dct:title "Action level"@en ;
-  dct:description "Planungs- und Zeithorizont; ersetzt die getrennten Listen Handlungsebene und Dauer."@de ;
-  dct:description "Planning and time horizon; replaces the separate lists action level and duration."@en ;
+  dct:description "Für welchen Planungszeitraum eine Methode gedacht ist, von der einzelnen Aufgabe bis zum ganzen Kurs."@de ;
+  dct:description "For which planning period a method is intended, from a single task to a whole course."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/ebene.aufgabe> a skos:Concept ;
   skos:prefLabel "Aufgabe oder Interaktion"@de ;
   skos:prefLabel "Task or interaction"@en ;
-  skos:notation "ebene.aufgabe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:definition "Einzelne Aufgabe oder kurze Interaktion, bis etwa 10 Minuten."@de ;
@@ -30,7 +29,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/ebene.phase> a skos:Concept ;
   skos:prefLabel "Phase oder Baustein"@de ;
   skos:prefLabel "Phase or building block"@en ;
-  skos:notation "ebene.phase" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:definition "Abschnitt einer Stunde, etwa 10 bis 40 Minuten."@de ;
@@ -45,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/ebene.stunde> a skos:Concept ;
   skos:prefLabel "Stunde"@de ;
   skos:prefLabel "Lesson"@en ;
-  skos:notation "ebene.stunde" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:definition "Eine Unterrichtsstunde oder Doppelstunde, etwa 45 bis 90 Minuten."@de ;
@@ -57,9 +54,8 @@
   skos:altLabel "Meso"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/ebene.block> a skos:Concept ;
-  skos:prefLabel "Block"@de ;
-  skos:prefLabel "Block"@en ;
-  skos:notation "ebene.block" ;
+  skos:prefLabel "Block (mehrstündig)"@de ;
+  skos:prefLabel "Block (several hours)"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:definition "Längerer zusammenhängender Termin, etwa 2 bis 6 Stunden."@de ;
@@ -72,7 +68,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/ebene.einheit> a skos:Concept ;
   skos:prefLabel "Einheit oder Reihe"@de ;
   skos:prefLabel "Unit or series"@en ;
-  skos:notation "ebene.einheit" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:definition "Mehrere Termine zu einem Thema, etwa 2 bis 8 Wochen."@de ;
@@ -87,7 +82,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/ebene.modul> a skos:Concept ;
   skos:prefLabel "Modul oder Kurs"@de ;
   skos:prefLabel "Module or course"@en ;
-  skos:notation "ebene.modul" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__action_levels/> ;
   skos:definition "Ein ganzes Modul, ein Kurs oder ein Halbjahr."@de ;
@@ -96,4 +90,3 @@
   skos:altLabel "Course (higher education)"@en ;
   skos:altLabel "Kurs"@de ;
   skos:altLabel "Course"@en .
-

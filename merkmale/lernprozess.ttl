@@ -18,62 +18,53 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/begriffsaufbau> a skos:Concept ;
   skos:prefLabel "einen Begriff, Sachverhalt oder Zusammenhang verstehen"@de ;
   skos:prefLabel "understanding a concept, fact or relationship"@en ;
-  skos:notation "begriffsaufbau" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/fertigkeit> a skos:Concept ;
   skos:prefLabel "ein Verfahren oder Können einüben, bis es sitzt"@de ;
   skos:prefLabel "practicing a procedure or skill until it is mastered"@en ;
-  skos:notation "fertigkeit" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/problemloesen> a skos:Concept ;
   skos:prefLabel "für ein neues Problem selbst einen Weg finden"@de ;
   skos:prefLabel "finding one's own way to solve a new problem"@en ;
-  skos:notation "problemloesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/erfahrung> a skos:Concept ;
   skos:prefLabel "etwas erleben und auswerten"@de ;
   skos:prefLabel "experiencing something and evaluating it"@en ;
-  skos:notation "erfahrung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/urteilen> a skos:Concept ;
   skos:prefLabel "Positionen und Werte abwägen"@de ;
   skos:prefLabel "weighing positions and values"@en ;
-  skos:notation "urteilen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/gestalten> a skos:Concept ;
   skos:prefLabel "etwas Eigenes herstellen oder ausdrücken"@de ;
   skos:prefLabel "making or expressing something of one's own"@en ;
-  skos:notation "gestalten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/werkverstehen> a skos:Concept ;
   skos:prefLabel "einen Text, ein Bild oder eine Quelle deuten"@de ;
   skos:prefLabel "interpreting a text, an image or a source"@en ;
-  skos:notation "werkverstehen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/strategie> a skos:Concept ;
   skos:prefLabel "das eigene Lernen oder Arbeiten verbessern"@de ;
   skos:prefLabel "improving one's own learning or working"@en ;
-  skos:notation "strategie" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/miteinander> a skos:Concept ;
   skos:prefLabel "Umgang und Zusammenleben in der Gruppe"@de ;
   skos:prefLabel "interaction and living together in the group"@en ;
-  skos:notation "miteinander" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> .

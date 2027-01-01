@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/> a skos:ConceptScheme ;
-  dct:title "Handlungen: erster fachübergreifender Bestand"@de ;
-  dct:title "Actions: first cross-curricular set"@en ;
-  dct:description "Offen erweiterbar. Keine Zielhierarchie. Fachverben wie kalibrieren, improvisieren oder übersetzen bleiben mit eigener Definition erhalten, wenn die Oberbegriffe den Auftrag nicht genau tragen."@de ;
-  dct:description "Openly extensible. No goal hierarchy. Subject-specific verbs such as calibrate, improvise or translate are retained with their own definition if the generic terms do not capture the task precisely."@en ;
+  dct:title "Handlungsverben für Aufgaben"@de ;
+  dct:title "Action verbs for tasks"@en ;
+  dct:description "Was Lernende in einer Aufgabe tun sollen, jedes Verb mit Definition. Die Liste ist keine Rangfolge und kann um fachtypische Verben wie Kalibrieren oder Improvisieren ergänzt werden."@de ;
+  dct:description "What learners are asked to do in a task, each verb with a definition. The list is not a ranking and can be extended with subject-specific verbs such as calibrating or improvising."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/actions/" ;
@@ -19,11 +19,10 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.explore> a skos:Concept ;
   skos:prefLabel "Offen erkunden"@de ;
   skos:prefLabel "Exploring openly"@en ;
-  skos:notation "act.explore" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Einen bezeichneten Gegenstand, ein Material oder Ausdrucksmöglichkeiten erproben, ohne dass dafür eine vorab bestimmte Antwort oder ein festes Produkt verlangt sein muss."@de ;
-  skos:definition "Try out a specified object, material or means of expression without necessarily requiring a predetermined answer or a fixed product."@en ;
+  skos:definition "Einen Gegenstand, ein Material oder Ausdrucksmöglichkeiten erproben, ohne dass eine bestimmte Antwort oder ein festes Produkt verlangt ist."@de ;
+  skos:definition "Try out an object, a material or means of expression without a particular answer or a fixed product being required."@en ;
   skos:altLabel "erkunden"@de ;
   skos:altLabel "explore"@en ;
   skos:altLabel "ausprobieren"@de ;
@@ -32,18 +31,16 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.observe> a skos:Concept ;
   skos:prefLabel "Beobachten"@de ;
   skos:prefLabel "Observing"@en ;
-  skos:notation "act.observe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Einen bezeichneten Gegenstand gezielt wahrnehmen und relevante Merkmale aufnehmen."@de ;
-  skos:definition "Deliberately perceive a specified object and take in its relevant features."@en ;
+  skos:definition "Einen Gegenstand oder Vorgang gezielt wahrnehmen und wichtige Merkmale festhalten."@de ;
+  skos:definition "Deliberately perceive an object or process and note its important features."@en ;
   skos:altLabel "anschauen"@de ;
   skos:altLabel "look at"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.recall> a skos:Concept ;
   skos:prefLabel "Abrufen"@de ;
   skos:prefLabel "Retrieving"@en ;
-  skos:notation "act.recall" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Eine Information oder Vorgehensweise aus dem Gedächtnis verfügbar machen."@de ;
@@ -54,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.describe> a skos:Concept ;
   skos:prefLabel "Beschreiben"@de ;
   skos:prefLabel "Describing"@en ;
-  skos:notation "act.describe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Merkmale oder einen Verlauf nachvollziehbar darstellen, ohne notwendigerweise Ursachen zu erklären."@de ;
@@ -65,7 +61,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.predict> a skos:Concept ;
   skos:prefLabel "Vermuten oder vorhersagen"@de ;
   skos:prefLabel "Conjecture or predict"@en ;
-  skos:notation "act.predict" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Sich vor der Klärung auf eine begründete Erwartung festlegen, die später am Ergebnis, am Text oder an der Beobachtung geprüft wird."@de ;
@@ -80,7 +75,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.explain> a skos:Concept ;
   skos:prefLabel "Erklären"@de ;
   skos:prefLabel "Explaining"@en ;
-  skos:notation "act.explain" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Einen Zusammenhang durch nachvollziehbare Beziehungen, Gründe oder Mechanismen verständlich machen."@de ;
@@ -91,18 +85,16 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.compare> a skos:Concept ;
   skos:prefLabel "Vergleichen"@de ;
   skos:prefLabel "Comparing"@en ;
-  skos:notation "act.compare" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Mindestens zwei Gegenstände anhand benannter oder zu entwickelnder Vergleichspunkte gegenüberstellen."@de ;
-  skos:definition "Compare at least two objects on the basis of named points of comparison or points of comparison still to be developed."@en ;
+  skos:definition "Mindestens zwei Gegenstände anhand gegebener oder selbst entwickelter Vergleichspunkte gegenüberstellen."@de ;
+  skos:definition "Compare at least two objects using given points of comparison or ones developed by oneself."@en ;
   skos:altLabel "gegenüberstellen"@de ;
   skos:altLabel "contrast"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.analyse> a skos:Concept ;
   skos:prefLabel "Analysieren"@de ;
   skos:prefLabel "Analyzing"@en ;
-  skos:notation "act.analyse" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Einen Gegenstand unter einer Frage in Bestandteile und Beziehungen erschließen."@de ;
@@ -113,7 +105,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.justify> a skos:Concept ;
   skos:prefLabel "Begründen"@de ;
   skos:prefLabel "Justifying"@en ;
-  skos:notation "act.justify" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Eine Behauptung, Entscheidung oder Vorgehensweise durch einschlägige Gründe stützen."@de ;
@@ -124,7 +115,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.judge> a skos:Concept ;
   skos:prefLabel "Beurteilen"@de ;
   skos:prefLabel "Judging"@en ;
-  skos:notation "act.judge" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Einen Gegenstand oder Vorschlag anhand expliziter oder zu begründender Maßstäbe einschätzen."@de ;
@@ -135,51 +125,46 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.execute_procedure> a skos:Concept ;
   skos:prefLabel "Verfahren ausführen"@de ;
   skos:prefLabel "Carrying out a procedure"@en ;
-  skos:notation "act.execute_procedure" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Eine bezeichnete regelhafte Vorgehensweise selbst praktisch oder symbolisch durchführen."@de ;
-  skos:definition "Carry out a specified rule-based procedure oneself, practically or symbolically."@en ;
+  skos:definition "Ein festgelegtes Verfahren selbst praktisch oder rechnerisch durchführen."@de ;
+  skos:definition "Carry out a defined procedure oneself, practically or by calculation."@en ;
   skos:altLabel "anwenden"@de ;
   skos:altLabel "apply"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.perform_movement> a skos:Concept ;
   skos:prefLabel "Bewegung ausführen"@de ;
   skos:prefLabel "Performing a movement"@en ;
-  skos:notation "act.perform_movement" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Eine bezeichnete körperliche Bewegungsfolge selbst ausführen."@de ;
-  skos:definition "Perform a specified physical movement sequence oneself."@en ;
+  skos:definition "Eine körperliche Bewegungsfolge selbst ausführen."@de ;
+  skos:definition "Perform a physical movement sequence oneself."@en ;
   skos:altLabel "vormachen"@de ;
   skos:altLabel "demonstrate"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.investigate> a skos:Concept ;
   skos:prefLabel "Untersuchung durchführen"@de ;
   skos:prefLabel "Conducting an investigation"@en ;
-  skos:notation "act.investigate" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Eine Frage durch eine bezeichnete Untersuchung mit erhobenen oder ausgewerteten Befunden bearbeiten."@de ;
-  skos:definition "Address a question through a specified investigation with collected or analyzed findings."@en ;
+  skos:definition "Eine Frage mit einer Untersuchung beantworten und dafür Befunde erheben oder auswerten."@de ;
+  skos:definition "Answer a question through an investigation, collecting or analyzing findings for it."@en ;
   skos:altLabel "forschen"@de ;
   skos:altLabel "do research"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.create> a skos:Concept ;
   skos:prefLabel "Ergebnis gestalten oder herstellen"@de ;
   skos:prefLabel "Designing or producing a result"@en ;
-  skos:notation "act.create" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Ein bezeichnetes neues Ergebnis selbst entwerfen, gestalten oder herstellen."@de ;
-  skos:definition "Design, create or produce a specified new result oneself."@en ;
+  skos:definition "Ein neues Ergebnis selbst entwerfen, gestalten oder herstellen."@de ;
+  skos:definition "Design, create or produce a new result oneself."@en ;
   skos:altLabel "produzieren"@de ;
   skos:altLabel "produce"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.plan> a skos:Concept ;
   skos:prefLabel "Planen"@de ;
   skos:prefLabel "Planning"@en ;
-  skos:notation "act.plan" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Einen begründeten Entwurf für künftige Schritte, Mittel und Bedingungen erstellen."@de ;
@@ -190,7 +175,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.monitor_adjust> a skos:Concept ;
   skos:prefLabel "Eigenes Vorgehen prüfen und anpassen"@de ;
   skos:prefLabel "Checking and adjusting one's own approach"@en ;
-  skos:notation "act.monitor_adjust" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Den eigenen Arbeitsprozess anhand einer Rückmeldung oder eines Maßstabs prüfen und gegebenenfalls verändern."@de ;
@@ -201,7 +185,6 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.negotiate> a skos:Concept ;
   skos:prefLabel "Aushandeln"@de ;
   skos:prefLabel "Negotiating"@en ;
-  skos:notation "act.negotiate" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:definition "Mit anderen Beteiligten unterschiedliche Vorschläge oder Interessen zu einer Regelung bearbeiten."@de ;
@@ -212,71 +195,63 @@
 <https://w3id.org/szenariobaukasten/vocab/actions/act.present> a skos:Concept ;
   skos:prefLabel "Präsentieren"@de ;
   skos:prefLabel "Presenting"@en ;
-  skos:notation "act.present" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Ein Ergebnis oder eine Darstellung einem bezeichneten Publikum zugänglich machen."@de ;
-  skos:definition "Make a result or representation accessible to a specified audience."@en ;
+  skos:definition "Ein Ergebnis oder eine Darstellung einem Publikum zeigen."@de ;
+  skos:definition "Show a result or representation to an audience."@en ;
   skos:altLabel "vorstellen"@de ;
   skos:altLabel "present"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.read> a skos:Concept ;
   skos:prefLabel "Lesend erschließen"@de ;
   skos:prefLabel "Making sense through reading"@en ;
-  skos:notation "act.read" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Einen bezeichneten Text selbst lesen; Tiefe und Ergebnis werden zusätzlich im Handlungsvertrag bestimmt."@de ;
-  skos:definition "Read a specified text oneself; depth and outcome are additionally determined in the action contract."@en .
+  skos:definition "Einen Text selbst lesen und seinen Inhalt erfassen."@de ;
+  skos:definition "Read a text oneself and grasp its content."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.listen_watch> a skos:Concept ;
   skos:prefLabel "Eine Darbietung aufnehmen"@de ;
   skos:prefLabel "Taking in a presentation"@en ;
-  skos:notation "act.listen_watch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Eine bezeichnete Audio- oder Videodarbietung oder einen Vortrag rezipieren; Kanal, eigene Verarbeitung und Ergebnis gesondert beschreiben."@de ;
-  skos:definition "Take in a specified audio or video presentation or a talk; describe the channel, one's own processing and the outcome separately."@en .
+  skos:definition "Einen Vortrag, eine Vorführung, eine Ton- oder Videoaufnahme aufnehmen."@de ;
+  skos:definition "Take in a talk, a demonstration, or an audio or video recording."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.perform_artistic> a skos:Concept ;
   skos:prefLabel "Künstlerisch ausführen"@de ;
   skos:prefLabel "Performing artistically"@en ;
-  skos:notation "act.perform_artistic" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Eine benannte künstlerische Ausführung selbst vollziehen, beispielsweise singen oder darstellen; Improvisation und Neuschöpfung gegebenenfalls zusätzlich binden."@de ;
-  skos:definition "Carry out a named artistic performance oneself, for example singing or acting; additionally bind improvisation and new creation if applicable."@en .
+  skos:definition "Etwas Künstlerisches selbst ausführen, zum Beispiel singen, spielen oder darstellen."@de ;
+  skos:definition "Perform something artistic oneself, for example singing, playing or acting."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.give_feedback> a skos:Concept ;
   skos:prefLabel "Rückmeldung geben"@de ;
   skos:prefLabel "Giving feedback"@en ;
-  skos:notation "act.give_feedback" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Einer benannten Person Rückmeldung zu einem benannten Gegenstand geben; Beteiligte, Informationsgehalt und geplante Nutzung der Rückmeldung beschreiben."@de ;
-  skos:definition "Give a named person feedback on a named object; describe the participants, the information content and the intended use of the feedback."@en .
+  skos:definition "Einer Person Rückmeldung zu ihrer Arbeit oder ihrem Vorgehen geben."@de ;
+  skos:definition "Give a person feedback on their work or approach."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.ask> a skos:Concept ;
   skos:prefLabel "Fragen stellen"@de ;
   skos:prefLabel "Asking questions"@en ;
-  skos:notation "act.ask" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "Eigene Fragen zum bezeichneten Gegenstand stellen; Funktion und Qualität durch Aufgabe und Kriterien konkretisieren."@de ;
-  skos:definition "Ask one's own questions about the specified object; specify their function and quality through the task and criteria."@en .
+  skos:definition "Eigene Fragen zu einem Gegenstand stellen."@de ;
+  skos:definition "Ask one's own questions about an object."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/actions/act.communicate> a skos:Concept ;
   skos:prefLabel "Sich sprachlich verständigen"@de ;
   skos:prefLabel "Communicate in a language"@en ;
-  skos:notation "act.communicate" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/actions/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/actions/> ;
-  skos:definition "In einer bezeichneten Sprache mit einem Gegenüber frei sprechen oder schreiben, um sich zu verständigen (Gespräch führen, nachfragen, reagieren); Inhalt und Sprachniveau bestimmt die Aufgabe."@de ;
-  skos:definition "Speak or write freely in a specified language with a counterpart in order to communicate (holding a conversation, asking follow-up questions, responding); the task determines content and language level."@en ;
+  skos:definition "In einer bestimmten Sprache mit einem Gegenüber frei sprechen oder schreiben, um sich zu verständigen: ein Gespräch führen, nachfragen, reagieren."@de ;
+  skos:definition "Speak or write freely with a counterpart in a particular language in order to communicate: hold a conversation, ask follow-up questions, respond."@en ;
   skos:altLabel "Gespräch führen"@de ;
   skos:altLabel "hold a conversation"@en ;
   skos:altLabel "frei sprechen"@de ;
   skos:altLabel "speak freely"@en ;
   skos:altLabel "sich unterhalten"@de ;
   skos:altLabel "converse"@en .
-

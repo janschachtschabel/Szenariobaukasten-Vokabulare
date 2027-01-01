@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/aufgabe> a skos:Concept ;
   skos:prefLabel "auf richtig, falsch oder das Ergebnis"@de ;
   skos:prefLabel "right, wrong or the result"@en ;
-  skos:notation "aufgabe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/vorgehen> a skos:Concept ;
   skos:prefLabel "auf den Lösungsweg oder die Strategie"@de ;
   skos:prefLabel "the solution approach or strategy"@en ;
-  skos:notation "vorgehen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/selbststeuerung> a skos:Concept ;
   skos:prefLabel "auf das eigene Planen und Prüfen"@de ;
   skos:prefLabel "one's own planning and checking"@en ;
-  skos:notation "selbststeuerung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> .

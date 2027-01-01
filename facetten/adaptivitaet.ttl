@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> a skos:ConceptScheme ;
   dct:title "Adaptivität"@de ;
   dct:title "Adaptivity"@en ;
-  dct:description "Reaktion auf Lernunterschiede (Facette B3): wann angepasst wird, was angepasst wird und welche Zugangsoptionen bestehen."@de ;
-  dct:description "Response to learning differences (facet B3): when adaptation occurs, what is adapted and which access options exist."@en ;
+  dct:description "Wie eine Methode auf Unterschiede zwischen Lernenden reagiert: wann angepasst wird, was angepasst wird und welche Zugänge zur Wahl stehen."@de ;
+  dct:description "How a method responds to differences between learners: when adaptation takes place, what is adapted and which modes of access can be chosen."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -17,17 +17,17 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/differenzierung>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/zugang>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diffgegenstand> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/differenzierung> a skos:Concept ;
-  skos:prefLabel "Differenzierung"@de ;
-  skos:prefLabel "Differentiation"@en ;
-  skos:notation "differenzierung" ;
+  skos:prefLabel "Zeitpunkt der Anpassung"@de ;
+  skos:prefLabel "Timing of adaptation"@en ;
+  skos:definition "Ob vorab oder während der Arbeit angepasst wird."@de ;
+  skos:definition "Whether adaptation takes place in advance or during the work."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/uniform>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/makro>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/mikro> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/uniform> a skos:Concept ;
-  skos:prefLabel "uniform"@de ;
-  skos:prefLabel "uniform"@en ;
-  skos:notation "uniform" ;
+  skos:prefLabel "keine Anpassung"@de ;
+  skos:prefLabel "no adaptation"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/differenzierung> ;
   skos:definition "Gleiches Angebot für alle"@de ;
@@ -36,7 +36,6 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/makro> a skos:Concept ;
   skos:prefLabel "makro-adaptiv (vorab differenziert)"@de ;
   skos:prefLabel "macro-adaptive (differentiated in advance)"@en ;
-  skos:notation "makro" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/differenzierung> ;
   skos:definition "Vor der Durchführung nach Lernstand zugeteilte Aufgaben, Materialien oder Gruppen"@de ;
@@ -45,34 +44,34 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/mikro> a skos:Concept ;
   skos:prefLabel "mikro-adaptiv (Scaffolding & Fading)"@de ;
   skos:prefLabel "micro-adaptive (scaffolding & fading)"@en ;
-  skos:notation "mikro" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/differenzierung> ;
   skos:definition "Laufende Anpassung der Unterstützung in der Situation"@de ;
   skos:definition "Ongoing adaptation of support in the situation"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/zugang> a skos:Concept ;
-  skos:prefLabel "Zugangsoptionen"@de ;
-  skos:prefLabel "Access options"@en ;
-  skos:notation "zugang" ;
+  skos:prefLabel "Zugänge zur Wahl"@de ;
+  skos:prefLabel "Choice of access"@en ;
+  skos:definition "Ob Lernende selbst zwischen Zugängen wählen können."@de ;
+  skos:definition "Whether learners can choose between modes of access themselves."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/udl> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/udl> a skos:Concept ;
-  skos:prefLabel "Wahloptionen nach UDL"@de ;
-  skos:prefLabel "Choice options according to UDL"@en ;
-  skos:notation "udl" ;
+  skos:prefLabel "Wahlmöglichkeiten nach Universal Design for Learning (UDL)"@de ;
+  skos:prefLabel "Options according to Universal Design for Learning (UDL)"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/zugang> ;
-  skos:definition "Vorab angebotene Wahl bei Darstellung, Handlung und Ausdruck, Engagement"@de ;
-  skos:definition "Choice offered in advance regarding representation, action and expression, engagement"@en ;
+  skos:definition "Vorab angebotene Wahl bei Darstellung, Ausdruck und Beteiligung."@de ;
+  skos:definition "Choice offered in advance for representation, expression and engagement."@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/28-3> .
 
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diffgegenstand> a skos:Concept ;
-  skos:prefLabel "Angepasst wird"@de ;
+  skos:prefLabel "Gegenstand der Anpassung"@de ;
   skos:prefLabel "What is adapted"@en ;
-  skos:notation "diffgegenstand" ;
+  skos:definition "Was für einzelne Lernende oder Gruppen verändert wird."@de ;
+  skos:definition "What is changed for individual learners or groups."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:narrower <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-inhalt>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-prozess>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-produkt>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-tempo> .
@@ -80,7 +79,6 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-inhalt> a skos:Concept ;
   skos:prefLabel "Inhalt"@de ;
   skos:prefLabel "Content"@en ;
-  skos:notation "diff-inhalt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diffgegenstand> ;
   skos:definition "Niveau, Umfang oder Darstellung des Stoffs"@de ;
@@ -89,7 +87,6 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-prozess> a skos:Concept ;
   skos:prefLabel "Prozess"@de ;
   skos:prefLabel "Process"@en ;
-  skos:notation "diff-prozess" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diffgegenstand> ;
   skos:definition "Lernweg und Maß der Unterstützung"@de ;
@@ -98,7 +95,6 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-produkt> a skos:Concept ;
   skos:prefLabel "Produkt"@de ;
   skos:prefLabel "Product"@en ;
-  skos:notation "diff-produkt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diffgegenstand> ;
   skos:definition "Form des Ergebnisses"@de ;
@@ -107,142 +103,7 @@
 <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-tempo> a skos:Concept ;
   skos:prefLabel "Tempo"@de ;
   skos:prefLabel "Pace"@en ;
-  skos:notation "diff-tempo" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/> ;
   skos:broader <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diffgegenstand> ;
   skos:definition "Geschwindigkeit und Übungsumfang"@de ;
   skos:definition "Pace and amount of practice"@en .
-
-
-# Teilvokabular adaptivitaet__differenzierung
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> a skos:ConceptScheme ;
-  dct:title "Adaptivität – Differenzierung"@de ;
-  dct:title "Adaptivity – Differentiation"@en ;
-  dct:description "Vokabular „Adaptivität – Differenzierung“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Adaptivity – Differentiation” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/adaptivitaet/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/uniform>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/makro>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/mikro> .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/uniform> a skos:Concept ;
-  skos:prefLabel "uniform"@de ;
-  skos:prefLabel "uniform"@en ;
-  skos:notation "uniform" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> ;
-  skos:definition "Gleiches Angebot für alle"@de ;
-  skos:definition "Same offering for all"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/makro> a skos:Concept ;
-  skos:prefLabel "makro-adaptiv (vorab differenziert)"@de ;
-  skos:prefLabel "macro-adaptive (differentiated in advance)"@en ;
-  skos:notation "makro" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> ;
-  skos:definition "Vor der Durchführung nach Lernstand zugeteilte Aufgaben, Materialien oder Gruppen"@de ;
-  skos:definition "Tasks, materials or groups assigned by learning level before the activity"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/mikro> a skos:Concept ;
-  skos:prefLabel "mikro-adaptiv (Scaffolding & Fading)"@de ;
-  skos:prefLabel "micro-adaptive (scaffolding & fading)"@en ;
-  skos:notation "mikro" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__differenzierung/> ;
-  skos:definition "Laufende Anpassung der Unterstützung in der Situation"@de ;
-  skos:definition "Ongoing adaptation of support in the situation"@en .
-
-
-# Teilvokabular adaptivitaet__diffgegenstand
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> a skos:ConceptScheme ;
-  dct:title "Adaptivität – Angepasst wird"@de ;
-  dct:title "Adaptivity – What is adapted"@en ;
-  dct:description "Vokabular „Adaptivität – Angepasst wird“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Adaptivity – What is adapted” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/adaptivitaet/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-inhalt>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-prozess>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-produkt>, <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-tempo> .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-inhalt> a skos:Concept ;
-  skos:prefLabel "Inhalt"@de ;
-  skos:prefLabel "Content"@en ;
-  skos:notation "diff-inhalt" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:definition "Niveau, Umfang oder Darstellung des Stoffs"@de ;
-  skos:definition "Level, scope or presentation of the content"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-prozess> a skos:Concept ;
-  skos:prefLabel "Prozess"@de ;
-  skos:prefLabel "Process"@en ;
-  skos:notation "diff-prozess" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:definition "Lernweg und Maß der Unterstützung"@de ;
-  skos:definition "Learning path and degree of support"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-produkt> a skos:Concept ;
-  skos:prefLabel "Produkt"@de ;
-  skos:prefLabel "Product"@en ;
-  skos:notation "diff-produkt" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:definition "Form des Ergebnisses"@de ;
-  skos:definition "Form of the outcome"@en .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/diff-tempo> a skos:Concept ;
-  skos:prefLabel "Tempo"@de ;
-  skos:prefLabel "Pace"@en ;
-  skos:notation "diff-tempo" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__diffgegenstand/> ;
-  skos:definition "Geschwindigkeit und Übungsumfang"@de ;
-  skos:definition "Pace and amount of practice"@en .
-
-
-# Teilvokabular adaptivitaet__zugang
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix vann: <http://purl.org/vocab/vann/> .
-@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet__zugang/> a skos:ConceptScheme ;
-  dct:title "Adaptivität – Zugangsoptionen"@de ;
-  dct:title "Adaptivity – Access options"@en ;
-  dct:description "Vokabular „Adaptivität – Zugangsoptionen“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Adaptivity – Access options” of the Szenariobaukasten."@en ;
-  dct:creator "Jan Schachtschabel" ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/adaptivitaet/" ;
-  owl:versionInfo "4.1.0" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/adaptivitaet/udl> .
-
-<https://w3id.org/szenariobaukasten/vocab/adaptivitaet/udl> a skos:Concept ;
-  skos:prefLabel "Wahloptionen nach UDL"@de ;
-  skos:prefLabel "Choice options according to UDL"@en ;
-  skos:notation "udl" ;
-  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__zugang/> ;
-  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/adaptivitaet__zugang/> ;
-  skos:definition "Vorab angebotene Wahl bei Darstellung, Handlung und Ausdruck, Engagement"@de ;
-  skos:definition "Choice offered in advance regarding representation, action and expression, engagement"@en ;
-  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/28-3> .
-

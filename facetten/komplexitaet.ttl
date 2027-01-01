@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> a skos:ConceptScheme ;
   dct:title "Komplexität des Inhalts"@de ;
   dct:title "Content complexity"@en ;
-  dct:description "Eignung: Komplexität des Inhalts für die Lerngruppe (Anzahl und Verknüpfung der Elemente). Angabe der Lehrperson oder aus dem Text gelesen."@de ;
-  dct:description "Suitability: complexity of the content for the learning group (number and interconnection of elements). Specified by the teacher or read from the text."@en ;
+  dct:description "Wie viele Elemente der Inhalt für die Lerngruppe enthält und wie stark sie verknüpft sind."@de ;
+  dct:description "How many elements the content contains for the learning group and how strongly they are interconnected."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,8 @@
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/gering> a skos:Concept ;
   skos:prefLabel "gering"@de ;
   skos:prefLabel "low"@en ;
-  skos:notation "gering" ;
+  skos:definition "Wenige Elemente, die sich einzeln lernen lassen."@de ;
+  skos:definition "Few elements that can be learned separately."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   sbk:rang 0 .
@@ -27,7 +28,8 @@
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/mittel> a skos:Concept ;
   skos:prefLabel "mittel"@de ;
   skos:prefLabel "medium"@en ;
-  skos:notation "mittel" ;
+  skos:definition "Mehrere Elemente mit einigen Verbindungen."@de ;
+  skos:definition "Several elements with some connections."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   sbk:rang 1 .
@@ -35,8 +37,8 @@
 <https://w3id.org/szenariobaukasten/vocab/komplexitaet/hoch> a skos:Concept ;
   skos:prefLabel "hoch"@de ;
   skos:prefLabel "high"@en ;
-  skos:notation "hoch" ;
+  skos:definition "Viele Elemente, die nur im Zusammenhang verständlich sind."@de ;
+  skos:definition "Many elements that can only be understood in relation to each other."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/komplexitaet/> ;
   sbk:rang 2 .
-

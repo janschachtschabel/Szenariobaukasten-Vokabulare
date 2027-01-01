@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/weltbezug/> a skos:ConceptScheme ;
   dct:title "Weltbezug"@de ;
   dct:title "Relation to the world"@en ;
-  dct:description "Worauf sich die Lernhandlung richtet (Facette A3)."@de ;
-  dct:description "What the learning action is directed at (facet A3)."@en ;
+  dct:description "Womit setzen sich die Lernenden auseinander?"@de ;
+  dct:description "What do the learners engage with?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -17,30 +17,33 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/weltbezug/gegenstand>, <https://w3id.org/szenariobaukasten/vocab/weltbezug/selbst>, <https://w3id.org/szenariobaukasten/vocab/weltbezug/andere>, <https://w3id.org/szenariobaukasten/vocab/weltbezug/gesellschaft> .
 
 <https://w3id.org/szenariobaukasten/vocab/weltbezug/gegenstand> a skos:Concept ;
-  skos:prefLabel "Gegenstand & Material"@de ;
-  skos:prefLabel "Subject matter & material"@en ;
-  skos:notation "gegenstand" ;
+  skos:prefLabel "Gegenstand und Material"@de ;
+  skos:prefLabel "Subject matter and material"@en ;
+  skos:definition "Mit einer Sache: Text, Material, Aufgabe, Phänomen."@de ;
+  skos:definition "With a thing: text, material, task, phenomenon."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/weltbezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/weltbezug/> .
 
 <https://w3id.org/szenariobaukasten/vocab/weltbezug/selbst> a skos:Concept ;
-  skos:prefLabel "Selbst"@de ;
-  skos:prefLabel "Self"@en ;
-  skos:notation "selbst" ;
+  skos:prefLabel "Die eigene Person"@de ;
+  skos:prefLabel "Oneself"@en ;
+  skos:definition "Mit sich selbst, dem eigenen Lernen oder Erleben."@de ;
+  skos:definition "With oneself, one's own learning or experience."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/weltbezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/weltbezug/> .
 
 <https://w3id.org/szenariobaukasten/vocab/weltbezug/andere> a skos:Concept ;
-  skos:prefLabel "Andere"@de ;
-  skos:prefLabel "Others"@en ;
-  skos:notation "andere" ;
+  skos:prefLabel "Andere Menschen"@de ;
+  skos:prefLabel "Other people"@en ;
+  skos:definition "Mit anderen Personen und dem Miteinander."@de ;
+  skos:definition "With other people and how they interact."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/weltbezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/weltbezug/> .
 
 <https://w3id.org/szenariobaukasten/vocab/weltbezug/gesellschaft> a skos:Concept ;
   skos:prefLabel "Gesellschaft"@de ;
   skos:prefLabel "Society"@en ;
-  skos:notation "gesellschaft" ;
+  skos:definition "Mit gesellschaftlichen Fragen und Gruppen außerhalb der Lerngruppe."@de ;
+  skos:definition "With social issues and groups outside the learning group."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/weltbezug/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/weltbezug/> .
-

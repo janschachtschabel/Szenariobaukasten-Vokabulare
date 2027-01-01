@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/am-stueck> a skos:Concept ;
   skos:prefLabel "an einem Termin"@de ;
   skos:prefLabel "in one session"@en ;
-  skos:notation "am-stueck" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/verteilt> a skos:Concept ;
   skos:prefLabel "über mehrere Termine mit Abstand wiederholt oder fortgeführt"@de ;
   skos:prefLabel "repeated or continued over several spaced sessions"@en ;
-  skos:notation "verteilt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> .

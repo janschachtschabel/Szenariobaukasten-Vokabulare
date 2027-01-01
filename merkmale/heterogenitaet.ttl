@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/aehnlich> a skos:Concept ;
   skos:prefLabel "ähnlicher Stand"@de ;
   skos:prefLabel "similar level"@en ;
-  skos:notation "aehnlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/verschieden> a skos:Concept ;
   skos:prefLabel "deutlich verschiedener Stand oder verschiedenes Alter"@de ;
   skos:prefLabel "clearly different levels or different ages"@en ;
-  skos:notation "verschieden" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> .

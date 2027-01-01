@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/gleich> a skos:Concept ;
   skos:prefLabel "alle dasselbe"@de ;
   skos:prefLabel "all the same"@en ;
-  skos:notation "gleich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/geteilt> a skos:Concept ;
   skos:prefLabel "Teilthemen werden aufgeteilt"@de ;
   skos:prefLabel "subtopics are divided up"@en ;
-  skos:notation "geteilt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> .

@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/lehrkraft> a skos:Concept ;
   skos:prefLabel "Reihenfolge und Zeit sind für alle gleich"@de ;
   skos:prefLabel "sequence and time are the same for everyone"@en ;
-  skos:notation "lehrkraft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/teilweise> a skos:Concept ;
   skos:prefLabel "ein Teil ist frei, etwa die Reihenfolge der Stationen"@de ;
   skos:prefLabel "part of it is free, such as the order of the stations"@en ;
-  skos:notation "teilweise" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/lernende> a skos:Concept ;
   skos:prefLabel "jede Person teilt sich Arbeit und Zeit selbst ein"@de ;
   skos:prefLabel "each person organizes their own work and time"@en ;
-  skos:notation "lernende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> .

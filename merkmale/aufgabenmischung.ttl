@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/gleichartig> a skos:Concept ;
   skos:prefLabel "gleiche Aufgaben hintereinander"@de ;
   skos:prefLabel "the same tasks one after another"@en ;
-  skos:notation "gleichartig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/gemischt> a skos:Concept ;
   skos:prefLabel "verschiedene Aufgabentypen wechseln sich ab"@de ;
   skos:prefLabel "different task types alternate"@en ;
-  skos:notation "gemischt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> .

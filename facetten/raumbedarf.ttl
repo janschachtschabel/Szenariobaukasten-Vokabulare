@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> a skos:ConceptScheme ;
   dct:title "Raumbedarf"@de ;
   dct:title "Room requirements"@en ;
-  dct:description "Raumeigenschaften, die eine Methode braucht (Lernumgebung). Alle Einträge müssen erfüllt sein; leer heißt: kein besonderer Bedarf an den Raum."@de ;
-  dct:description "Room features that a method needs (learning environment). All entries must be met; empty means: no special requirements for the room."@en ;
+  dct:description "Welche Eigenschaften ein Raum haben muss, damit eine Methode darin möglich ist. Ohne Angabe stellt die Methode keine besonderen Ansprüche."@de ;
+  dct:description "Which features a room must have for a method to be possible in it. Without a value the method makes no special demands."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/schreibplatz> a skos:Concept ;
   skos:prefLabel "Schreibplatz"@de ;
   skos:prefLabel "Writing space"@en ;
-  skos:notation "schreibplatz" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:definition "Tisch oder Arbeitsfläche zum Schreiben für jede Person"@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/stellflaeche> a skos:Concept ;
   skos:prefLabel "Stellfläche"@de ;
   skos:prefLabel "Space to set things up"@en ;
-  skos:notation "stellflaeche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:definition "Freie Fläche zum Stehen, Gehen oder für Stuhlkreise, im Klassenraum durch Umräumen"@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/bewegungsflaeche> a skos:Concept ;
   skos:prefLabel "Bewegungsfläche"@de ;
   skos:prefLabel "Space for movement"@en ;
-  skos:notation "bewegungsflaeche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:definition "Große freie Fläche zum Laufen und Spielen"@de ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/wandflaeche> a skos:Concept ;
   skos:prefLabel "Wand- oder Tafelfläche"@de ;
   skos:prefLabel "Wall or board space"@en ;
-  skos:notation "wandflaeche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:definition "Wand, Tafel oder Pinnwand zum Aufhängen und Anschreiben"@de ;
@@ -55,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/fachausstattung> a skos:Concept ;
   skos:prefLabel "Fachausstattung"@de ;
   skos:prefLabel "Specialist equipment"@en ;
-  skos:notation "fachausstattung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:definition "Werkstatt, Labor, Küche, Instrumente oder Rechner"@de ;
@@ -64,9 +59,7 @@
 <https://w3id.org/szenariobaukasten/vocab/raumbedarf/aussenort> a skos:Concept ;
   skos:prefLabel "Ort außerhalb des Gebäudes"@de ;
   skos:prefLabel "Location outside the building"@en ;
-  skos:notation "aussenort" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumbedarf/> ;
   skos:definition "Schulhof, Gelände, Betrieb oder außerschulischer Ort"@de ;
   skos:definition "Schoolyard, grounds, company or out-of-school site"@en .
-

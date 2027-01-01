@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/support_types/> a skos:ConceptScheme ;
-  dct:title "Funktion einer konkreten Hilfe"@de ;
-  dct:title "Function of a concrete support"@en ;
-  dct:description "Vokabular „Funktion einer konkreten Hilfe“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Function of a concrete support” of the Szenariobaukasten."@en ;
+  dct:title "Wirkweise einer Hilfe"@de ;
+  dct:title "How an aid works"@en ;
+  dct:description "Was eine Hilfe für die Lernenden leistet und wie viel der eigentlichen Arbeit bei ihnen bleibt."@de ;
+  dct:description "What an aid does for the learners and how much of the actual work remains with them."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/support_types/" ;
@@ -19,44 +19,39 @@
 <https://w3id.org/szenariobaukasten/vocab/support_types/support.access> a skos:Concept ;
   skos:prefLabel "Zugang eröffnen"@de ;
   skos:prefLabel "Opening up access"@en ;
-  skos:notation "support.access" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
-  skos:definition "Die Hilfe ermöglicht Zugriff oder Ausdruck, während die relevante Zielhandlung bei der Person bleibt."@de ;
-  skos:definition "The support enables access or expression, while the relevant target action remains with the person."@en ;
+  skos:definition "Die Hilfe macht Material oder Ausdruck zugänglich. Die eigentliche Leistung bleibt bei der lernenden Person."@de ;
+  skos:definition "The aid makes material or expression accessible. The actual achievement remains with the learner."@en ;
   skos:altLabel "Zugangshilfe"@de ;
   skos:altLabel "Access aid"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/support_types/support.guidance> a skos:Concept ;
   skos:prefLabel "Vorgehen anleiten"@de ;
   skos:prefLabel "Guiding the procedure"@en ;
-  skos:notation "support.guidance" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
-  skos:definition "Die Hilfe liefert Informationen, Hinweise, Beispiele oder Schrittstruktur für die Bearbeitung."@de ;
-  skos:definition "The support provides information, hints, examples or a step structure for working on the task."@en ;
+  skos:definition "Die Hilfe gibt Informationen, Hinweise, Beispiele oder Schritte für die Bearbeitung."@de ;
+  skos:definition "The aid provides information, hints, examples or steps for working on the task."@en ;
   skos:altLabel "Anleitung"@de ;
   skos:altLabel "Guidance"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/support_types/support.scaffold> a skos:Concept ;
   skos:prefLabel "Fachliche Bearbeitung stützen"@de ;
   skos:prefLabel "Supporting subject-specific work"@en ;
-  skos:notation "support.scaffold" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
-  skos:definition "Die Hilfe übernimmt begrenzte Teilfunktionen oder bietet ein fachliches Gerüst für eine selbst ausgeführte Tätigkeit."@de ;
-  skos:definition "The support takes over limited subfunctions or offers a subject-specific scaffold for an activity carried out by oneself."@en ;
+  skos:definition "Die Hilfe übernimmt einen begrenzten Teil oder gibt ein fachliches Gerüst für die eigene Arbeit."@de ;
+  skos:definition "The aid takes over a limited part or provides a subject-specific scaffold for one's own work."@en ;
   skos:altLabel "Gerüst"@de ;
   skos:altLabel "Scaffold"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/support_types/support.delegation> a skos:Concept ;
   skos:prefLabel "Teilhandlung übertragen"@de ;
   skos:prefLabel "Delegating a partial action"@en ;
-  skos:notation "support.delegation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
-  skos:definition "Eine ausdrücklich bezeichnete Teilhandlung wird einem anderen Akteur übertragen."@de ;
-  skos:definition "An explicitly named partial action is delegated to another actor."@en ;
+  skos:definition "Ein klar benannter Teil der Arbeit wird einer anderen Person oder einem Gerät übertragen."@de ;
+  skos:definition "A clearly named part of the work is handed over to another person or a device."@en ;
   skos:altLabel "Aufgabe abgeben"@de ;
   skos:altLabel "Handing over a task"@en .
-

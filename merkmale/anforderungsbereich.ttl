@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/eins> a skos:Concept ;
   skos:prefLabel "wiedergeben und Bekanntes ausführen"@de ;
   skos:prefLabel "reproducing and carrying out familiar tasks"@en ;
-  skos:notation "eins" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/zwei> a skos:Concept ;
   skos:prefLabel "Zusammenhänge erklären, Gelerntes anwenden"@de ;
   skos:prefLabel "explaining relationships, applying what has been learned"@en ;
-  skos:notation "zwei" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/drei> a skos:Concept ;
   skos:prefLabel "verallgemeinern, begründet urteilen, eigene Lösungen entwickeln"@de ;
   skos:prefLabel "generalizing, making reasoned judgments, developing one's own solutions"@en ;
-  skos:notation "drei" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> .

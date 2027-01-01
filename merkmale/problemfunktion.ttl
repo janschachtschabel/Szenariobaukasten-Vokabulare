@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/keine> a skos:Concept ;
   skos:prefLabel "es kommt kein Problem oder Fall vor"@de ;
   skos:prefLabel "there is no problem or case"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/aufhaenger> a skos:Concept ;
   skos:prefLabel "es weckt nur Interesse, danach wird erklärt"@de ;
   skos:prefLabel "it only sparks interest, then things are explained"@en ;
-  skos:notation "aufhaenger" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/lernanlass> a skos:Concept ;
   skos:prefLabel "um es zu lösen, müssen sich die Lernenden neues Wissen erarbeiten"@de ;
   skos:prefLabel "to solve it, learners have to work out new knowledge"@en ;
-  skos:notation "lernanlass" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/anwendung> a skos:Concept ;
   skos:prefLabel "bekanntes Wissen wird daran angewendet"@de ;
   skos:prefLabel "known knowledge is applied to it"@en ;
-  skos:notation "anwendung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> .

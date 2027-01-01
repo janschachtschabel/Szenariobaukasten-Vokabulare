@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/einzelaspekt> a skos:Concept ;
   skos:prefLabel "ein Begriff, eine Regel, ein Text"@de ;
   skos:prefLabel "one term, one rule, one text"@en ;
-  skos:notation "einzelaspekt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/thema> a skos:Concept ;
   skos:prefLabel "ein Thema mit mehreren Aspekten"@de ;
   skos:prefLabel "one topic with several aspects"@en ;
-  skos:notation "thema" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/themenfeld> a skos:Concept ;
   skos:prefLabel "ein ganzes Gebiet"@de ;
   skos:prefLabel "an entire field"@en ;
-  skos:notation "themenfeld" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> .

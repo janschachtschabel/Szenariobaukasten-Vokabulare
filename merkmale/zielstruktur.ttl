@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/gemeinsam> a skos:Concept ;
   skos:prefLabel "alle erreichen dasselbe Ziel"@de ;
   skos:prefLabel "everyone reaches the same goal"@en ;
-  skos:notation "gemeinsam" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/mindestziel> a skos:Concept ;
   skos:prefLabel "gemeinsamer Kern, einige gehen weiter"@de ;
   skos:prefLabel "shared core, some go further"@en ;
-  skos:notation "mindestziel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/zieldifferent> a skos:Concept ;
-  skos:prefLabel "einzelne haben eigene Ziele, im Text nur bei ausdrücklicher Nennung"@de ;
-  skos:prefLabel "individuals have their own goals, in the text only if explicitly stated"@en ;
-  skos:notation "zieldifferent" ;
+  skos:prefLabel "einzelne haben eigene Ziele"@de ;
+  skos:prefLabel "some have their own goals"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> .

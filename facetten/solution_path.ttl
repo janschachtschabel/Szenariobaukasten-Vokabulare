@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/solution_path/> a skos:ConceptScheme ;
   dct:title "Vorgabe des Bearbeitungswegs"@de ;
   dct:title "Specification of the solution path"@en ;
-  dct:description "Vokabular „Vorgabe des Bearbeitungswegs“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Specification of the solution path” of the Szenariobaukasten."@en ;
+  dct:description "Wie weit eine Aufgabe vorgibt, auf welchem Weg sie zu bearbeiten ist."@de ;
+  dct:description "To what extent a task specifies how it is to be worked on."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/solution_path/" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/solution_path/path.prescribed> a skos:Concept ;
   skos:prefLabel "Weg vorgegeben"@de ;
   skos:prefLabel "Path specified"@en ;
-  skos:notation "path.prescribed" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/solution_path/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/solution_path/> ;
   skos:definition "Wesentliche Bearbeitungsschritte sind im Auftrag vorgegeben."@de ;
@@ -30,7 +29,6 @@
 <https://w3id.org/szenariobaukasten/vocab/solution_path/path.selectable> a skos:Concept ;
   skos:prefLabel "Aus Wegen wählbar"@de ;
   skos:prefLabel "Choice from paths"@en ;
-  skos:notation "path.selectable" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/solution_path/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/solution_path/> ;
   skos:definition "Mehrere bezeichnete oder begrenzte Wege stehen zur Auswahl."@de ;
@@ -41,11 +39,9 @@
 <https://w3id.org/szenariobaukasten/vocab/solution_path/path.develop> a skos:Concept ;
   skos:prefLabel "Weg zu entwickeln"@de ;
   skos:prefLabel "Path to be developed"@en ;
-  skos:notation "path.develop" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/solution_path/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/solution_path/> ;
   skos:definition "Die Bearbeitenden sollen einen wesentlichen Teil des Vorgehens selbst entwickeln."@de ;
   skos:definition "Those working on the task are to develop a substantial part of the procedure themselves."@en ;
   skos:altLabel "offener Lösungsweg"@de ;
   skos:altLabel "open solution path"@en .
-

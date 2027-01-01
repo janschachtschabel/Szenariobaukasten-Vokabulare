@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> a skos:ConceptScheme ;
-  dct:title "Kompositionsoperator"@de ;
-  dct:title "Composition operator"@en ;
-  dct:description "Wie Bausteine kombiniert werden."@de ;
-  dct:description "How building blocks are combined."@en ;
+  dct:title "Verbindung von Bausteinen"@de ;
+  dct:title "Combining building blocks"@en ;
+  dct:description "Auf welche Weise Methoden und Abläufe zu einem größeren Ganzen verbunden werden."@de ;
+  dct:description "In which ways methods and sequences are combined into a larger whole."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -17,57 +17,50 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/sequenz>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/schachtelung>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/parallel>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/wiederkehr>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/alternative>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/verweis> .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/sequenz> a skos:Concept ;
-  skos:prefLabel "Sequenz"@de ;
-  skos:prefLabel "Sequence"@en ;
-  skos:notation "sequenz" ;
+  skos:prefLabel "Nacheinander"@de ;
+  skos:prefLabel "In sequence"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
-  skos:definition "Bausteine folgen nacheinander"@de ;
-  skos:definition "Building blocks follow one another"@en .
+  skos:definition "Bausteine folgen aufeinander."@de ;
+  skos:definition "Building blocks follow one another."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/schachtelung> a skos:Concept ;
-  skos:prefLabel "Schachtelung"@de ;
-  skos:prefLabel "Nesting"@en ;
-  skos:notation "schachtelung" ;
+  skos:prefLabel "Ineinander"@de ;
+  skos:prefLabel "Nested"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
-  skos:definition "Ein Baustein füllt einen Slot eines Bausteins höherer Reichweite"@de ;
-  skos:definition "A building block fills a slot of a building block of wider scope"@en .
+  skos:definition "Ein Baustein füllt eine Phase eines größeren Bausteins."@de ;
+  skos:definition "A building block fills a phase of a larger one."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/parallel> a skos:Concept ;
-  skos:prefLabel "Parallel"@de ;
-  skos:prefLabel "Parallel"@en ;
-  skos:notation "parallel" ;
+  skos:prefLabel "Nebeneinander"@de ;
+  skos:prefLabel "In parallel"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:definition "Ein Begleitstrang läuft neben dem Hauptablauf"@de ;
   skos:definition "An accompanying strand runs alongside the main sequence"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/wiederkehr> a skos:Concept ;
-  skos:prefLabel "Wiederkehr"@de ;
-  skos:prefLabel "Recurrence"@en ;
-  skos:notation "wiederkehr" ;
+  skos:prefLabel "Wiederkehrend"@de ;
+  skos:prefLabel "Recurring"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
-  skos:definition "Ein Baustein kehrt verteilt mehrfach wieder"@de ;
-  skos:definition "A building block recurs several times, spaced out"@en ;
+  skos:definition "Ein Baustein kommt mit Abstand mehrmals vor."@de ;
+  skos:definition "A building block occurs several times with intervals in between."@en ;
   skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/37-5> .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/alternative> a skos:Concept ;
-  skos:prefLabel "Alternative"@de ;
-  skos:prefLabel "Alternative"@en ;
-  skos:notation "alternative" ;
+  skos:prefLabel "Wahlweise"@de ;
+  skos:prefLabel "Alternatively"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
-  skos:definition "Adaptive Verzweigung nach Diagnose oder Wahl"@de ;
-  skos:definition "Adaptive branching based on diagnosis or choice"@en .
+  skos:definition "Je nach Lernstand oder Wahl geht es unterschiedlich weiter."@de ;
+  skos:definition "Depending on learning level or choice, the sequence continues differently."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/verweis> a skos:Concept ;
-  skos:prefLabel "Verweis"@de ;
-  skos:prefLabel "Reference"@en ;
-  skos:notation "verweis" ;
+  skos:prefLabel "Als Ganzes eingebunden"@de ;
+  skos:prefLabel "Embedded as a whole"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
-  skos:definition "Ein vollständiges Arrangement wird in eines höherer Reichweite eingebunden"@de ;
-  skos:definition "A complete arrangement is embedded in one of wider scope"@en .
-
+  skos:definition "Ein vollständiges Vorhaben wird Teil eines größeren, etwa eine Reihe in einem Kurs."@de ;
+  skos:definition "A complete undertaking becomes part of a larger one, such as a series within a course."@en .

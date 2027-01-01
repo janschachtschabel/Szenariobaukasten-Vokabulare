@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/ja> a skos:Concept ;
   skos:prefLabel "typische Fehler oder falsche Vorstellungen werden aufgegriffen"@de ;
   skos:prefLabel "typical errors or misconceptions are addressed"@en ;
-  skos:notation "ja" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/nein> a skos:Concept ;
   skos:prefLabel "sie spielen keine besondere Rolle"@de ;
   skos:prefLabel "they play no particular role"@en ;
-  skos:notation "nein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> .

@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/> a skos:ConceptScheme ;
-  dct:title "Situationssignal"@de ;
-  dct:title "Situation signal"@en ;
-  dct:description "Szenario: Merkmal der Anfrage, das die App aus Text und Feldern liest."@de ;
-  dct:description "Scenario: feature of the request that the app reads from text and fields."@en ;
+  dct:title "Situationsmerkmale einer Anfrage"@de ;
+  dct:title "Situation features of a request"@en ;
+  dct:description "Umstände, die der Szenariobaukasten aus einer Anfrage abliest und bei der Auswahl berücksichtigt, etwa fehlende Geräte oder ein sensibles Thema."@de ;
+  dct:description "Circumstances that the Szenariobaukasten reads from a request and takes into account in the selection, such as missing devices or a sensitive topic."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/sensibel> a skos:Concept ;
   skos:prefLabel "Sensibles Thema"@de ;
   skos:prefLabel "Sensitive topic"@en ;
-  skos:notation "sensibel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Thema mit Schutzbedarf (Mobbing, Sexualität, Gewalt, Sucht, Diskriminierung): keine öffentliche Positionierung."@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/gefahrstoff> a skos:Concept ;
   skos:prefLabel "Gefahrstoffe oder offene Flamme"@de ;
   skos:prefLabel "Hazardous substances or open flame"@en ;
-  skos:notation "gefahrstoff" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Stunde arbeitet mit Gefahrstoffen, Säuren oder offener Flamme."@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/gefahrstoff-ungeschuetzt> a skos:Concept ;
   skos:prefLabel "Gefahrstoffe ohne Schutzausstattung"@de ;
   skos:prefLabel "Hazardous substances without protective equipment"@en ;
-  skos:notation "gefahrstoff-ungeschuetzt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Gefahrstoffe in einem Raum ohne Abzug oder Schutzbrillen."@de ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/maschinensicherheit> a skos:Concept ;
   skos:prefLabel "Maschinen- und Arbeitssicherheit"@de ;
   skos:prefLabel "Machine and occupational safety"@en ;
-  skos:notation "maschinensicherheit" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Sicherheitsunterweisung an Maschinen; die Anleitung bleibt bei der Fachkraft."@de ;
@@ -55,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/hoerbeeintraechtigung> a skos:Concept ;
   skos:prefLabel "Hörbeeinträchtigung oder schlechte Akustik"@de ;
   skos:prefLabel "Hearing impairment or poor acoustics"@en ;
-  skos:notation "hoerbeeintraechtigung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Lernende mit Hörbeeinträchtigung oder ein halliger Raum: rein auditive Darbietung meiden."@de ;
@@ -64,7 +59,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/uk-kommunikation> a skos:Concept ;
   skos:prefLabel "Unterstützte Kommunikation (UK / Talker)"@de ;
   skos:prefLabel "Augmentative and alternative communication (AAC / talker)"@en ;
-  skos:notation "uk-kommunikation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Lernende nutzen Unterstützte Kommunikation (Talker, Gebärden, Bildsymbole): schnelle rein lautsprachliche Tempo-Methoden meiden."@de ;
@@ -73,7 +67,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/kein-pc-text> a skos:Concept ;
   skos:prefLabel "Keine Rechner (im Text)"@de ;
   skos:prefLabel "No computers (in the text)"@en ;
-  skos:notation "kein-pc-text" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text schließt Rechner, Laptops oder Tablets aus."@de ;
@@ -82,7 +75,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/kein-pc> a skos:Concept ;
   skos:prefLabel "Keine Rechner"@de ;
   skos:prefLabel "No computers"@en ;
-  skos:notation "kein-pc" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Für die Lernenden stehen keine Rechner zur Verfügung."@de ;
@@ -91,7 +83,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/ohne-internet> a skos:Concept ;
   skos:prefLabel "Ohne Internet"@de ;
   skos:prefLabel "Without internet"@en ;
-  skos:notation "ohne-internet" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Anfrage schließt Internet aus."@de ;
@@ -100,7 +91,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/technik-nicht-gefragt> a skos:Concept ;
   skos:prefLabel "Technik nicht erwähnt"@de ;
   skos:prefLabel "Technology not mentioned"@en ;
-  skos:notation "technik-nicht-gefragt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Anfrage nennt weder Geräte noch digitale Arbeit."@de ;
@@ -109,7 +99,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/programmieren> a skos:Concept ;
   skos:prefLabel "Programmieren"@de ;
   skos:prefLabel "Programming"@en ;
-  skos:notation "programmieren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Das Thema ist Programmieren oder Code."@de ;
@@ -118,7 +107,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/programmieren-im-rechnerraum> a skos:Concept ;
   skos:prefLabel "Programmieren im Rechnerraum"@de ;
   skos:prefLabel "Programming in the computer room"@en ;
-  skos:notation "programmieren-im-rechnerraum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Programmieren im Computerraum mit Rechnern: Plakat- und Posterarbeit passt nicht."@de ;
@@ -127,7 +115,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/rechnerraum> a skos:Concept ;
   skos:prefLabel "Arbeit im Rechnerraum"@de ;
   skos:prefLabel "Work in the computer room"@en ;
-  skos:notation "rechnerraum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Stunde findet im Computerraum statt: Laborexperimente mit Fachausstattung passen dort nicht."@de ;
@@ -136,7 +123,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/medienproduktion> a skos:Concept ;
   skos:prefLabel "Medienproduktion gewünscht"@de ;
   skos:prefLabel "Media production requested"@en ;
-  skos:notation "medienproduktion" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Anfrage nennt ein Medienprodukt (Podcast, Film, Erklärvideo)."@de ;
@@ -145,7 +131,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/schrift-gering> a skos:Concept ;
   skos:prefLabel "Sehr geringe Schriftsprache"@de ;
   skos:prefLabel "Very low literacy"@en ;
-  skos:notation "schrift-gering" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Kaum alphabetisiert, einfache Sprache oder starke Leseschwierigkeiten."@de ;
@@ -154,7 +139,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/kreativ> a skos:Concept ;
   skos:prefLabel "Ideenfindung gewünscht"@de ;
   skos:prefLabel "Ideation requested"@en ;
-  skos:notation "kreativ" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Anfrage verlangt Ideen, Kreativität oder Erfindung."@de ;
@@ -163,7 +147,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/test> a skos:Concept ;
   skos:prefLabel "Leistungsüberprüfung"@de ;
   skos:prefLabel "Performance assessment"@en ;
-  skos:notation "test" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Die Stunde enthält eine Prüfung, einen Test oder eine Benotung."@de ;
@@ -172,7 +155,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/praktisch-motorisch> a skos:Concept ;
   skos:prefLabel "Praktischer oder motorischer Kontext"@de ;
   skos:prefLabel "Practical or motor context"@en ;
-  skos:notation "praktisch-motorisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Sport, Ästhetik, ein psychomotorischer Schritt oder praktisches Arbeiten."@de ;
@@ -181,7 +163,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/praxis-handwerk> a skos:Concept ;
   skos:prefLabel "Handwerk, Küche oder Sport"@de ;
   skos:prefLabel "Crafts, kitchen or sports"@en ;
-  skos:notation "praxis-handwerk" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Praktische Stunde in Küche, Werkstatt oder Sport: reine Diskursmethoden passen nicht."@de ;
@@ -190,7 +171,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/klasse-1> a skos:Concept ;
   skos:prefLabel "Klasse 1"@de ;
   skos:prefLabel "Grade 1"@en ;
-  skos:notation "klasse-1" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Erste Klasse der Primarstufe."@de ;
@@ -199,7 +179,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/klasse-2> a skos:Concept ;
   skos:prefLabel "Klasse 2"@de ;
   skos:prefLabel "Grade 2"@en ;
-  skos:notation "klasse-2" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Zweite Klasse der Primarstufe."@de ;
@@ -208,7 +187,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/klasse-5-6> a skos:Concept ;
   skos:prefLabel "Klasse 5 oder 6"@de ;
   skos:prefLabel "Grade 5 or 6"@en ;
-  skos:notation "klasse-5-6" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Erste Jahrgänge der Sekundarstufe I."@de ;
@@ -217,7 +195,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/kontroverse> a skos:Concept ;
   skos:prefLabel "Kontroverse oder Meinungsfrage"@de ;
   skos:prefLabel "Controversy or question of opinion"@en ;
-  skos:notation "kontroverse" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Das Thema verlangt Positionen, Werturteile oder eine Debatte."@de ;
@@ -226,7 +203,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/theorie-wirtschaft-ethik> a skos:Concept ;
   skos:prefLabel "Theorie in Wirtschaft, Recht oder Ethik"@de ;
   skos:prefLabel "Theory in economics, law or ethics"@en ;
-  skos:notation "theorie-wirtschaft-ethik" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Rein theoretische Stunde (Rechnungswesen, Recht, Ethik): Vorführmethoden passen nicht."@de ;
@@ -235,7 +211,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/fachanker-nawi-technik> a skos:Concept ;
   skos:prefLabel "Naturwissenschaftlicher Anlass"@de ;
   skos:prefLabel "Science occasion"@en ;
-  skos:notation "fachanker-nawi-technik" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text nennt Experiment, Versuch oder ein naturwissenschaftliches Fach."@de ;
@@ -244,7 +219,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/fachanker-aesthetik> a skos:Concept ;
   skos:prefLabel "Ästhetischer Anlass"@de ;
   skos:prefLabel "Aesthetic occasion"@en ;
-  skos:notation "fachanker-aesthetik" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text nennt Kunst, Musik, Theater oder Gestaltung."@de ;
@@ -253,7 +227,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/zeichnen-ohne-bewegung> a skos:Concept ;
   skos:prefLabel "Zeichnen ohne Bewegung"@de ;
   skos:prefLabel "Drawing without movement"@en ;
-  skos:notation "zeichnen-ohne-bewegung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Bildnerische Stunde (Zeichnen, Bildanalyse) ohne Tanz, Theater oder Sport."@de ;
@@ -262,7 +235,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/perspektivkonstruktion> a skos:Concept ;
   skos:prefLabel "Konstruktives Zeichnen"@de ;
   skos:prefLabel "Technical drawing"@en ;
-  skos:notation "perspektivkonstruktion" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Zentralperspektive oder Konstruktion mit Lineal und Geodreieck."@de ;
@@ -271,7 +243,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/theater> a skos:Concept ;
   skos:prefLabel "Theater oder Szene"@de ;
   skos:prefLabel "Theater or scene"@en ;
-  skos:notation "theater" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text nennt Theater, Szene oder Rollenspiel."@de ;
@@ -280,7 +251,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/karikatur> a skos:Concept ;
   skos:prefLabel "Karikatur oder Bildanalyse"@de ;
   skos:prefLabel "Caricature or image analysis"@en ;
-  skos:notation "karikatur" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text nennt Karikatur, Satire oder Bildanalyse."@de ;
@@ -289,7 +259,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/tandem> a skos:Concept ;
   skos:prefLabel "Sprachtandem"@de ;
   skos:prefLabel "Language tandem"@en ;
-  skos:notation "tandem" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text nennt Tandem, Zweisprachigkeit oder Sprachpartner, oder die Stunde ist eine Sprachstunde."@de ;
@@ -298,7 +267,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/latein> a skos:Concept ;
   skos:prefLabel "Alte Sprache"@de ;
   skos:prefLabel "Ancient language"@en ;
-  skos:notation "latein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Latein oder Altgriechisch: keine Sprechpartner im Tandem."@de ;
@@ -307,7 +275,6 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/beratungskontext> a skos:Concept ;
   skos:prefLabel "Beratungsberuf"@de ;
   skos:prefLabel "Counseling profession"@en ;
-  skos:notation "beratungskontext" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Supervision, Fallberatung oder ein pädagogischer, pflegerischer, therapeutischer Beruf."@de ;
@@ -316,9 +283,7 @@
 <https://w3id.org/szenariobaukasten/vocab/situationssignal/debatte> a skos:Concept ;
   skos:prefLabel "Debatte"@de ;
   skos:prefLabel "Debate"@en ;
-  skos:notation "debatte" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/situationssignal/> ;
   skos:definition "Der Text nennt eine Debatte, Pro und Contra oder eine Streitfrage, oder das Thema ist kontrovers."@de ;
   skos:definition "The text names a debate, pro and con or a contentious issue, or the topic is controversial."@en .
-

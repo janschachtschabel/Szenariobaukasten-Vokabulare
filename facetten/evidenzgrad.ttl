@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> a skos:ConceptScheme ;
   dct:title "Evidenzgrad"@de ;
   dct:title "Evidence level"@en ;
-  dct:description "Güte der Evidenz für eine Aussage. Der Grad gilt für die genannte Geltung, nicht für jede Bildungsstufe."@de ;
-  dct:description "Quality of the evidence for a claim. The level applies to the stated scope of validity, not to every educational level."@en ;
+  dct:description "Wie gut eine Aussage zur Wirksamkeit durch Forschung belegt ist. Der Grad gilt nur für die untersuchten Bedingungen, nicht automatisch für jede Bildungsstufe."@de ;
+  dct:description "How well a statement about effectiveness is supported by research. The level applies only to the conditions studied, not automatically to every educational level."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -17,29 +17,25 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/A>, <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/B>, <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/C> .
 
 <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/A> a skos:Concept ;
-  skos:prefLabel "A"@de ;
-  skos:prefLabel "A"@en ;
-  skos:notation "A" ;
+  skos:prefLabel "A: gut belegt"@de ;
+  skos:prefLabel "A: well supported"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> ;
   skos:definition "Mindestens zwei unabhängige Synthesen (Meta-Analysen, systematische Reviews) mit gleichgerichtetem Befund"@de ;
   skos:definition "At least two independent syntheses (meta-analyses, systematic reviews) with findings pointing in the same direction"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/B> a skos:Concept ;
-  skos:prefLabel "B"@de ;
-  skos:prefLabel "B"@en ;
-  skos:notation "B" ;
+  skos:prefLabel "B: teilweise belegt"@de ;
+  skos:prefLabel "B: partly supported"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> ;
   skos:definition "Eine Meta-Analyse, ein Forschungsprogramm mit mehreren kontrollierten Studien oder stark heterogene Befunde"@de ;
   skos:definition "One meta-analysis, a research program with several controlled studies, or highly heterogeneous findings"@en .
 
 <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/C> a skos:Concept ;
-  skos:prefLabel "C"@de ;
-  skos:prefLabel "C"@en ;
-  skos:notation "C" ;
+  skos:prefLabel "C: vorläufig"@de ;
+  skos:prefLabel "C: preliminary"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidenzgrad/> ;
-  skos:definition "Einzelne Studien oder theoretische Begründung, vorläufig"@de ;
-  skos:definition "Individual studies or theoretical rationale, provisional"@en .
-
+  skos:definition "Einzelne Studien oder nur eine theoretische Begründung."@de ;
+  skos:definition "Individual studies or only a theoretical rationale."@en .

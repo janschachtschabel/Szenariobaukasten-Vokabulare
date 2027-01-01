@@ -18,62 +18,53 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/loesung> a skos:Concept ;
   skos:prefLabel "gelöste Aufgaben"@de ;
   skos:prefLabel "solved tasks"@en ;
-  skos:notation "loesung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/notiz> a skos:Concept ;
   skos:prefLabel "Merksatz, Mitschrift, Tabelle, Protokoll"@de ;
   skos:prefLabel "key statement, notes, table, record"@en ;
-  skos:notation "notiz" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/text> a skos:Concept ;
   skos:prefLabel "eigener Text"@de ;
   skos:prefLabel "own text"@en ;
-  skos:notation "text" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/praesentation> a skos:Concept ;
   skos:prefLabel "Plakat, Vortrag, Schaubild"@de ;
   skos:prefLabel "poster, talk, diagram"@en ;
-  skos:notation "praesentation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/werkstueck> a skos:Concept ;
   skos:prefLabel "Bauwerk, Bild, Modell, Speise"@de ;
   skos:prefLabel "construction, picture, model, dish"@en ;
-  skos:notation "werkstueck" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/auffuehrung> a skos:Concept ;
   skos:prefLabel "Szene, Lied, Bewegung, Gespräch"@de ;
   skos:prefLabel "scene, song, movement, conversation"@en ;
-  skos:notation "auffuehrung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/digital> a skos:Concept ;
   skos:prefLabel "Film, Programm, Internetseite"@de ;
   skos:prefLabel "film, program, website"@en ;
-  skos:notation "digital" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/urteil> a skos:Concept ;
   skos:prefLabel "begründete Entscheidung oder Stellungnahme"@de ;
   skos:prefLabel "reasoned decision or statement of position"@en ;
-  skos:notation "urteil" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/keines> a skos:Concept ;
   skos:prefLabel "kein greifbares Ergebnis"@de ;
   skos:prefLabel "no tangible result"@en ;
-  skos:notation "keines" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> .

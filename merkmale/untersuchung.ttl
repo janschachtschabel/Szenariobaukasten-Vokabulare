@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/keine> a skos:Concept ;
   skos:prefLabel "es wird nichts untersucht"@de ;
   skos:prefLabel "nothing is investigated"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/zusehen> a skos:Concept ;
   skos:prefLabel "eine Vorführung wird beobachtet"@de ;
   skos:prefLabel "a demonstration is observed"@en ;
-  skos:notation "zusehen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/nach-anleitung> a skos:Concept ;
   skos:prefLabel "selbst durchführen, Frage und Weg sind vorgegeben"@de ;
   skos:prefLabel "carrying it out themselves, question and method are given"@en ;
-  skos:notation "nach-anleitung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/selbst-geplant> a skos:Concept ;
   skos:prefLabel "eigene Vermutungen aufstellen und den Weg selbst planen"@de ;
   skos:prefLabel "forming their own hypotheses and planning the method themselves"@en ;
-  skos:notation "selbst-geplant" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .

@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/wiedergabe> a skos:Concept ;
   skos:prefLabel "Vorgegebenes wird aufgenommen oder ausgeführt"@de ;
   skos:prefLabel "given content is taken in or carried out"@en ;
-  skos:notation "wiedergabe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/abwandlung> a skos:Concept ;
   skos:prefLabel "ein Muster wird verändert"@de ;
   skos:prefLabel "a model is modified"@en ;
-  skos:notation "abwandlung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/eigenes> a skos:Concept ;
   skos:prefLabel "die Lernenden entwickeln etwas Neues"@de ;
   skos:prefLabel "learners develop something new"@en ;
-  skos:notation "eigenes" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> .

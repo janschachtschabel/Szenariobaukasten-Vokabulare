@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/erklaeren> a skos:Concept ;
   skos:prefLabel "vortragen, vormachen, erklären"@de ;
   skos:prefLabel "presenting, demonstrating, explaining"@en ;
-  skos:notation "erklaeren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/anleiten> a skos:Concept ;
   skos:prefLabel "Schritt für Schritt führen"@de ;
   skos:prefLabel "guiding step by step"@en ;
-  skos:notation "anleiten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/moderieren> a skos:Concept ;
   skos:prefLabel "Gespräch und Austausch leiten"@de ;
   skos:prefLabel "moderating conversation and exchange"@en ;
-  skos:notation "moderieren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/begleiten> a skos:Concept ;
   skos:prefLabel "beraten, während die Lernenden selbst arbeiten"@de ;
   skos:prefLabel "advising while learners work on their own"@en ;
-  skos:notation "begleiten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .

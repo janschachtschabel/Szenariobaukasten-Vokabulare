@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> a skos:ConceptScheme ;
-  dct:title "Funktion der Stunde im Lernweg"@de ;
-  dct:title "Function of the lesson in the learning path"@en ;
-  dct:description "An welcher Stelle des Lernwegs steht die Stunde? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
-  dct:description "At which point of the learning path is the lesson? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:title "Stelle im Lernweg"@de ;
+  dct:title "Position in the learning path"@en ;
+  dct:description "An welcher Stelle des Lernwegs steht die Stunde?"@de ;
+  dct:description "At which point of the learning path is the lesson located?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/einfuehrung> a skos:Concept ;
   skos:prefLabel "Einführung"@de ;
   skos:prefLabel "Introduction"@en ;
-  skos:notation "einfuehrung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Die Stunde führt hin, weckt Interesse und klärt Vorwissen; der neue Inhalt selbst wird noch nicht erarbeitet."@de ;
@@ -29,7 +28,6 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/erarbeitung> a skos:Concept ;
   skos:prefLabel "Erarbeitung"@de ;
   skos:prefLabel "Elaboration"@en ;
-  skos:notation "erarbeitung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Neuer Inhalt wird in dieser Stunde erarbeitet, auch wenn es die erste Stunde zum Thema ist."@de ;
@@ -40,7 +38,6 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/ueben> a skos:Concept ;
   skos:prefLabel "Üben"@de ;
   skos:prefLabel "Practice"@en ;
-  skos:notation "ueben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Bekanntes wird geübt und gefestigt."@de ;
@@ -50,7 +47,6 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/vertiefung> a skos:Concept ;
   skos:prefLabel "Vertiefung"@de ;
   skos:prefLabel "Deepening"@en ;
-  skos:notation "vertiefung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Bekanntes wird vertieft, erweitert, überarbeitet oder verbessert."@de ;
@@ -60,7 +56,6 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/transfer> a skos:Concept ;
   skos:prefLabel "Transfer"@de ;
   skos:prefLabel "Transfer"@en ;
-  skos:notation "transfer" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Bekanntes wird auf eine neue Situation übertragen."@de ;
@@ -71,7 +66,6 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/pruefungsvorbereitung> a skos:Concept ;
   skos:prefLabel "Prüfungsvorbereitung"@de ;
   skos:prefLabel "Exam preparation"@en ;
-  skos:notation "pruefungsvorbereitung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Gezielte Vorbereitung auf eine Prüfung, Klausur oder einen Test."@de ;
@@ -81,10 +75,8 @@
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/diagnose> a skos:Concept ;
   skos:prefLabel "Diagnose"@de ;
   skos:prefLabel "Diagnosis"@en ;
-  skos:notation "diagnose" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Lernstand erheben und daraus Förderung ableiten."@de ;
   skos:definition "Assess the learning level and derive support from it."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> .
-

@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/allein> a skos:Concept ;
   skos:prefLabel "eine Lehrkraft genügt"@de ;
   skos:prefLabel "one teacher is enough"@en ;
-  skos:notation "allein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/team> a skos:Concept ;
   skos:prefLabel "mehrere Personen nötig oder sehr hilfreich"@de ;
   skos:prefLabel "several people needed or very helpful"@en ;
-  skos:notation "team" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/fachfremd> a skos:Concept ;
   skos:prefLabel "auch ohne Fachkenntnis gut zu leiten"@de ;
   skos:prefLabel "can be led well even without subject expertise"@en ;
-  skos:notation "fachfremd" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/externe> a skos:Concept ;
   skos:prefLabel "Fachleute oder Betreuung von außen nötig"@de ;
   skos:prefLabel "external experts or supervision needed"@en ;
-  skos:notation "externe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .

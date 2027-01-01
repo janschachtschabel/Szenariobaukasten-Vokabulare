@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/vorwissen/> a skos:ConceptScheme ;
   dct:title "Vorwissen"@de ;
   dct:title "Prior knowledge"@en ;
-  dct:description "Eignung: Vorwissen der Lerngruppe zum Zielgegenstand. Voraussetzungswissen steht in den Vorbedingungen."@de ;
-  dct:description "Suitability: prior knowledge of the learning group about the target subject matter. Prerequisite knowledge is stated in the preconditions."@en ;
+  dct:description "Wie viel die Lerngruppe zum Thema schon weiß oder eine Methode voraussetzt."@de ;
+  dct:description "How much the learning group already knows about the topic or a method presupposes."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,8 @@
 <https://w3id.org/szenariobaukasten/vocab/vorwissen/gering> a skos:Concept ;
   skos:prefLabel "gering"@de ;
   skos:prefLabel "low"@en ;
-  skos:notation "gering" ;
+  skos:definition "Das Thema ist weitgehend neu."@de ;
+  skos:definition "The topic is largely new."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
   sbk:rang 0 .
@@ -27,7 +28,8 @@
 <https://w3id.org/szenariobaukasten/vocab/vorwissen/mittel> a skos:Concept ;
   skos:prefLabel "mittel"@de ;
   skos:prefLabel "medium"@en ;
-  skos:notation "mittel" ;
+  skos:definition "Grundlagen sind vorhanden."@de ;
+  skos:definition "The basics are in place."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
   sbk:rang 1 .
@@ -35,8 +37,8 @@
 <https://w3id.org/szenariobaukasten/vocab/vorwissen/hoch> a skos:Concept ;
   skos:prefLabel "hoch"@de ;
   skos:prefLabel "high"@en ;
-  skos:notation "hoch" ;
+  skos:definition "Das Thema ist gut bekannt."@de ;
+  skos:definition "The topic is well known."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
   sbk:rang 2 .
-

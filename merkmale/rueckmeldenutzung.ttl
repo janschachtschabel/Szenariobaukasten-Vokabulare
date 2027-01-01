@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/ueberarbeiten> a skos:Concept ;
   skos:prefLabel "das Ergebnis wird verbessert"@de ;
   skos:prefLabel "the result is improved"@en ;
-  skos:notation "ueberarbeiten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/weiterueben> a skos:Concept ;
   skos:prefLabel "gezielt nochmals üben oder wiederholen"@de ;
   skos:prefLabel "targeted further practice or review"@en ;
-  skos:notation "weiterueben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/naechste-schritte> a skos:Concept ;
   skos:prefLabel "Ziele oder nächste Schritte werden festgelegt"@de ;
   skos:prefLabel "goals or next steps are set"@en ;
-  skos:notation "naechste-schritte" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/unterricht-anpassen> a skos:Concept ;
   skos:prefLabel "die Lehrkraft passt den Unterricht an"@de ;
   skos:prefLabel "the teacher adapts the instruction"@en ;
-  skos:notation "unterricht-anpassen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/nichts> a skos:Concept ;
   skos:prefLabel "es folgt nichts Geplantes"@de ;
   skos:prefLabel "nothing planned follows"@en ;
-  skos:notation "nichts" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .

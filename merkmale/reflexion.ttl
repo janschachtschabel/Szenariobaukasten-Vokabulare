@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/keine> a skos:Concept ;
   skos:prefLabel "kommt nicht vor"@de ;
   skos:prefLabel "does not occur"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/ergebnis> a skos:Concept ;
   skos:prefLabel "über das Ergebnis"@de ;
   skos:prefLabel "on the result"@en ;
-  skos:notation "ergebnis" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/vorgehen> a skos:Concept ;
   skos:prefLabel "über das eigene Vorgehen, Lernen oder Verhalten"@de ;
   skos:prefLabel "on one's own approach, learning or behavior"@en ;
-  skos:notation "vorgehen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> .

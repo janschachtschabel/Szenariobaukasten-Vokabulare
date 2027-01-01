@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/unstrittig> a skos:Concept ;
   skos:prefLabel "es gibt anerkannte Antworten"@de ;
   skos:prefLabel "there are accepted answers"@en ;
-  skos:notation "unstrittig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/deutbar> a skos:Concept ;
   skos:prefLabel "mehrere Deutungen, aber kein Streit"@de ;
   skos:prefLabel "several interpretations, but no dispute"@en ;
-  skos:notation "deutbar" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/strittig> a skos:Concept ;
   skos:prefLabel "Werte oder Interessen stehen gegeneinander"@de ;
   skos:prefLabel "values or interests conflict"@en ;
-  skos:notation "strittig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> .

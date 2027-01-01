@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/exposition/> a skos:ConceptScheme ;
   dct:title "Öffentliche Exposition"@de ;
   dct:title "Public exposure"@en ;
-  dct:description "Bauweise: Lernende legen in der Methode etwas vor der Gruppe offen. Gesperrt bei den genannten Situationssignalen."@de ;
-  dct:description "Design: in the method, learners reveal something in front of the group. Blocked for the listed situation signals."@en ;
+  dct:description "Kennzeichnet Methoden, in denen Lernende etwas von sich vor der Gruppe offenlegen. Bei sensiblen Themen schlägt der Szenariobaukasten sie nicht vor."@de ;
+  dct:description "Marks methods in which learners disclose something about themselves in front of the group. The Szenariobaukasten does not suggest them for sensitive topics."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,9 +19,7 @@
 <https://w3id.org/szenariobaukasten/vocab/exposition/positionierung> a skos:Concept ;
   skos:prefLabel "Sichtbare Positionierung"@de ;
   skos:prefLabel "Visible positioning"@en ;
-  skos:notation "positionierung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/exposition/> ;
   skos:definition "Lernende beziehen sichtbar Position im Raum oder per Karte."@de ;
   skos:definition "Learners visibly take a position in the room or by card."@en .
-

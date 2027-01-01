@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/vorgegeben> a skos:Concept ;
   skos:prefLabel "der Weg steht fest"@de ;
   skos:prefLabel "the approach is fixed"@en ;
-  skos:notation "vorgegeben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/waehlbar> a skos:Concept ;
   skos:prefLabel "die Lernenden wählen aus Wegen"@de ;
   skos:prefLabel "learners choose among approaches"@en ;
-  skos:notation "waehlbar" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/selbst-entwickeln> a skos:Concept ;
   skos:prefLabel "sie finden den Weg selbst"@de ;
   skos:prefLabel "they find the approach themselves"@en ;
-  skos:notation "selbst-entwickeln" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> .

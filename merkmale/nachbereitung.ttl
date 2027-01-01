@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/ja> a skos:Concept ;
   skos:prefLabel "Hausaufgabe oder Weiterarbeit gehört dazu"@de ;
   skos:prefLabel "homework or further work is part of it"@en ;
-  skos:notation "ja" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/nein> a skos:Concept ;
   skos:prefLabel "es ist in der Stunde abgeschlossen"@de ;
   skos:prefLabel "it is completed within the lesson"@en ;
-  skos:notation "nein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/> .

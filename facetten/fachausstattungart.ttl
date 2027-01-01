@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> a skos:ConceptScheme ;
   dct:title "Art der Fachausstattung"@de ;
   dct:title "Type of specialized equipment"@en ;
-  dct:description "Welche Fachausstattung ein Raumtyp bietet oder eine Methode über eine Kernkomponente verlangt."@de ;
-  dct:description "Which specialized equipment a room type offers or a method requires via a core component."@en ;
+  dct:description "Welche Fachausstattung ein Raum bietet oder eine Methode braucht."@de ;
+  dct:description "Which specialized equipment a room offers or a method needs."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/sport> a skos:Concept ;
   skos:prefLabel "Sport"@de ;
   skos:prefLabel "Sports"@en ;
-  skos:notation "sport" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:definition "Geräte und Anlagen für Sport und Bewegung"@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/musik> a skos:Concept ;
   skos:prefLabel "Musik"@de ;
   skos:prefLabel "Music"@en ;
-  skos:notation "musik" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:definition "Instrumente und Anlagen zum Musizieren"@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/labor> a skos:Concept ;
   skos:prefLabel "Labor"@de ;
   skos:prefLabel "Lab"@en ;
-  skos:notation "labor" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:definition "Ausstattung zum Experimentieren in den Naturwissenschaften"@de ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/werkstatt> a skos:Concept ;
   skos:prefLabel "Werkstatt"@de ;
   skos:prefLabel "Workshop"@en ;
-  skos:notation "werkstatt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:definition "Werkzeuge und Maschinen zum Bauen und Herstellen"@de ;
@@ -55,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/kueche> a skos:Concept ;
   skos:prefLabel "Küche"@de ;
   skos:prefLabel "Kitchen"@en ;
-  skos:notation "kueche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:definition "Herde, Geräte und Arbeitsflächen zum Kochen"@de ;
@@ -64,9 +59,7 @@
 <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/rechner> a skos:Concept ;
   skos:prefLabel "Rechner"@de ;
   skos:prefLabel "Computers"@en ;
-  skos:notation "rechner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachausstattungart/> ;
   skos:definition "Rechner an Arbeitsplätzen"@de ;
   skos:definition "Computers at workstations"@en .
-

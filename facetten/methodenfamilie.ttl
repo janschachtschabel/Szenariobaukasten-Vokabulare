@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> a skos:ConceptScheme ;
   dct:title "Methodenfamilie"@de ;
   dct:title "Method family"@en ;
-  dct:description "Einordnung: Methoden derselben Familie leisten dasselbe; eine Einheit enthält höchstens eine davon."@de ;
-  dct:description "Classification: methods of the same family serve the same purpose; a unit contains at most one of them."@en ;
+  dct:description "Fasst Methoden zusammen, die dasselbe leisten. In einer Einheit reicht eine davon."@de ;
+  dct:description "Groups methods that achieve the same thing. One of them is enough within a unit."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/modellieren-ausblenden> a skos:Concept ;
   skos:prefLabel "Modellieren und Ausblenden"@de ;
   skos:prefLabel "Modeling and fading"@en ;
-  skos:notation "modellieren-ausblenden" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:definition "Lösungsbeispiele und schrittweise Übergabe der Verantwortung."@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/entdecken-induktiv> a skos:Concept ;
   skos:prefLabel "Entdeckendes Erschließen"@de ;
   skos:prefLabel "Discovery-based exploration"@en ;
-  skos:notation "entdecken-induktiv" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:definition "Regel oder Konzept aus Beispielen selbst erschließen."@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/kriterienraster> a skos:Concept ;
   skos:prefLabel "Kriterienraster und Selbsteinschätzung"@de ;
   skos:prefLabel "Criteria grid and self-assessment"@en ;
-  skos:notation "kriterienraster" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:definition "Kompetenzraster, Rubrik oder Selbstevaluationsbogen."@de ;
@@ -46,9 +43,7 @@
 <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/galerie> a skos:Concept ;
   skos:prefLabel "Galerie"@de ;
   skos:prefLabel "Gallery"@en ;
-  skos:notation "galerie" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/methodenfamilie/> ;
   skos:definition "Ergebnisse werden im Rundgang betrachtet und kommentiert."@de ;
   skos:definition "Results are viewed and commented on during a walk-around."@en .
-

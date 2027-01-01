@@ -18,15 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/gering> a skos:Concept ;
   skos:prefLabel "wenig Interesse, die Gruppe muss gewonnen werden"@de ;
   skos:prefLabel "little interest, the group has to be won over"@en ;
-  skos:notation "gering" ;
-  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/gering> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/hoch> a skos:Concept ;
   skos:prefLabel "schon interessiert oder neugierig"@de ;
   skos:prefLabel "already interested or curious"@en ;
-  skos:notation "hoch" ;
-  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/hoch> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> .

@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/kriterien> a skos:Concept ;
   skos:prefLabel "an vorher bekannten Kriterien"@de ;
   skos:prefLabel "against criteria known in advance"@en ;
-  skos:notation "kriterien" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/eigener-fortschritt> a skos:Concept ;
   skos:prefLabel "am eigenen früheren Stand"@de ;
   skos:prefLabel "against one's own earlier level"@en ;
-  skos:notation "eigener-fortschritt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/gruppe> a skos:Concept ;
   skos:prefLabel "am Vergleich mit anderen"@de ;
   skos:prefLabel "against comparison with others"@en ;
-  skos:notation "gruppe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> .

@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/sozialform/> a skos:ConceptScheme ;
-  dct:title "Sozialform der Hauptarbeit"@de ;
-  dct:title "Grouping format of the main work"@en ;
-  dct:description "In welcher Sozialform läuft die Hauptarbeit in der Stunde? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
-  dct:description "In which grouping format does the main work of the lesson take place? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:title "Sozialform"@de ;
+  dct:title "Grouping format"@en ;
+  dct:description "Welche Sozialform hat die Hauptarbeit der Stunde?"@de ;
+  dct:description "Which grouping format does the main work of the lesson have?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/sozialform/plenum> a skos:Concept ;
   skos:prefLabel "Plenum"@de ;
   skos:prefLabel "Whole class"@en ;
-  skos:notation "plenum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:definition "Die ganze Lerngruppe arbeitet gemeinsam."@de ;
@@ -30,7 +29,6 @@
 <https://w3id.org/szenariobaukasten/vocab/sozialform/einzeln> a skos:Concept ;
   skos:prefLabel "Einzelarbeit"@de ;
   skos:prefLabel "Individual work"@en ;
-  skos:notation "einzeln" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:definition "Jede Person arbeitet für sich."@de ;
@@ -40,7 +38,6 @@
 <https://w3id.org/szenariobaukasten/vocab/sozialform/partner> a skos:Concept ;
   skos:prefLabel "Partnerarbeit"@de ;
   skos:prefLabel "Pair work"@en ;
-  skos:notation "partner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:definition "Zu zweit."@de ;
@@ -50,7 +47,6 @@
 <https://w3id.org/szenariobaukasten/vocab/sozialform/gruppen-gleich> a skos:Concept ;
   skos:prefLabel "Gruppenarbeit, gleiche Aufgabe"@de ;
   skos:prefLabel "Group work, same task"@en ;
-  skos:notation "gruppen-gleich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:definition "Alle Gruppen bearbeiten dieselbe Aufgabe."@de ;
@@ -61,7 +57,6 @@
 <https://w3id.org/szenariobaukasten/vocab/sozialform/gruppen-arbeitsteilig> a skos:Concept ;
   skos:prefLabel "Gruppenarbeit, arbeitsteilig"@de ;
   skos:prefLabel "Group work, division of labor"@en ;
-  skos:notation "gruppen-arbeitsteilig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:definition "Gruppen bearbeiten Teilbereiche oder werden zu Expertengruppen."@de ;
@@ -71,9 +66,7 @@
 <https://w3id.org/szenariobaukasten/vocab/sozialform/stationen> a skos:Concept ;
   skos:prefLabel "Stationen"@de ;
   skos:prefLabel "Stations"@en ;
-  skos:notation "stationen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sozialform/> ;
   skos:definition "Arbeit an Stationen oder im Lernzirkel."@de ;
   skos:definition "Work at stations or in a learning circuit."@en .
-

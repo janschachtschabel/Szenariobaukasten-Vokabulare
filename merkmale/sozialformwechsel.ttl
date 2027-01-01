@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/keiner> a skos:Concept ;
   skos:prefLabel "sie bleibt gleich"@de ;
   skos:prefLabel "it stays the same"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/allein-dann-austausch> a skos:Concept ;
   skos:prefLabel "erst allein, dann zu zweit oder in der Gruppe"@de ;
   skos:prefLabel "first alone, then in pairs or in a group"@en ;
-  skos:notation "allein-dann-austausch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/gruppe-dann-plenum> a skos:Concept ;
   skos:prefLabel "erst Paare oder Gruppen, dann alle"@de ;
   skos:prefLabel "first pairs or groups, then everyone"@en ;
-  skos:notation "gruppe-dann-plenum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/stufenweise> a skos:Concept ;
   skos:prefLabel "allein, dann zu zweit oder in der Gruppe, dann alle"@de ;
   skos:prefLabel "alone, then in pairs or in a group, then everyone"@en ;
-  skos:notation "stufenweise" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/neue-gruppen> a skos:Concept ;
   skos:prefLabel "die Gruppen werden zwischendurch neu gemischt"@de ;
   skos:prefLabel "the groups are reshuffled along the way"@en ;
-  skos:notation "neue-gruppen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .

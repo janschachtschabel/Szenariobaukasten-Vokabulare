@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/repraesentation/> a skos:ConceptScheme ;
-  dct:title "Repräsentationsmodus"@de ;
-  dct:title "Mode of representation"@en ;
-  dct:description "Darstellungsform der Lernhandlung nach Bruner (Facette C2). Mehrere Formen werden als Mehrfachwert kodiert."@de ;
-  dct:description "Mode of representation of the learning action according to Bruner (facet C2). Several modes are coded as a multiple value."@en ;
+  dct:title "Darstellungsebene"@de ;
+  dct:title "Level of representation"@en ;
+  dct:description "Auf welcher Ebene wird gearbeitet: handelnd, bildlich oder mit Sprache und Zeichen? Nach Bruner."@de ;
+  dct:description "At which level is the work carried out: through action, images, or language and symbols? After Bruner."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/repraesentation/enaktiv> a skos:Concept ;
   skos:prefLabel "enaktiv"@de ;
   skos:prefLabel "enactive"@en ;
-  skos:notation "enaktiv" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/repraesentation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/repraesentation/> ;
   skos:definition "Handelnd am Gegenstand"@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/repraesentation/ikonisch> a skos:Concept ;
   skos:prefLabel "ikonisch"@de ;
   skos:prefLabel "iconic"@en ;
-  skos:notation "ikonisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/repraesentation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/repraesentation/> ;
   skos:definition "Bild, Grafik, Modell, Video"@de ;
@@ -37,9 +35,7 @@
 <https://w3id.org/szenariobaukasten/vocab/repraesentation/symbolisch> a skos:Concept ;
   skos:prefLabel "symbolisch (Sprache, Schrift, Formel)"@de ;
   skos:prefLabel "symbolic (language, writing, formula)"@en ;
-  skos:notation "symbolisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/repraesentation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/repraesentation/> ;
   skos:definition "Gesprochene oder geschriebene Sprache, formale Notation"@de ;
   skos:definition "Spoken or written language, formal notation"@en .
-

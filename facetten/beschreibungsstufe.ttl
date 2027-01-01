@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> a skos:ConceptScheme ;
   dct:title "Beschreibungsstufe"@de ;
   dct:title "Description level"@en ;
-  dct:description "Abstraktionsgrad einer Beschreibung nach Baumgartner (2011)."@de ;
-  dct:description "Level of abstraction of a description according to Baumgartner (2011)."@en ;
+  dct:description "Wie abstrakt ein Unterrichtsvorgehen beschrieben ist, vom Praxisbericht bis zur Kategorie, angelehnt an Baumgartner (2011)."@de ;
+  dct:description "How abstractly a way of teaching is described, from a practice report to a category, based on Baumgartner (2011)."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s1> a skos:Concept ;
   skos:prefLabel "Praxisbeschreibung"@de ;
   skos:prefLabel "Practice description"@en ;
-  skos:notation "s1" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:definition "Bericht über eine konkrete Durchführung"@de ;
@@ -29,50 +28,44 @@
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s2> a skos:Concept ;
   skos:prefLabel "Muster"@de ;
   skos:prefLabel "Pattern"@en ;
-  skos:notation "s2" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
-  skos:definition "Benannte Methode mit Kontext, Problem, Lösung und Kernkomponenten"@de ;
-  skos:definition "Named method with context, problem, solution and core components"@en ;
+  skos:definition "Benannte Methode mit Kontext, Problem, Lösung und wesentlichen Bestandteilen."@de ;
+  skos:definition "Named method with context, problem, solution and essential components."@en ;
   sbk:rang 2 .
 
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s3> a skos:Concept ;
   skos:prefLabel "Modell / Profil"@de ;
   skos:prefLabel "Model / profile"@en ;
-  skos:notation "s3" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
-  skos:definition "Abstrahiertes Bündel von Facettenwerten"@de ;
-  skos:definition "Abstracted bundle of facet values"@en ;
+  skos:definition "Zusammengefasstes Bündel mehrerer Merkmale."@de ;
+  skos:definition "Condensed bundle of several features."@en ;
   sbk:rang 3 .
 
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s4> a skos:Concept ;
   skos:prefLabel "Prinzip"@de ;
   skos:prefLabel "Principle"@en ;
-  skos:notation "s4" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
-  skos:definition "Einzelner Facettenwert"@de ;
-  skos:definition "Single facet value"@en ;
+  skos:definition "Eine einzelne Ausprägung, zum Beispiel „offen-entdeckend“."@de ;
+  skos:definition "A single value, for example “open discovery”."@en ;
   sbk:rang 4 .
 
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s5> a skos:Concept ;
   skos:prefLabel "Dimension"@de ;
   skos:prefLabel "Dimension"@en ;
-  skos:notation "s5" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
-  skos:definition "Facette"@de ;
-  skos:definition "Facet"@en ;
+  skos:definition "Ein Merkmal mit mehreren Ausprägungen, zum Beispiel der Anleitungsgrad."@de ;
+  skos:definition "A feature with several values, for example the degree of guidance."@en ;
   sbk:rang 5 .
 
 <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s6> a skos:Concept ;
   skos:prefLabel "Kategorie"@de ;
   skos:prefLabel "Category"@en ;
-  skos:notation "s6" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
-  skos:definition "Domäne"@de ;
-  skos:definition "Domain"@en ;
+  skos:definition "Eine Gruppe zusammengehöriger Merkmale."@de ;
+  skos:definition "A group of related features."@en ;
   sbk:rang 6 .
-

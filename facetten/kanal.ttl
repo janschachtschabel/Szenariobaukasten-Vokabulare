@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/kanal/> a skos:ConceptScheme ;
-  dct:title "Kanal"@de ;
-  dct:title "Channel"@en ;
-  dct:description "Bauweise: Kanal, über den die Methode Information überwiegend zugänglich macht. Gesperrt bei den genannten Situationssignalen; keine Lernstilannahme."@de ;
-  dct:description "Design: channel through which the method mainly makes information accessible. Blocked for the listed situation signals; no assumption about learning styles."@en ;
+  dct:title "Darbietungskanal"@de ;
+  dct:title "Presentation channel"@en ;
+  dct:description "Über welchen Sinneskanal eine Methode Informationen überwiegend darbietet. Die Angabe dient der Barrierefreiheit, etwa bei Hörbeeinträchtigung. Sie sagt nichts über Lerntypen."@de ;
+  dct:description "Through which sensory channel a method mainly presents information. The value serves accessibility, for example in the case of hearing impairment. It says nothing about learning styles."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/kanal/visuell> a skos:Concept ;
   skos:prefLabel "Visuell"@de ;
   skos:prefLabel "Visual"@en ;
-  skos:notation "visuell" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kanal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kanal/> ;
   skos:definition "Information überwiegend über das Sehen."@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/kanal/auditiv> a skos:Concept ;
   skos:prefLabel "Auditiv"@de ;
   skos:prefLabel "Auditory"@en ;
-  skos:notation "auditiv" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kanal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kanal/> ;
   skos:definition "Information überwiegend über das Hören (Vortrag, Erzählung)."@de ;
@@ -37,9 +35,7 @@
 <https://w3id.org/szenariobaukasten/vocab/kanal/taktil> a skos:Concept ;
   skos:prefLabel "Taktil"@de ;
   skos:prefLabel "Tactile"@en ;
-  skos:notation "taktil" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kanal/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kanal/> ;
   skos:definition "Information überwiegend über Tasten und Hantieren."@de ;
   skos:definition "Information mainly through touch and handling."@en .
-

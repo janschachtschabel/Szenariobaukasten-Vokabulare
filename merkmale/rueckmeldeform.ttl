@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/muendlich> a skos:Concept ;
   skos:prefLabel "im Gespräch"@de ;
   skos:prefLabel "in conversation"@en ;
-  skos:notation "muendlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/schriftlich> a skos:Concept ;
   skos:prefLabel "schriftlich"@de ;
   skos:prefLabel "in writing"@en ;
-  skos:notation "schriftlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/kriterien> a skos:Concept ;
   skos:prefLabel "nach Kriterien oder Checkliste"@de ;
   skos:prefLabel "based on criteria or a checklist"@en ;
-  skos:notation "kriterien" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/signal> a skos:Concept ;
   skos:prefLabel "Handzeichen, Karten, Punkte, Skala"@de ;
   skos:prefLabel "hand signals, cards, dots, scale"@en ;
-  skos:notation "signal" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/automatisch> a skos:Concept ;
   skos:prefLabel "durch Lösung, Programm oder Spiel"@de ;
   skos:prefLabel "through a solution, program or game"@en ;
-  skos:notation "automatisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .

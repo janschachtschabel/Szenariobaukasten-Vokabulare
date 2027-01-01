@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/keiner> a skos:Concept ;
   skos:prefLabel "kaum Gespräch"@de ;
   skos:prefLabel "hardly any discussion"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/austausch> a skos:Concept ;
   skos:prefLabel "Ergebnisse oder Erfahrungen werden ausgetauscht"@de ;
   skos:prefLabel "results or experiences are exchanged"@en ;
-  skos:notation "austausch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/argumentieren> a skos:Concept ;
   skos:prefLabel "es wird begründet diskutiert"@de ;
   skos:prefLabel "reasoned discussion takes place"@en ;
-  skos:notation "argumentieren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> .

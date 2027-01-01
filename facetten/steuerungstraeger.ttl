@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> a skos:ConceptScheme ;
-  dct:title "Steuerungsträger"@de ;
-  dct:title "Locus of control"@en ;
-  dct:description "Wer eine Steuerungsdimension bestimmt."@de ;
-  dct:description "Who determines a control dimension."@en ;
+  dct:title "Wer entscheidet"@de ;
+  dct:title "Who decides"@en ;
+  dct:description "Wer über Organisation, Inhalt, Lernweg, soziales Miteinander oder Bewertung entscheidet."@de ;
+  dct:description "Who decides on organization, content, learning path, social relations or assessment."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,21 +19,19 @@
 <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/lehrkraft> a skos:Concept ;
   skos:prefLabel "Lehrkraft"@de ;
   skos:prefLabel "Teacher"@en ;
-  skos:notation "lehrkraft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/geteilt> a skos:Concept ;
-  skos:prefLabel "geteilt"@de ;
-  skos:prefLabel "shared"@en ;
-  skos:notation "geteilt" ;
+  skos:prefLabel "gemeinsam"@de ;
+  skos:prefLabel "jointly"@en ;
+  skos:definition "Lehrkraft und Lernende entscheiden zusammen."@de ;
+  skos:definition "Teacher and learners decide together."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/lernende> a skos:Concept ;
   skos:prefLabel "Lernende"@de ;
   skos:prefLabel "Learners"@en ;
-  skos:notation "lernende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> .
-

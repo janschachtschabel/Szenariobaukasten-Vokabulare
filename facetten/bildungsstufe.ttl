@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> a skos:ConceptScheme ;
   dct:title "Bildungsstufe"@de ;
   dct:title "Educational level"@en ;
-  dct:description "Eignung: Bildungsstufe der Lerngruppe. Abgleich mit dem OpenEduHub-Vokabular educationalContext über skos:closeMatch."@de ;
-  dct:description "Suitability: educational level of the learning group. Matched with the OpenEduHub vocabulary educationalContext via skos:closeMatch."@en ;
+  dct:description "Für welche Bildungsstufen ist eine Methode oder Stunde besonders geeignet? Die Werte verweisen auf das OpenEduHub-Vokabular educationalContext."@de ;
+  dct:description "For which educational levels is a method or lesson particularly suitable? The values link to the OpenEduHub vocabulary educationalContext."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/primar> a skos:Concept ;
   skos:prefLabel "Primarstufe"@de ;
   skos:prefLabel "Primary education"@en ;
-  skos:notation "primar" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/grundschule> ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek1> a skos:Concept ;
   skos:prefLabel "Sekundarstufe I"@de ;
   skos:prefLabel "Lower secondary (Sekundarstufe I)"@en ;
-  skos:notation "sek1" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/sekundarstufe_1> ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek2> a skos:Concept ;
   skos:prefLabel "Sekundarstufe II"@de ;
   skos:prefLabel "Upper secondary (Sekundarstufe II)"@en ;
-  skos:notation "sek2" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/sekundarstufe_2> ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/berufsbildung> a skos:Concept ;
   skos:prefLabel "Berufliche Bildung"@de ;
   skos:prefLabel "Vocational education and training"@en ;
-  skos:notation "berufsbildung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/berufliche_bildung> ;
@@ -55,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/hochschule> a skos:Concept ;
   skos:prefLabel "Hochschule"@de ;
   skos:prefLabel "Higher education"@en ;
-  skos:notation "hochschule" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/hochschule> ;
@@ -64,9 +59,7 @@
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/erwachsenenbildung> a skos:Concept ;
   skos:prefLabel "Erwachsenenbildung"@de ;
   skos:prefLabel "Adult education"@en ;
-  skos:notation "erwachsenenbildung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/erwachsenenbildung> ;
   sbk:rang 6 .
-

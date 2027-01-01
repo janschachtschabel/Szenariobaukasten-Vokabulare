@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/einsatzposition/> a skos:ConceptScheme ;
-  dct:title "Einsatzposition"@de ;
-  dct:title "Position of use"@en ;
-  dct:description "Bedarf: Stelle im Ablauf, an der die Methode allein passt. Eine Methode für den Einstieg verliert an späterer Stelle, eine Methode für den Abschluss davor."@de ;
-  dct:description "Requirement: position in the sequence at which the method alone fits. A method for the lesson opening loses out at a later position, a method for the conclusion at an earlier one."@en ;
+  dct:title "Feste Stelle im Ablauf"@de ;
+  dct:title "Fixed position in the sequence"@en ;
+  dct:description "Kennzeichnet Methoden, die nur am Anfang oder nur am Ende einer Stunde oder Einheit passen. Ohne Angabe ist die Stelle frei."@de ;
+  dct:description "Marks methods that only fit at the beginning or only at the end of a lesson or unit. Without a value the position is free."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/einsatzposition/einstieg> a skos:Concept ;
   skos:prefLabel "Nur zur Eröffnung"@de ;
   skos:prefLabel "Opening only"@en ;
-  skos:notation "einstieg" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/einsatzposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/einsatzposition/> ;
   skos:definition "Aufwärmen oder tägliche Wiederholung: eröffnet eine Einheit."@de ;
@@ -28,9 +27,7 @@
 <https://w3id.org/szenariobaukasten/vocab/einsatzposition/abschluss> a skos:Concept ;
   skos:prefLabel "Nur zum Abschluss"@de ;
   skos:prefLabel "Closing only"@en ;
-  skos:notation "abschluss" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/einsatzposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/einsatzposition/> ;
   skos:definition "Rückmeldung oder Ausstieg am Ende einer Einheit."@de ;
   skos:definition "Feedback or exit at the end of a unit."@en .
-

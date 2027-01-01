@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/einseitig> a skos:Concept ;
   skos:prefLabel "von einer Seite zu den anderen"@de ;
   skos:prefLabel "from one side to the others"@en ;
-  skos:notation "einseitig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/gegenseitig> a skos:Concept ;
   skos:prefLabel "hin und her"@de ;
   skos:prefLabel "back and forth"@en ;
-  skos:notation "gegenseitig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/weitergereicht> a skos:Concept ;
   skos:prefLabel "Beiträge wandern weiter und werden ergänzt"@de ;
   skos:prefLabel "contributions are passed on and added to"@en ;
-  skos:notation "weitergereicht" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/zusammenlaufend> a skos:Concept ;
   skos:prefLabel "viele Beiträge kommen an einer Stelle zusammen"@de ;
   skos:prefLabel "many contributions come together in one place"@en ;
-  skos:notation "zusammenlaufend" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/keiner> a skos:Concept ;
   skos:prefLabel "jede Person bleibt bei ihrer Arbeit"@de ;
   skos:prefLabel "each person stays with their own work"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .

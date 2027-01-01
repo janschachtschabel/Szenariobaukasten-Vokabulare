@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/interaktion/> a skos:ConceptScheme ;
   dct:title "Interaktionsstruktur"@de ;
   dct:title "Interaction structure"@en ;
-  dct:description "Wer mit wem, wie strukturiert (Facette C1)."@de ;
-  dct:description "Who with whom, how structured (facet C1)."@en ;
+  dct:description "Wer in einer Methode mit wem arbeitet und wie stark die Zusammenarbeit geregelt ist."@de ;
+  dct:description "Who works with whom in a method and how strongly the collaboration is regulated."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -17,30 +17,34 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/interaktion/einzel>, <https://w3id.org/szenariobaukasten/vocab/interaktion/partner>, <https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-unstrukturiert>, <https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-kooperativ>, <https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lehrergeleitet>, <https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lernendengeleitet> .
 
 <https://w3id.org/szenariobaukasten/vocab/interaktion/einzel> a skos:Concept ;
-  skos:prefLabel "Einzel"@de ;
-  skos:prefLabel "Individual"@en ;
-  skos:notation "einzel" ;
+  skos:prefLabel "Einzelarbeit"@de ;
+  skos:prefLabel "Individual work"@en ;
+  skos:definition "Jede Person arbeitet für sich."@de ;
+  skos:definition "Each person works on their own."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/interaktion/partner> a skos:Concept ;
-  skos:prefLabel "Partner"@de ;
-  skos:prefLabel "Pair"@en ;
-  skos:notation "partner" ;
+  skos:prefLabel "Partnerarbeit"@de ;
+  skos:prefLabel "Pair work"@en ;
+  skos:definition "Zwei Lernende arbeiten zusammen."@de ;
+  skos:definition "Two learners work together."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-unstrukturiert> a skos:Concept ;
   skos:prefLabel "Kleingruppe unstrukturiert"@de ;
   skos:prefLabel "Small group, unstructured"@en ;
-  skos:notation "kleingruppe-unstrukturiert" ;
+  skos:definition "Die Gruppe regelt selbst, wie sie zusammenarbeitet."@de ;
+  skos:definition "The group decides for itself how to work together."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-kooperativ> a skos:Concept ;
   skos:prefLabel "Kleingruppe kooperativ strukturiert"@de ;
   skos:prefLabel "Small group, cooperatively structured"@en ;
-  skos:notation "kleingruppe-kooperativ" ;
+  skos:definition "Feste Rollen oder Regeln sichern, dass jede Person beiträgt."@de ;
+  skos:definition "Fixed roles or rules ensure that every person contributes."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/18> .
@@ -48,14 +52,15 @@
 <https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lehrergeleitet> a skos:Concept ;
   skos:prefLabel "Plenum lehrergeleitet"@de ;
   skos:prefLabel "Whole class, teacher-led"@en ;
-  skos:notation "plenum-lehrergeleitet" ;
+  skos:definition "Alle arbeiten gemeinsam, die Lehrkraft führt."@de ;
+  skos:definition "Everyone works together, led by the teacher."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
 
 <https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lernendengeleitet> a skos:Concept ;
   skos:prefLabel "Plenum lernendengeleitet"@de ;
   skos:prefLabel "Whole class, learner-led"@en ;
-  skos:notation "plenum-lernendengeleitet" ;
+  skos:definition "Alle arbeiten gemeinsam, Lernende führen."@de ;
+  skos:definition "Everyone works together, led by learners."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
-

@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/keine> a skos:Concept ;
   skos:prefLabel "jede Person kommt allein ans Ziel"@de ;
   skos:prefLabel "each person can reach the goal alone"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/hilfreich> a skos:Concept ;
   skos:prefLabel "Zusammenarbeit hilft, ist aber nicht nötig"@de ;
   skos:prefLabel "collaboration helps but is not necessary"@en ;
-  skos:notation "hilfreich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/notwendig> a skos:Concept ;
   skos:prefLabel "ohne den Beitrag der anderen fehlt etwas"@de ;
   skos:prefLabel "without the others' contributions something is missing"@en ;
-  skos:notation "notwendig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> .

@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/vor-anwendung> a skos:Concept ;
   skos:prefLabel "ein gemeinsames Ergebnis wird gesichert, bevor es angewendet wird"@de ;
   skos:prefLabel "a shared result is consolidated before it is applied"@en ;
-  skos:notation "vor-anwendung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/nach-anwendung> a skos:Concept ;
   skos:prefLabel "erst wird bearbeitet, dann gemeinsam ausgewertet und festgehalten"@de ;
   skos:prefLabel "first the work is done, then it is evaluated and recorded together"@en ;
-  skos:notation "nach-anwendung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/vergleich-dann-einzeln> a skos:Concept ;
   skos:prefLabel "Ergebnisse werden verglichen, danach zeigt jede Person einzeln, was sie kann"@de ;
   skos:prefLabel "results are compared, then each person shows individually what they can do"@en ;
-  skos:notation "vergleich-dann-einzeln" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/rueckmeldung-ueberarbeitung> a skos:Concept ;
   skos:prefLabel "Rückmeldung führt zu einer Überarbeitung"@de ;
   skos:prefLabel "feedback leads to a revision"@en ;
-  skos:notation "rueckmeldung-ueberarbeitung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> .

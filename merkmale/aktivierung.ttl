@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/ja> a skos:Concept ;
   skos:prefLabel "Vorwissen wird gesammelt oder genutzt"@de ;
   skos:prefLabel "prior knowledge is collected or used"@en ;
-  skos:notation "ja" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/nein> a skos:Concept ;
   skos:prefLabel "es beginnt ohne"@de ;
   skos:prefLabel "it starts without it"@en ;
-  skos:notation "nein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/> .

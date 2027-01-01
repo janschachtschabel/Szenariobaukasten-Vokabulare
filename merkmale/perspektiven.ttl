@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/eine> a skos:Concept ;
   skos:prefLabel "nur eine Sichtweise"@de ;
   skos:prefLabel "only one perspective"@en ;
-  skos:notation "eine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/mehrere> a skos:Concept ;
   skos:prefLabel "verschiedene Sichtweisen werden verglichen"@de ;
   skos:prefLabel "different perspectives are compared"@en ;
-  skos:notation "mehrere" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/rollenuebernahme> a skos:Concept ;
   skos:prefLabel "die Lernenden handeln oder sprechen in einer Rolle"@de ;
   skos:prefLabel "learners act or speak in a role"@en ;
-  skos:notation "rollenuebernahme" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> .

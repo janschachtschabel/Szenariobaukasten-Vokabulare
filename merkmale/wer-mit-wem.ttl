@@ -18,48 +18,41 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/lehrkraft-klasse> a skos:Concept ;
   skos:prefLabel "die Lehrkraft mit allen, Erklären oder Gespräch"@de ;
   skos:prefLabel "the teacher with everyone, explaining or discussion"@en ;
-  skos:notation "lehrkraft-klasse" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/allein> a skos:Concept ;
   skos:prefLabel "jede Person für sich"@de ;
   skos:prefLabel "each person on their own"@en ;
-  skos:notation "allein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/gemeinsam-loesen> a skos:Concept ;
   skos:prefLabel "Partner oder Gruppe arbeiten an derselben Aufgabe"@de ;
   skos:prefLabel "partners or a group work on the same task"@en ;
-  skos:notation "gemeinsam-loesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/gegenseitig-erklaeren> a skos:Concept ;
   skos:prefLabel "Lernende vermitteln einander etwas oder fragen sich ab"@de ;
   skos:prefLabel "learners teach each other something or quiz each other"@en ;
-  skos:notation "gegenseitig-erklaeren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/wechselnde-partner> a skos:Concept ;
   skos:prefLabel "immer neue Gesprächspartner"@de ;
   skos:prefLabel "constantly changing conversation partners"@en ;
-  skos:notation "wechselnde-partner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/gegenueberstellung> a skos:Concept ;
   skos:prefLabel "Seiten oder Rollen treten gegeneinander an oder verhandeln"@de ;
   skos:prefLabel "sides or roles compete against or negotiate with each other"@en ;
-  skos:notation "gegenueberstellung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/vortragen> a skos:Concept ;
   skos:prefLabel "Lernende stellen anderen etwas vor"@de ;
   skos:prefLabel "learners present something to others"@en ;
-  skos:notation "vortragen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> .

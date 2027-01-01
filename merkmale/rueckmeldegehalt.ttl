@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/nur-ergebnis> a skos:Concept ;
   skos:prefLabel "richtig oder falsch, Punktzahl"@de ;
   skos:prefLabel "right or wrong, score"@en ;
-  skos:notation "nur-ergebnis" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/loesung> a skos:Concept ;
   skos:prefLabel "die richtige Lösung"@de ;
   skos:prefLabel "the correct solution"@en ;
-  skos:notation "loesung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/begruendung> a skos:Concept ;
   skos:prefLabel "warum etwas stimmt oder nicht"@de ;
   skos:prefLabel "why something is right or not"@en ;
-  skos:notation "begruendung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/naechster-schritt> a skos:Concept ;
   skos:prefLabel "was als Nächstes zu tun ist"@de ;
   skos:prefLabel "what to do next"@en ;
-  skos:notation "naechster-schritt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .

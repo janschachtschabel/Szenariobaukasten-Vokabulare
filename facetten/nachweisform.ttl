@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/nachweisform/> a skos:ConceptScheme ;
   dct:title "Nachweisform"@de ;
   dct:title "Form of evidence"@en ;
-  dct:description "Woran sich ein Lernerfolg zeigt."@de ;
-  dct:description "How learning success becomes evident."@en ;
+  dct:description "In welcher Form Lernende zeigen, was sie gelernt haben."@de ;
+  dct:description "In which form learners show what they have learned."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/nachweisform/schriftlich> a skos:Concept ;
   skos:prefLabel "schriftlich"@de ;
   skos:prefLabel "in writing"@en ;
-  skos:notation "schriftlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:definition "Lernende zeigen den Erfolg in einem Text oder einer schriftlichen Aufgabe"@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/nachweisform/muendlich> a skos:Concept ;
   skos:prefLabel "mündlich"@de ;
   skos:prefLabel "oral"@en ;
-  skos:notation "muendlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:definition "Lernende zeigen den Erfolg im Gespräch, Vortrag oder in einer Antwort"@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/nachweisform/praktisch> a skos:Concept ;
   skos:prefLabel "praktisch"@de ;
   skos:prefLabel "practical"@en ;
-  skos:notation "praktisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:definition "Lernende zeigen den Erfolg durch Vorführen oder Ausführen einer Tätigkeit"@de ;
@@ -46,9 +43,7 @@
 <https://w3id.org/szenariobaukasten/vocab/nachweisform/produkt> a skos:Concept ;
   skos:prefLabel "Produkt"@de ;
   skos:prefLabel "Product"@en ;
-  skos:notation "produkt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/nachweisform/> ;
   skos:definition "Lernende zeigen den Erfolg an einem hergestellten Werk oder Ergebnis"@de ;
   skos:definition "Learners demonstrate success through a work or result they have produced"@en .
-

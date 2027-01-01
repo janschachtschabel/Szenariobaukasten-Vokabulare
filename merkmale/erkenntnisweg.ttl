@@ -18,62 +18,53 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/vermittelt> a skos:Concept ;
   skos:prefLabel "Lehrkraft, Text oder Film erklären es"@de ;
   skos:prefLabel "the teacher, a text or a film explains it"@en ;
-  skos:notation "vermittelt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/beispiel-zur-regel> a skos:Concept ;
   skos:prefLabel "aus Beispielen selbst eine Regel oder ein Muster ableiten"@de ;
   skos:prefLabel "deriving a rule or pattern from examples themselves"@en ;
-  skos:notation "beispiel-zur-regel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/untersuchen> a skos:Concept ;
   skos:prefLabel "eine Frage mit Versuch, Daten oder Quellen klären"@de ;
   skos:prefLabel "answering a question with an experiment, data or sources"@en ;
-  skos:notation "untersuchen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/problem-loesen> a skos:Concept ;
   skos:prefLabel "beim Lösen eines Problems das nötige Wissen erarbeiten"@de ;
   skos:prefLabel "working out the necessary knowledge while solving a problem"@en ;
-  skos:notation "problem-loesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/vormachen> a skos:Concept ;
   skos:prefLabel "zusehen und nachmachen"@de ;
   skos:prefLabel "watching and imitating"@en ;
-  skos:notation "vormachen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/erleben> a skos:Concept ;
   skos:prefLabel "etwas erleben und danach auswerten"@de ;
   skos:prefLabel "experiencing something and evaluating it afterwards"@en ;
-  skos:notation "erleben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/austausch> a skos:Concept ;
   skos:prefLabel "im Gespräch oder durch Erklären voneinander lernen"@de ;
   skos:prefLabel "learning from each other through discussion or explaining"@en ;
-  skos:notation "austausch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/umdenken> a skos:Concept ;
   skos:prefLabel "eine falsche oder zu einfache Vorstellung wird widerlegt und ersetzt"@de ;
   skos:prefLabel "a wrong or oversimplified idea is refuted and replaced"@en ;
-  skos:notation "umdenken" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/nichts-neues> a skos:Concept ;
   skos:prefLabel "es wird geübt, gesammelt, geprüft oder reflektiert"@de ;
   skos:prefLabel "practicing, collecting, checking or reflecting"@en ;
-  skos:notation "nichts-neues" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> .

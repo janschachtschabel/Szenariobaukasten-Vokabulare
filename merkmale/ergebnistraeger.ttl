@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/person> a skos:Concept ;
   skos:prefLabel "jede Person hat ihr eigenes"@de ;
   skos:prefLabel "each person has their own"@en ;
-  skos:notation "person" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/gruppe> a skos:Concept ;
   skos:prefLabel "jede Gruppe hat eines"@de ;
   skos:prefLabel "each group has one"@en ;
-  skos:notation "gruppe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/klasse> a skos:Concept ;
   skos:prefLabel "alle haben zusammen eines"@de ;
   skos:prefLabel "everyone has one together"@en ;
-  skos:notation "klasse" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> .

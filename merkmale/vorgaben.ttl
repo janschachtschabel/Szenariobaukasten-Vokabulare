@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/pruefung> a skos:Concept ;
   skos:prefLabel "eine Prüfung oder Klassenarbeit"@de ;
   skos:prefLabel "an exam or class test"@en ;
-  skos:notation "pruefung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/lehrplan> a skos:Concept ;
   skos:prefLabel "Lehrplan, Norm, Prüfungsordnung"@de ;
   skos:prefLabel "curriculum, standard, examination regulations"@en ;
-  skos:notation "lehrplan" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/keine> a skos:Concept ;
   skos:prefLabel "keine besondere Vorgabe"@de ;
   skos:prefLabel "no particular requirement"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> .

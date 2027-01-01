@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/begleitziel/> a skos:ConceptScheme ;
-  dct:title "Begleitziel"@de ;
-  dct:title "Accompanying goal"@en ;
-  dct:description "Was nebenbei gefördert werden soll. Ein Begleitziel wählt nie die Kette: Es ordnet nur unter gleichwertigen Methoden und schlägt einen kurzen Begleitstrang vor. Belegte Wirkungen stammen aus Programmen über mehrere Wochen."@de ;
-  dct:description "What is to be promoted alongside. An accompanying goal never selects the chain: it only ranks among equivalent methods and suggests a short accompanying strand. Documented effects come from programs lasting several weeks."@en ;
+  dct:title "Begleitziel einer Planung"@de ;
+  dct:title "Accompanying goal of a plan"@en ;
+  dct:description "Was neben dem Fachziel gefördert werden soll. Ein Begleitziel ändert nicht den Ablauf der Stunde, sondern hilft bei der Wahl zwischen ähnlich gut passenden Methoden."@de ;
+  dct:description "What is to be fostered alongside the subject goal. An accompanying goal does not change the sequence of the lesson but helps to choose between methods that fit similarly well."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -18,28 +18,24 @@
 
 <https://w3id.org/szenariobaukasten/vocab/begleitziel/sprache> a skos:Concept ;
   skos:prefLabel "Fach- und Bildungssprache"@de ;
-  skos:prefLabel "subject-specific and academic language"@en ;
-  skos:notation "sprache" ;
+  skos:prefLabel "Subject-specific and academic language"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
-  skos:definition "Lernende lesen, schreiben und sprechen in der Sprache des Fachs; Signal an der Methode: Schriftbedarf oder Sprachhandlung mit anderen (C1 partner, kleingruppe-kooperativ, plenum-lernendengeleitet)"@de ;
-  skos:definition "Learners read, write and speak in the language of the subject; signal on the method: need for writing or language action with others (C1 partner, kleingruppe-kooperativ, plenum-lernendengeleitet)"@en .
+  skos:definition "Lernende lesen, schreiben und sprechen in der Sprache des Fachs."@de ;
+  skos:definition "Learners read, write and speak in the language of the subject."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/begleitziel/sozial> a skos:Concept ;
   skos:prefLabel "Soziales Lernen"@de ;
   skos:prefLabel "Social learning"@en ;
-  skos:notation "sozial" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
-  skos:definition "Lernende arbeiten zusammen und schauen auf ihr Miteinander; Signal an der Methode: C1 kleingruppe-kooperativ oder A3 andere"@de ;
-  skos:definition "Learners work together and pay attention to how they interact; signal on the method: C1 kleingruppe-kooperativ or A3 andere"@en .
+  skos:definition "Lernende arbeiten zusammen und schauen auf ihr Miteinander."@de ;
+  skos:definition "Learners work together and pay attention to how they interact."@en .
 
 <https://w3id.org/szenariobaukasten/vocab/begleitziel/selbstregulation> a skos:Concept ;
   skos:prefLabel "Selbstregulation"@de ;
-  skos:prefLabel "self-regulation"@en ;
-  skos:notation "selbstregulation" ;
+  skos:prefLabel "Self-regulation"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
-  skos:definition "Lernende planen, überwachen und bewerten ihr Lernen; Signal an der Methode: D1 metakognitiv oder A1 metakognition"@de ;
-  skos:definition "Learners plan, monitor and evaluate their learning; signal on the method: D1 metakognitiv or A1 metakognition"@en .
-
+  skos:definition "Lernende planen, überwachen und bewerten ihr Lernen."@de ;
+  skos:definition "Learners plan, monitor and evaluate their learning."@en .

@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/keine> a skos:Concept ;
   skos:prefLabel "Tafel und Papier genügen"@de ;
   skos:prefLabel "board and paper are enough"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/projektion> a skos:Concept ;
   skos:prefLabel "ein Gerät mit Projektion"@de ;
   skos:prefLabel "one device with projection"@en ;
-  skos:notation "projektion" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/je-gruppe> a skos:Concept ;
   skos:prefLabel "ein Gerät je Paar oder Gruppe"@de ;
   skos:prefLabel "one device per pair or group"@en ;
-  skos:notation "je-gruppe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/je-person> a skos:Concept ;
   skos:prefLabel "ein Gerät je Person"@de ;
   skos:prefLabel "one device per person"@en ;
-  skos:notation "je-person" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .

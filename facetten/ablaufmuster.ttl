@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> a skos:ConceptScheme ;
-  dct:title "Ablaufmuster (Zieltyp)"@de ;
-  dct:title "Sequence pattern (target type)"@en ;
-  dct:description "Vokabular „Ablaufmuster (Zieltyp)“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Sequence pattern (target type)” of the Szenariobaukasten."@en ;
+  dct:title "Ablaufketten"@de ;
+  dct:title "Lesson sequences"@en ;
+  dct:description "Typische Abläufe einer Stunde oder Einheit, je nach Art des Lernziels. Die Erklärung nennt die Schritte in ihrer Reihenfolge; als eigene Begriffe stehen sie im Vokabular „Schritte der Ablaufketten“."@de ;
+  dct:description "Typical sequences of a lesson or unit, depending on the type of learning objective. The definition lists the steps in order; as concepts of their own they are in the vocabulary “Steps of the lesson sequences”."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/ablaufmuster/" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/konzeptaufbau> a skos:Concept ;
   skos:prefLabel "Konzept aufbauen und vernetzen"@de ;
   skos:prefLabel "Building and connecting concepts"@en ;
-  skos:notation "konzeptaufbau" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Vorwissen und Fehlvorstellungen sichtbar machen → Konzept generieren oder darbieten und sichern → Konsolidieren → Transfer → Reflexion."@de ;
@@ -28,7 +27,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/prozedur> a skos:Concept ;
   skos:prefLabel "Verfahren erwerben und festigen"@de ;
   skos:prefLabel "Acquiring and reinforcing procedures"@en ;
-  skos:notation "prozedur" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Vorwissen aktivieren → Modellieren und erklären → Geleitete, dann selbstständige Übung → Verteilt und verschachtelt wiederholen."@de ;
@@ -37,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/problemloesen> a skos:Concept ;
   skos:prefLabel "Wohldefinierte Probleme lösen"@de ;
   skos:prefLabel "Solving well-defined problems"@en ;
-  skos:notation "problemloesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Problem erschließen → Lösungsversuche → Vergleich und Instruktion → Anwendung auf neue Fälle."@de ;
@@ -46,7 +43,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/faktenwissen> a skos:Concept ;
   skos:prefLabel "Fakten erwerben und abrufen"@de ;
   skos:prefLabel "Acquiring and retrieving facts"@en ;
-  skos:notation "faktenwissen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Vorwissen aktivieren → Erwerb → Abrufen und verteilt wiederholen → Lernstand prüfen."@de ;
@@ -55,7 +51,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/fuenf-e> a skos:Concept ;
   skos:prefLabel "Forschend-entdeckend (5E)"@de ;
   skos:prefLabel "Inquiry-based discovery (5E)"@en ;
-  skos:notation "fuenf-e" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Engage: Interesse wecken, Vorwissen aktivieren → Explore: eigenständig erkunden → Explain: Konzept klären und sichern → Elaborate: auf neue Situationen anwenden → Evaluate: Lernstand feststellen."@de ;
@@ -64,7 +59,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/pbl-siebensprung> a skos:Concept ;
   skos:prefLabel "Problemorientiertes Lernen (PBL)"@de ;
   skos:prefLabel "Problem-based learning (PBL)"@en ;
-  skos:notation "pbl-siebensprung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Authentischen Problemfall erschließen → Hypothesen & Lernfragen entwickeln → Synthese & Konzeptsicherung → Übertragung auf neuen Problemfall → Prozess- & Lernreflexion."@de ;
@@ -73,7 +67,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/direkte-instruktion> a skos:Concept ;
   skos:prefLabel "Explizit anleiten und üben"@de ;
   skos:prefLabel "Explicit instruction and practice"@en ;
-  skos:notation "direkte-instruktion" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Review & Vorwissen aktivieren → Explizit modellieren & erklären → Geleitete Übung mit Feedback → Verständnis & Lernstand prüfen → Selbstständig festigen & verteilt abrufen."@de ;
@@ -82,7 +75,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/kooperatives-lernen> a skos:Concept ;
   skos:prefLabel "Kooperativ Wissen konstruieren"@de ;
   skos:prefLabel "Constructing knowledge cooperatively"@en ;
-  skos:notation "kooperatives-lernen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Vorwissen & Perspektiven aktivieren → Kooperative Erarbeitung (Team/Experten) → Gegenseitige Konsolidierung & Abruf → Gemeinsame Reflexion & Diagnose."@de ;
@@ -91,7 +83,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/produktion> a skos:Concept ;
   skos:prefLabel "Gestalterisch produzieren"@de ;
   skos:prefLabel "Creative production"@en ;
-  skos:notation "produktion" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Auftrag, Anlass und Kriterien klären → Vorbilder, Muster und Techniken erschließen → Entwerfen und ausarbeiten → Rückmeldung einholen, überarbeiten und reflektieren."@de ;
@@ -100,7 +91,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/projektlernen> a skos:Concept ;
   skos:prefLabel "Projektorientiert arbeiten"@de ;
   skos:prefLabel "Project-based work"@en ;
-  skos:notation "projektlernen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Projektanlass & Problemstellung klären → Planung, Recherche & Konzeptsicherung → Produktentwicklung, Erprobung & Präsentation → Projekt- & Prozessreflexion."@de ;
@@ -109,7 +99,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/urteilsbildung> a skos:Concept ;
   skos:prefLabel "Argumentieren und urteilen"@de ;
   skos:prefLabel "Arguing and judging"@en ;
-  skos:notation "urteilsbildung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Streitfrage erschließen und erste Position beziehen → Sachwissen und Argumente erarbeiten → Kontrovers diskutieren und abwägen → Urteil begründen und reflektieren."@de ;
@@ -118,7 +107,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/fertigkeit-bewegung> a skos:Concept ;
   skos:prefLabel "Praktische Fertigkeit erwerben"@de ;
   skos:prefLabel "Acquiring a practical skill"@en ;
-  skos:notation "fertigkeit-bewegung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Einstimmen und Bewegungsvorstellung aktivieren → Vormachen und erklären → Üben mit Rückmeldung → Anwenden in Spiel-, Gestaltungs- oder Ernstform → Auswerten."@de ;
@@ -127,7 +115,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/kondition-training> a skos:Concept ;
   skos:prefLabel "Konditionelles Training"@de ;
   skos:prefLabel "Conditioning training"@en ;
-  skos:notation "kondition-training" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Aufwärmen → Belastung nach Trainingsmethode → Anwenden in Spiel- oder Wettkampfform → Abwärmen und Belastung auswerten."@de ;
@@ -136,7 +123,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/vollstaendige-handlung> a skos:Concept ;
   skos:prefLabel "Vollständige berufliche Handlung"@de ;
   skos:prefLabel "Complete vocational action cycle"@en ;
-  skos:notation "vollstaendige-handlung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Auftrag analysieren, informieren → Planen und entscheiden → Ausführen → Kontrollieren → Bewerten und reflektieren."@de ;
@@ -145,7 +131,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/experiment> a skos:Concept ;
   skos:prefLabel "Naturwissenschaftlich untersuchen"@de ;
   skos:prefLabel "Scientific investigation"@en ;
-  skos:notation "experiment" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Frage stellen und Vermutung äußern → Versuch planen → Durchführen und beobachten → Auswerten und deuten → Ergebnis sichern und Lernstand prüfen."@de ;
@@ -154,7 +139,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/sprechen> a skos:Concept ;
   skos:prefLabel "Kommunikativ handeln"@de ;
   skos:prefLabel "Communicative action"@en ;
-  skos:notation "sprechen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Situation klären und Redemittel sammeln → Vorbild hören und nachsprechen → Gelenkt üben → Frei anwenden → Rückmeldung geben und reflektieren."@de ;
@@ -163,7 +147,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/text-medienanalyse> a skos:Concept ;
   skos:prefLabel "Text- und Medienanalyse"@de ;
   skos:prefLabel "Text and media analysis"@en ;
-  skos:notation "text-medienanalyse" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Kontext und Leitfrage klären → Erstes Erschließen → Analysieren nach Kriterien → Deuten und Urteil begründen → Ergebnisse sichern und reflektieren."@de ;
@@ -172,7 +155,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/diagnostizieren-foerdern> a skos:Concept ;
   skos:prefLabel "Diagnostizieren und fördern"@de ;
   skos:prefLabel "Diagnosing and supporting"@en ;
-  skos:notation "diagnostizieren-foerdern" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Lernstand erheben → Fehler und Bedarf auswerten → Gezielt unterstützen und üben → Lernfortschritt erneut prüfen."@de ;
@@ -181,7 +163,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/spielbasiert> a skos:Concept ;
   skos:prefLabel "Spielbasiert lernen"@de ;
   skos:prefLabel "Game-based learning"@en ;
-  skos:notation "spielbasiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Spiel rahmen und Regeln klären → Spielen und handelnd üben → Erlebtes versprachlichen und sichern."@de ;
@@ -190,7 +171,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/design-zyklus> a skos:Concept ;
   skos:prefLabel "Entwerfen, bauen, testen, verbessern"@de ;
   skos:prefLabel "Design, build, test, improve"@en ;
-  skos:notation "design-zyklus" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Aufgabe und Kriterien klären → Entwerfen → Bauen und Prototyp erstellen → Gegen Kriterien testen → Verbessern und begründen."@de ;
@@ -199,7 +179,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/erfahrung> a skos:Concept ;
   skos:prefLabel "Erfahrungen reflektieren"@de ;
   skos:prefLabel "Reflecting on experiences"@en ;
-  skos:notation "erfahrung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Impuls aufnehmen und an eigene Erfahrungen anknüpfen → Eigene Erfahrungen und Sichtweisen äußern und austauschen → Einordnen, Perspektiven vergleichen und deuten → Konsequenzen für das eigene Handeln ableiten."@de ;
@@ -208,7 +187,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/simulation> a skos:Concept ;
   skos:prefLabel "Simulation und Planspiel"@de ;
   skos:prefLabel "Simulation and simulation game"@en ;
-  skos:notation "simulation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Szenario, Rollen und Regeln einführen → Rollen einarbeiten und Vorgehen planen → Simulation spielen → Rollen verlassen, auswerten und auf die Wirklichkeit übertragen."@de ;
@@ -217,7 +195,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/rezeption> a skos:Concept ;
   skos:prefLabel "Werk oder Text erschließen"@de ;
   skos:prefLabel "Interpreting a work or text"@en ;
-  skos:notation "rezeption" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Erwartungen aufbauen und vorentlasten → Werk oder Text wahrnehmen: lesen, hören, betrachten → Verstehen sichern und deuten → Persönlichen Bezug herstellen und anschließen."@de ;
@@ -226,7 +203,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/aufgabenbasiert> a skos:Concept ;
   skos:prefLabel "Aufgabenbasiertes Sprachenlernen (TBLT)"@de ;
   skos:prefLabel "Task-based language learning (TBLT)"@en ;
-  skos:notation "aufgabenbasiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Thema und Aufgabe einführen, Redemittel aktivieren → Aufgabe in Paaren oder Gruppen lösen → Bericht planen und vorstellen → Sprachfokus: Formen bewusst machen und üben."@de ;
@@ -235,7 +211,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/quellenarbeit> a skos:Concept ;
   skos:prefLabel "Quellenarbeit"@de ;
   skos:prefLabel "Working with sources"@en ;
-  skos:notation "quellenarbeit" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Fragestellung klären und Quelle einordnen → Quelle beschreiben und erschließen → Analysieren, in den Kontext stellen und mit anderen Quellen vergleichen → Deuten und Sach- oder Werturteil begründen."@de ;
@@ -244,7 +219,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/peer-review-feedback> a skos:Concept ;
   skos:prefLabel "Peer-Review und Überarbeitung"@de ;
   skos:prefLabel "Peer review and revision"@en ;
-  skos:notation "peer-review-feedback" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Begutachtungskriterien klären → Fremde Entwürfe sichten → Kriteriengeleitet rückmelden → Überarbeiten und Revision planen."@de ;
@@ -253,7 +227,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/pruefungsvorbereitung> a skos:Concept ;
   skos:prefLabel "Prüfungsvorbereitung"@de ;
   skos:prefLabel "Exam preparation"@en ;
-  skos:notation "pruefungsvorbereitung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Prüfungserwartungen klären → Lernstand diagnostizieren → Lücken gezielt schließen → Probeabruf und Sicherheit."@de ;
@@ -262,7 +235,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/flipped-qa> a skos:Concept ;
   skos:prefLabel "Flipped Classroom: Präsenzphase"@de ;
   skos:prefLabel "Flipped classroom: in-class phase"@en ;
-  skos:notation "flipped-qa" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Verständnisfragen aus dem Input erheben → Gezielt klären → Anwenden und vertiefen → Sichern und Ausblick."@de ;
@@ -271,7 +243,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/sel-regulation> a skos:Concept ;
   skos:prefLabel "Sozial-emotionales Training"@de ;
   skos:prefLabel "Social-emotional training"@en ;
-  skos:notation "sel-regulation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Gefühle und Auslöser wahrnehmen → Strategie modellieren → Geschützt üben → Kurz reflektieren und vereinbaren."@de ;
@@ -280,7 +251,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/erkundung> a skos:Concept ;
   skos:prefLabel "Erkundung vor Ort"@de ;
   skos:prefLabel "On-site exploration"@en ;
-  skos:notation "erkundung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Erkundung vorbereiten: Fragen und Aufträge → Vor Ort erkunden und festhalten → Befunde auswerten und ordnen → Erkundung reflektieren."@de ;
@@ -289,7 +259,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/recherche> a skos:Concept ;
   skos:prefLabel "Recherchieren"@de ;
   skos:prefLabel "Researching"@en ;
-  skos:notation "recherche" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Frage klären und Suchplan aufstellen → Informationen suchen → Quellen prüfen und auswählen → Ordnen und darstellen."@de ;
@@ -298,7 +267,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/auftakt> a skos:Concept ;
   skos:prefLabel "Auftakt einer Einheit"@de ;
   skos:prefLabel "Unit kick-off"@en ;
-  skos:notation "auftakt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Ankommen und Vorwissen zeigen → Erwartungen und Fragen sammeln → Überblick über das Vorhaben → Vorhaben und Ziele vereinbaren."@de ;
@@ -307,7 +275,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/entscheiden> a skos:Concept ;
   skos:prefLabel "Gemeinsam entscheiden"@de ;
   skos:prefLabel "Deciding together"@en ;
-  skos:notation "entscheiden" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Anliegen und Optionen sammeln → Kriterien vereinbaren und Optionen prüfen → Aushandeln und beschließen → Beschluss festhalten und Umsetzung vereinbaren."@de ;
@@ -316,7 +283,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/anwendung-sicherung-transfer> a skos:Concept ;
   skos:prefLabel "Anwenden, sichern und auf einen neuen Fall übertragen"@de ;
   skos:prefLabel "Applying, consolidating and transferring to a new case"@en ;
-  skos:notation "anwendung-sicherung-transfer" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Anlass und Vorwissen klären → Grundlage oder Verfahren einführen → An einer ersten Aufgabe anwenden → Lösungswege abgleichen und Regel sichern → Auf einen veränderten Fall übertragen → Verständnis individuell nachweisen."@de ;
@@ -325,7 +291,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/abgleich-einzelpruefung> a skos:Concept ;
   skos:prefLabel "Anwenden, gemeinsam sichern und einzeln prüfen"@de ;
   skos:prefLabel "Applying, consolidating together and checking individually"@en ;
-  skos:notation "abgleich-einzelpruefung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Anlass und Vorwissen klären → Beispiel erschließen und Vorgehen erklären → Aufgabe eigenständig bearbeiten → Lösungswege vergleichen und Regel sichern → Lernstand einzeln prüfen."@de ;
@@ -334,7 +299,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/diagnose-nachsteuerung> a skos:Concept ;
   skos:prefLabel "Nach gemeinsamer Sicherung prüfen und gezielt nachbessern"@de ;
   skos:prefLabel "Checking after joint consolidation and making targeted improvements"@en ;
-  skos:notation "diagnose-nachsteuerung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Anlass und Vorwissen klären → Beispiel erschließen und Vorgehen erklären → Aufgabe eigenständig bearbeiten → Lösungswege vergleichen und Regel sichern → Lernstand einzeln prüfen → Befund aufgreifen und Lösung verbessern."@de ;
@@ -343,7 +307,6 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/sicherung-vor-anwendung> a skos:Concept ;
   skos:prefLabel "Erarbeiten, gemeinsam sichern, anwenden und einzeln prüfen"@de ;
   skos:prefLabel "Working out, consolidating together, applying and checking individually"@en ;
-  skos:notation "sicherung-vor-anwendung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Ausgangsfrage und Vorwissen klären → Eine Regel an Beispielen erarbeiten → Die Regel gemeinsam prüfen und festhalten → Die gesicherte Regel selbstständig anwenden → Verständnis individuell nachweisen."@de ;
@@ -352,9 +315,7 @@
 <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/angebot-unter-drei> a skos:Concept ;
   skos:prefLabel "Angebot für Kinder unter drei"@de ;
   skos:prefLabel "Activity for children under three"@en ;
-  skos:notation "angebot-unter-drei" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ablaufmuster/> ;
   skos:definition "Ankommen und gemeinsam beginnen → Gegenstand oder Handlung zeigen und Neugier wecken → Frei erkunden und mitmachen, Zuschauen ist erlaubt → In einem weiteren Zugang wiederholen → Ruhig ausklingen, aufräumen und verabschieden."@de ;
   skos:definition "Arriving and beginning together → Showing an object or action and sparking curiosity → Exploring freely and joining in, watching is allowed → Repeating via another mode of access → Winding down calmly, tidying up and saying goodbye."@en .
-

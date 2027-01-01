@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/arbeitsprobe> a skos:Concept ;
   skos:prefLabel "ein Text, Produkt oder eine Lösung"@de ;
   skos:prefLabel "a text, product or solution"@en ;
-  skos:notation "arbeitsprobe" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/vorfuehrung> a skos:Concept ;
   skos:prefLabel "eine Handlung oder ein Auftritt"@de ;
   skos:prefLabel "an action or a performance"@en ;
-  skos:notation "vorfuehrung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/antwort> a skos:Concept ;
   skos:prefLabel "Antworten auf Fragen"@de ;
   skos:prefLabel "answers to questions"@en ;
-  skos:notation "antwort" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/selbstauskunft> a skos:Concept ;
   skos:prefLabel "die eigene Einschätzung"@de ;
   skos:prefLabel "one's own self-assessment"@en ;
-  skos:notation "selbstauskunft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/keiner> a skos:Concept ;
   skos:prefLabel "es entsteht kein Nachweis"@de ;
   skos:prefLabel "no evidence is produced"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> .

@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/keines> a skos:Concept ;
   skos:prefLabel "nein"@de ;
   skos:prefLabel "no"@en ;
-  skos:notation "keines" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/ausprobieren> a skos:Concept ;
   skos:prefLabel "sie probieren aus"@de ;
   skos:prefLabel "they try things out"@en ;
-  skos:notation "ausprobieren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/erleben> a skos:Concept ;
   skos:prefLabel "sie bringen eigene Erlebnisse ein oder machen neue"@de ;
   skos:prefLabel "they bring in their own experiences or have new ones"@en ;
-  skos:notation "erleben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> .

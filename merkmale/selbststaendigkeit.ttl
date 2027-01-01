@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/gering> a skos:Concept ;
   skos:prefLabel "ungeübt, braucht Führung"@de ;
   skos:prefLabel "inexperienced, needs guidance"@en ;
-  skos:notation "gering" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/geuebt> a skos:Concept ;
   skos:prefLabel "geübt, arbeitet allein weiter"@de ;
   skos:prefLabel "experienced, continues working alone"@en ;
-  skos:notation "geuebt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> .

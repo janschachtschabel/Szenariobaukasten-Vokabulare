@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> a skos:ConceptScheme ;
-  dct:title "Lernfunktion"@de ;
-  dct:title "Learning function"@en ;
-  dct:description "Primär adressierte Funktion im Lernprozess (Facette A1). Zielarten wie Einstellungen oder Motorik stehen in D1."@de ;
-  dct:description "Primary function addressed in the learning process (facet A1). Goal types such as attitudes or motor skills are in D1."@en ;
+  dct:title "Funktion im Lernprozess"@de ;
+  dct:title "Function in the learning process"@en ;
+  dct:description "Welche Funktion im Lernprozess erfüllt eine Methode oder ein Schritt?"@de ;
+  dct:description "Which function in the learning process does a method or step fulfill?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> a skos:Concept ;
   skos:prefLabel "Orientierung & Motivierung"@de ;
   skos:prefLabel "Orientation & motivation"@en ;
-  skos:notation "orientierung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Ziel klären, Vorwissen aktivieren, Interesse wecken"@de ;
@@ -36,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> a skos:Concept ;
   skos:prefLabel "Erwerb"@de ;
   skos:prefLabel "Acquisition"@en ;
-  skos:notation "erwerb" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Neue Information aufnehmen"@de ;
@@ -52,7 +50,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> a skos:Concept ;
   skos:prefLabel "Verstehen & Konzeptaufbau"@de ;
   skos:prefLabel "Understanding & concept building"@en ;
-  skos:notation "verstehen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Zusammenhänge aufbauen, ein Konzept durcharbeiten"@de ;
@@ -66,7 +63,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> a skos:Concept ;
   skos:prefLabel "Problemlösen & Transfer"@de ;
   skos:prefLabel "Problem solving & transfer"@en ;
-  skos:notation "problemloesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Wissen auf neuartige Probleme übertragen"@de ;
@@ -78,7 +74,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> a skos:Concept ;
   skos:prefLabel "Konsolidierung (Abruf, Üben)"@de ;
   skos:prefLabel "Consolidation (retrieval, practice)"@en ;
-  skos:notation "konsolidierung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Behalten und Geläufigkeit durch Abruf und Übung sichern"@de ;
@@ -96,7 +91,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> a skos:Concept ;
   skos:prefLabel "Anwendung & Produktion"@de ;
   skos:prefLabel "Application & production"@en ;
-  skos:notation "anwendung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Wissen in bekannten Aufgabentypen nutzen, ein Produkt erstellen"@de ;
@@ -111,7 +105,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> a skos:Concept ;
   skos:prefLabel "Metakognition & Reflexion"@de ;
   skos:prefLabel "Metacognition & reflection"@en ;
-  skos:notation "metakognition" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Eigenes Lernen planen, überwachen und bewerten"@de ;
@@ -125,7 +118,6 @@
 <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> a skos:Concept ;
   skos:prefLabel "Diagnose (Lernstand sichtbar machen)"@de ;
   skos:prefLabel "Diagnosis (making the learning level visible)"@en ;
-  skos:notation "diagnose" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
   skos:definition "Lernstand für Lernende und Lehrkraft sichtbar machen"@de ;
@@ -137,4 +129,3 @@
   skos:altLabel "Assessment"@de ;
   skos:altLabel "Assessment"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/112> .
-

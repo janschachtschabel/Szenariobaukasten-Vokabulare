@@ -18,48 +18,41 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/text> a skos:Concept ;
   skos:prefLabel "Texte, Buch, Arbeitsblatt mit Text"@de ;
   skos:prefLabel "texts, book, worksheet with text"@en ;
-  skos:notation "text" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/bild-film> a skos:Concept ;
   skos:prefLabel "Bilder, Film, Ton"@de ;
   skos:prefLabel "images, film, audio"@en ;
-  skos:notation "bild-film" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/gegenstaende> a skos:Concept ;
   skos:prefLabel "Gegenstände, Geräte, Naturmaterial"@de ;
   skos:prefLabel "objects, equipment, natural materials"@en ;
-  skos:notation "gegenstaende" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/digital> a skos:Concept ;
   skos:prefLabel "Programme, Apps, Internet"@de ;
   skos:prefLabel "programs, apps, internet"@en ;
-  skos:notation "digital" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/aufgaben> a skos:Concept ;
   skos:prefLabel "Aufgabenblätter"@de ;
   skos:prefLabel "task sheets"@en ;
-  skos:notation "aufgaben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/karten-spiel> a skos:Concept ;
   skos:prefLabel "Karten, Spielmaterial"@de ;
   skos:prefLabel "cards, game materials"@en ;
-  skos:notation "karten-spiel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/material/ohne> a skos:Concept ;
   skos:prefLabel "ohne Material"@de ;
   skos:prefLabel "without material"@en ;
-  skos:notation "ohne" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> .

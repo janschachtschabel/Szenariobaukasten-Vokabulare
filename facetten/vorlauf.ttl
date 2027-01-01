@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/vorlauf/> a skos:ConceptScheme ;
-  dct:title "Vorlauf vor der Stunde"@de ;
-  dct:title "Pre-work before the lesson"@en ;
-  dct:description "Arbeiten die Lernenden vor der Stunde selbst Inhalt auf? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
-  dct:description "Do learners work through content themselves before the lesson? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:title "Vorbereitung vor der Stunde"@de ;
+  dct:title "Preparation before the lesson"@en ;
+  dct:description "Erarbeiten die Lernenden vor der Stunde selbst Inhalt?"@de ;
+  dct:description "Do the learners work through content on their own before the lesson?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/vorlauf/keiner> a skos:Concept ;
   skos:prefLabel "Kein Vorlauf"@de ;
   skos:prefLabel "No pre-work"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorlauf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorlauf/> ;
   skos:definition "Nein, oder nur übliche Hausaufgaben und Vorwissen aus früheren Stunden."@de ;
@@ -28,11 +27,9 @@
 <https://w3id.org/szenariobaukasten/vocab/vorlauf/selbstlernphase> a skos:Concept ;
   skos:prefLabel "Selbstlernphase"@de ;
   skos:prefLabel "Self-study phase"@en ;
-  skos:notation "selbstlernphase" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorlauf/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorlauf/> ;
   skos:definition "Die Lernenden haben den Input vor der Stunde selbstständig aufgenommen (Video, Text, Lernmodul); die Stunde baut darauf auf."@de ;
   skos:definition "Learners have independently taken in the input before the lesson (video, text, learning module); the lesson builds on it."@en ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/raumzeit/distanz> ;
   skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/raumzeit/asynchron> .
-

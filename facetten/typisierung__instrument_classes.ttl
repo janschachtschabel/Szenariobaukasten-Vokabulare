@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> a skos:ConceptScheme ;
-  dct:title "Klasse eines didaktischen Planungsinstruments"@de ;
-  dct:title "Class of a didactic planning instrument"@en ;
-  dct:description "Genau eine Klasse je Ressource, nach der Entscheidungsregel."@de ;
-  dct:description "Exactly one class per resource, according to the decision rule."@en ;
+  dct:title "Klasse eines Planungsinstruments"@de ;
+  dct:title "Class of a planning instrument"@en ;
+  dct:description "Ob ein Eintrag eine Methode, ein Ablaufgerüst oder ein ausgearbeiteter Plan ist. Jeder Eintrag gehört zu genau einer Klasse."@de ;
+  dct:description "Whether an entry is a method, a sequence framework or a ready-made plan. Each entry belongs to exactly one class."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.methode> a skos:Concept ;
   skos:prefLabel "Methode und Technik"@de ;
   skos:prefLabel "Method and technique"@en ;
-  skos:notation "klasse.methode" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
   skos:definition "Konkrete, übertragbare Vorgehensweise ohne Bindung an ein Thema; die Schritte sagen, was die Beteiligten tun."@de ;
@@ -36,7 +35,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.geruest> a skos:Concept ;
   skos:prefLabel "Ablaufgerüst"@de ;
   skos:prefLabel "Sequence framework"@en ;
-  skos:notation "klasse.geruest" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
   skos:definition "Methodenneutrale Abfolge von Phasen ohne Bindung an ein Thema; mindestens eine Kernphase wird erst mit einer anderen Methode gefüllt."@de ;
@@ -57,7 +55,6 @@
 <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.plan> a skos:Concept ;
   skos:prefLabel "Ausgearbeiteter Plan"@de ;
   skos:prefLabel "Ready-made plan"@en ;
-  skos:notation "klasse.plan" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
   skos:definition "An ein Thema, ein Fach oder konkrete Materialien gebundene Ausarbeitung, oft mit Zielen, Zeiten und Materialien."@de ;
@@ -78,4 +75,3 @@
   skos:altLabel "Learning path"@en ;
   skos:altLabel "Go & Teach"@de ;
   skos:altLabel "Go & Teach"@en .
-

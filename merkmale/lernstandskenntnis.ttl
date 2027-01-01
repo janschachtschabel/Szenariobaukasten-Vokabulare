@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/test> a skos:Concept ;
   skos:prefLabel "durch Aufgaben oder Test"@de ;
   skos:prefLabel "through tasks or a test"@en ;
-  skos:notation "test" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/beobachtung> a skos:Concept ;
   skos:prefLabel "durch Beobachten"@de ;
   skos:prefLabel "through observation"@en ;
-  skos:notation "beobachtung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/selbsteinschaetzung> a skos:Concept ;
   skos:prefLabel "durch Einschätzung der Lernenden"@de ;
   skos:prefLabel "through learners' self-assessment"@en ;
-  skos:notation "selbsteinschaetzung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/unbekannt> a skos:Concept ;
-  skos:prefLabel "im Text ausdrücklich unbekannt, beim Element: es liefert keine"@de ;
-  skos:prefLabel "explicitly unknown in the text; for the element: it provides none"@en ;
-  skos:notation "unbekannt" ;
+  skos:prefLabel "nicht erhoben oder unbekannt"@de ;
+  skos:prefLabel "not assessed or unknown"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .

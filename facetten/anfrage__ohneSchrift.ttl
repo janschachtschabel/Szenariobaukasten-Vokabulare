@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> a skos:ConceptScheme ;
-  dct:title "Was die Lernenden noch nicht können"@de ;
-  dct:title "What the learners cannot do yet"@en ;
-  dct:description "Vokabular „Was die Lernenden noch nicht können“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “What the learners cannot do yet” of the Szenariobaukasten."@en ;
+  dct:title "Noch fehlende Schriftsprache"@de ;
+  dct:title "Literacy not yet acquired"@en ;
+  dct:description "Angabe in einer Anfrage an den Szenariobaukasten: Was können die Lernenden noch nicht, etwa am Schulanfang oder in der Alphabetisierung?"@de ;
+  dct:description "Part of a request to the Szenariobaukasten: what are the learners not yet able to do, for example at the start of school or in adult literacy courses?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/" ;
@@ -19,14 +19,11 @@
 <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/lesen> a skos:Concept ;
   skos:prefLabel "Lesen"@de ;
   skos:prefLabel "Reading"@en ;
-  skos:notation "lesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/schreiben> a skos:Concept ;
   skos:prefLabel "Schreiben"@de ;
   skos:prefLabel "Writing"@en ;
-  skos:notation "schreiben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> .
-

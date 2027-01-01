@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/fachinhalt> a skos:Concept ;
   skos:prefLabel "ein Thema, Begriff oder Verfahren des Fachs"@de ;
   skos:prefLabel "a topic, concept or procedure of the subject"@en ;
-  skos:notation "fachinhalt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/werk> a skos:Concept ;
   skos:prefLabel "ein bestimmter Text, ein Kunstwerk, ein Film oder eine Quelle"@de ;
   skos:prefLabel "a specific text, artwork, film or source"@en ;
-  skos:notation "werk" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/lebenssituation> a skos:Concept ;
   skos:prefLabel "eine Alltags-, Berufs- oder Handlungssituation, die bewältigt werden soll"@de ;
   skos:prefLabel "an everyday, work or action situation that has to be dealt with"@en ;
-  skos:notation "lebenssituation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/gruppensituation> a skos:Concept ;
   skos:prefLabel "etwas in der Lerngruppe selbst, etwa Kennenlernen oder Konflikt"@de ;
   skos:prefLabel "something within the learning group itself, such as getting to know each other or a conflict"@en ;
-  skos:notation "gruppensituation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/vorhaben> a skos:Concept ;
   skos:prefLabel "ein geplantes Produkt, Projekt oder Ereignis"@de ;
   skos:prefLabel "a planned product, project or event"@en ;
-  skos:notation "vorhaben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> .

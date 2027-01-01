@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/fakten> a skos:Concept ;
   skos:prefLabel "einzelne Kenntnisse, Namen, Vokabeln"@de ;
   skos:prefLabel "individual facts, names, vocabulary"@en ;
-  skos:notation "fakten" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/konzept> a skos:Concept ;
   skos:prefLabel "Begriffe, Zusammenhänge, Modelle"@de ;
   skos:prefLabel "terms, relationships, models"@en ;
-  skos:notation "konzept" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/verfahren> a skos:Concept ;
   skos:prefLabel "Regeln, Rechenwege, Techniken"@de ;
   skos:prefLabel "rules, calculation methods, techniques"@en ;
-  skos:notation "verfahren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/strategie> a skos:Concept ;
   skos:prefLabel "Vorgehen beim Lernen, Lesen, Problemlösen"@de ;
   skos:prefLabel "approaches to learning, reading, problem solving"@en ;
-  skos:notation "strategie" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/koerperlich> a skos:Concept ;
   skos:prefLabel "Bewegung oder Handgriff"@de ;
   skos:prefLabel "movement or manual skill"@en ;
-  skos:notation "koerperlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/haltung> a skos:Concept ;
   skos:prefLabel "Einstellungen, Werte, Gefühle"@de ;
   skos:prefLabel "attitudes, values, feelings"@en ;
-  skos:notation "haltung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .

@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/neu> a skos:Concept ;
   skos:prefLabel "kennt sich noch nicht"@de ;
   skos:prefLabel "members do not know each other yet"@en ;
-  skos:notation "neu" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/vertraut> a skos:Concept ;
   skos:prefLabel "kennt sich gut, Vertrauen ist da"@de ;
   skos:prefLabel "members know each other well, there is trust"@en ;
-  skos:notation "vertraut" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/konflikt> a skos:Concept ;
   skos:prefLabel "es gibt Spannungen"@de ;
   skos:prefLabel "there are tensions"@en ;
-  skos:notation "konflikt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> .

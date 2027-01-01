@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/keiner> a skos:Concept ;
   skos:prefLabel "bleibt beim behandelten Gegenstand"@de ;
   skos:prefLabel "stays with the subject matter covered"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/aehnlich> a skos:Concept ;
   skos:prefLabel "auf ähnliche Fälle"@de ;
   skos:prefLabel "to similar cases"@en ;
-  skos:notation "aehnlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/neu> a skos:Concept ;
   skos:prefLabel "auf eine neue Situation"@de ;
   skos:prefLabel "to a new situation"@en ;
-  skos:notation "neu" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> .

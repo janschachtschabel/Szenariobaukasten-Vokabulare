@@ -18,90 +18,77 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/kooperativ> a skos:Concept ;
   skos:prefLabel "Gruppenpuzzle, Think-Pair-Share, Placemat und Ähnliches"@de ;
   skos:prefLabel "jigsaw, think-pair-share, placemat and similar"@en ;
-  skos:notation "kooperativ" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/stationen> a skos:Concept ;
   skos:prefLabel "Stationen, Lerntheke, Wochenplan"@de ;
   skos:prefLabel "stations, learning buffet, weekly plan"@en ;
-  skos:notation "stationen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/rollenspiel> a skos:Concept ;
   skos:prefLabel "Rollenspiel, Planspiel, Simulation"@de ;
   skos:prefLabel "role play, simulation game, simulation"@en ;
-  skos:notation "rollenspiel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/experiment> a skos:Concept ;
-  skos:prefLabel "Versuch"@de ;
-  skos:prefLabel "Experiment"@en ;
-  skos:notation "experiment" ;
+  skos:prefLabel "ein Versuch"@de ;
+  skos:prefLabel "an experiment"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/debatte> a skos:Concept ;
   skos:prefLabel "Debatte, Fishbowl, Pro und Contra"@de ;
   skos:prefLabel "debate, fishbowl, pros and cons"@en ;
-  skos:notation "debatte" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/projekt> a skos:Concept ;
-  skos:prefLabel "Projektarbeit"@de ;
-  skos:prefLabel "Project work"@en ;
-  skos:notation "projekt" ;
+  skos:prefLabel "eine Projektarbeit"@de ;
+  skos:prefLabel "project work"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/flipped> a skos:Concept ;
   skos:prefLabel "Vorbereitung zu Hause, Klärung in der Stunde"@de ;
   skos:prefLabel "preparation at home, clarification in the lesson"@en ;
-  skos:notation "flipped" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/vortrag> a skos:Concept ;
   skos:prefLabel "Lehrervortrag oder Unterweisung"@de ;
   skos:prefLabel "teacher presentation or instruction"@en ;
-  skos:notation "vortrag" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/spiel> a skos:Concept ;
   skos:prefLabel "Lernspiel oder Bewegungsspiel"@de ;
   skos:prefLabel "learning game or movement game"@en ;
-  skos:notation "spiel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/erkundung> a skos:Concept ;
   skos:prefLabel "Exkursion, Rundgang"@de ;
   skos:prefLabel "field trip, walkabout"@en ;
-  skos:notation "erkundung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/schreibwerkstatt> a skos:Concept ;
   skos:prefLabel "Schreiben mit Überarbeiten"@de ;
   skos:prefLabel "writing with revision"@en ;
-  skos:notation "schreibwerkstatt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/anderes> a skos:Concept ;
   skos:prefLabel "ein anderes benanntes Verfahren"@de ;
   skos:prefLabel "another named technique"@en ;
-  skos:notation "anderes" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/keines> a skos:Concept ;
   skos:prefLabel "keines genannt"@de ;
   skos:prefLabel "none named"@en ;
-  skos:notation "keines" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> .

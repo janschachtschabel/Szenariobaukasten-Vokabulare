@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/nichts> a skos:Concept ;
   skos:prefLabel "niemand muss sich zeigen"@de ;
   skos:prefLabel "no one has to expose themselves"@en ;
-  skos:notation "nichts" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/meinung> a skos:Concept ;
   skos:prefLabel "die eigene Meinung wird sichtbar"@de ;
   skos:prefLabel "one's own opinion becomes visible"@en ;
-  skos:notation "meinung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/leistung> a skos:Concept ;
   skos:prefLabel "das eigene Können oder Fehler werden sichtbar"@de ;
   skos:prefLabel "one's own abilities or mistakes become visible"@en ;
-  skos:notation "leistung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/persoenliches> a skos:Concept ;
   skos:prefLabel "Gefühle oder Erlebnisse werden erzählt"@de ;
   skos:prefLabel "feelings or experiences are shared"@en ;
-  skos:notation "persoenliches" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/vergleich> a skos:Concept ;
   skos:prefLabel "es gibt Gewinner, Plätze oder Punkte"@de ;
   skos:prefLabel "there are winners, rankings or points"@en ;
-  skos:notation "vergleich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/auftritt> a skos:Concept ;
   skos:prefLabel "allein vor anderen sprechen, spielen oder vorführen"@de ;
   skos:prefLabel "speaking, playing or performing alone in front of others"@en ;
-  skos:notation "auftritt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> .

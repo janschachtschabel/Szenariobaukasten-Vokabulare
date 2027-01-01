@@ -18,13 +18,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/ja> a skos:Concept ;
   skos:prefLabel "Unterweisung, Gefahren, Schutzmaßnahmen"@de ;
   skos:prefLabel "safety briefing, hazards, protective measures"@en ;
-  skos:notation "ja" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/nein> a skos:Concept ;
   skos:prefLabel "nein"@de ;
   skos:prefLabel "no"@en ;
-  skos:notation "nein" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> .

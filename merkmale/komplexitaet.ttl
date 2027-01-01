@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/einfach> a skos:Concept ;
   skos:prefLabel "ein Aspekt oder Schritt"@de ;
   skos:prefLabel "one aspect or step"@en ;
-  skos:notation "einfach" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/mehrschrittig> a skos:Concept ;
   skos:prefLabel "mehrere Schritte nacheinander"@de ;
   skos:prefLabel "several steps in sequence"@en ;
-  skos:notation "mehrschrittig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/vernetzt> a skos:Concept ;
   skos:prefLabel "mehrere Einflüsse zugleich"@de ;
   skos:prefLabel "several factors at once"@en ;
-  skos:notation "vernetzt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> .

@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/teilstunde> a skos:Concept ;
   skos:prefLabel "unter 30 Minuten"@de ;
   skos:prefLabel "under 30 minutes"@en ;
-  skos:notation "teilstunde" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/einzelstunde> a skos:Concept ;
   skos:prefLabel "30 bis 60 Minuten"@de ;
   skos:prefLabel "30 to 60 minutes"@en ;
-  skos:notation "einzelstunde" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/doppelstunde> a skos:Concept ;
   skos:prefLabel "über 60 bis 120 Minuten"@de ;
   skos:prefLabel "over 60 up to 120 minutes"@en ;
-  skos:notation "doppelstunde" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/mehrere-termine> a skos:Concept ;
   skos:prefLabel "mehrere Stunden oder Termine"@de ;
   skos:prefLabel "several lessons or sessions"@en ;
-  skos:notation "mehrere-termine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/projekt> a skos:Concept ;
   skos:prefLabel "ein Projekt über Tage oder Wochen"@de ;
   skos:prefLabel "a project over days or weeks"@en ;
-  skos:notation "projekt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .

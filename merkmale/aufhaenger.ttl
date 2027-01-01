@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/leitfrage> a skos:Concept ;
   skos:prefLabel "eine ausformulierte Frage"@de ;
   skos:prefLabel "a fully formulated question"@en ;
-  skos:notation "leitfrage" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/phaenomen> a skos:Concept ;
   skos:prefLabel "eine Beobachtung oder ein Widerspruch"@de ;
   skos:prefLabel "an observation or a contradiction"@en ;
-  skos:notation "phaenomen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/auftrag> a skos:Concept ;
   skos:prefLabel "ein Auftrag oder Problem"@de ;
   skos:prefLabel "a task or problem"@en ;
-  skos:notation "auftrag" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/geschichte> a skos:Concept ;
   skos:prefLabel "Erzählung, Bild, Lied, Film"@de ;
   skos:prefLabel "story, picture, song, film"@en ;
-  skos:notation "geschichte" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/keiner> a skos:Concept ;
   skos:prefLabel "kein besonderer Anstoß"@de ;
   skos:prefLabel "no particular stimulus"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .

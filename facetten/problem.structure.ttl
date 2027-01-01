@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/> a skos:ConceptScheme ;
-  dct:title "Problemstruktur der Aufgabe"@de ;
-  dct:title "Problem structure of the task"@en ;
-  dct:description "Vokabular „Problemstruktur der Aufgabe“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Problem structure of the task” of the Szenariobaukasten."@en ;
+  dct:title "Problemtyp der Aufgabe"@de ;
+  dct:title "Problem type of the task"@en ;
+  dct:description "Welche Art von Problem eine Aufgabe stellt."@de ;
+  dct:description "Which type of problem a task poses."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/problem.structure/" ;
@@ -17,58 +17,65 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/problem.structure/well_defined>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/investigative>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/diagnostic>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/ill_defined>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/design>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/ideation>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/decision>, <https://w3id.org/szenariobaukasten/vocab/problem.structure/argumentative> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/well_defined> a skos:Concept ;
-  skos:prefLabel "well_defined"@de ;
-  skos:prefLabel "well_defined"@en ;
-  skos:notation "well_defined" ;
+  skos:prefLabel "klar umrissenes Problem"@de ;
+  skos:prefLabel "well-defined problem"@en ;
+  skos:definition "Ziel und Lösungsweg stehen fest, es gibt eine richtige Lösung."@de ;
+  skos:definition "Goal and solution path are fixed, and there is one correct solution."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/investigative> a skos:Concept ;
-  skos:prefLabel "investigative"@de ;
-  skos:prefLabel "investigative"@en ;
-  skos:notation "investigative" ;
+  skos:prefLabel "Untersuchungsfrage"@de ;
+  skos:prefLabel "Investigative problem"@en ;
+  skos:definition "Eine Frage wird mit eigenen Daten, Versuchen oder Quellen geklärt."@de ;
+  skos:definition "A question is answered with one's own data, experiments or sources."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/diagnostic> a skos:Concept ;
-  skos:prefLabel "diagnostic"@de ;
-  skos:prefLabel "diagnostic"@en ;
-  skos:notation "diagnostic" ;
+  skos:prefLabel "Diagnoseproblem"@de ;
+  skos:prefLabel "Diagnostic problem"@en ;
+  skos:definition "Die Ursache eines Fehlers oder Befunds wird gesucht."@de ;
+  skos:definition "The cause of an error or finding is sought."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/ill_defined> a skos:Concept ;
-  skos:prefLabel "ill_defined"@de ;
-  skos:prefLabel "ill_defined"@en ;
-  skos:notation "ill_defined" ;
+  skos:prefLabel "offenes Problem"@de ;
+  skos:prefLabel "ill-defined problem"@en ;
+  skos:definition "Ziel, Mittel oder Lösung sind nicht vorgegeben."@de ;
+  skos:definition "Goal, means or solution are not given."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/design> a skos:Concept ;
-  skos:prefLabel "design"@de ;
-  skos:prefLabel "design"@en ;
-  skos:notation "design" ;
+  skos:prefLabel "Gestaltungsproblem"@de ;
+  skos:prefLabel "Design problem"@en ;
+  skos:definition "Ein Produkt oder eine Lösung wird nach Anforderungen entworfen."@de ;
+  skos:definition "A product or solution is designed to meet requirements."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/ideation> a skos:Concept ;
-  skos:prefLabel "ideation"@de ;
-  skos:prefLabel "ideation"@en ;
-  skos:notation "ideation" ;
+  skos:prefLabel "Ideensuche"@de ;
+  skos:prefLabel "Ideation problem"@en ;
+  skos:definition "Möglichst viele verschiedene Ideen werden gesucht."@de ;
+  skos:definition "As many different ideas as possible are sought."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/decision> a skos:Concept ;
-  skos:prefLabel "decision"@de ;
-  skos:prefLabel "decision"@en ;
-  skos:notation "decision" ;
+  skos:prefLabel "Entscheidungsproblem"@de ;
+  skos:prefLabel "Decision problem"@en ;
+  skos:definition "Zwischen mehreren Möglichkeiten wird begründet gewählt."@de ;
+  skos:definition "A reasoned choice is made between several options."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
 
 <https://w3id.org/szenariobaukasten/vocab/problem.structure/argumentative> a skos:Concept ;
-  skos:prefLabel "argumentative"@de ;
-  skos:prefLabel "argumentative"@en ;
-  skos:notation "argumentative" ;
+  skos:prefLabel "Streitfrage"@de ;
+  skos:prefLabel "Argumentative problem"@en ;
+  skos:definition "Positionen werden mit Gründen vertreten und abgewogen."@de ;
+  skos:definition "Positions are defended with reasons and weighed up."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/problem.structure/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/problem.structure/> .
-

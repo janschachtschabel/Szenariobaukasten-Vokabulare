@@ -18,55 +18,47 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/sehen> a skos:Concept ;
   skos:prefLabel "Bilder, Schrift oder Vorgänge sehen"@de ;
   skos:prefLabel "seeing images, writing or processes"@en ;
-  skos:notation "sehen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/hoeren> a skos:Concept ;
   skos:prefLabel "Gesprochenes oder Klänge hören"@de ;
   skos:prefLabel "hearing speech or sounds"@en ;
-  skos:notation "hoeren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/sprechen> a skos:Concept ;
   skos:prefLabel "vor anderen sprechen"@de ;
   skos:prefLabel "speaking in front of others"@en ;
-  skos:notation "sprechen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/lesen> a skos:Concept ;
   skos:prefLabel "zusammenhängenden Text lesen"@de ;
   skos:prefLabel "reading continuous text"@en ;
-  skos:notation "lesen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/schreiben> a skos:Concept ;
   skos:prefLabel "zusammenhängend schreiben"@de ;
   skos:prefLabel "writing continuous text"@en ;
-  skos:notation "schreiben" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/fortbewegen> a skos:Concept ;
   skos:prefLabel "sich frei im Raum bewegen"@de ;
   skos:prefLabel "moving freely around the room"@en ;
-  skos:notation "fortbewegen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/hantieren> a skos:Concept ;
   skos:prefLabel "mit den Händen geschickt arbeiten"@de ;
   skos:prefLabel "working skillfully with the hands"@en ;
-  skos:notation "hantieren" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/nichts-besonderes> a skos:Concept ;
   skos:prefLabel "nichts davon ist unverzichtbar"@de ;
   skos:prefLabel "none of these is indispensable"@en ;
-  skos:notation "nichts-besonderes" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> .

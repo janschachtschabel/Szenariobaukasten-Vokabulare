@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/spielerisch> a skos:Concept ;
   skos:prefLabel "spielerisch"@de ;
   skos:prefLabel "playful"@en ;
-  skos:notation "spielerisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/strukturiert> a skos:Concept ;
   skos:prefLabel "klar strukturiert"@de ;
   skos:prefLabel "clearly structured"@en ;
-  skos:notation "strukturiert" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/bewegt> a skos:Concept ;
   skos:prefLabel "mit Bewegung"@de ;
   skos:prefLabel "with movement"@en ;
-  skos:notation "bewegt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/offen> a skos:Concept ;
   skos:prefLabel "offen und frei"@de ;
   skos:prefLabel "open and free"@en ;
-  skos:notation "offen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/ruhig> a skos:Concept ;
   skos:prefLabel "ruhig und konzentriert"@de ;
   skos:prefLabel "calm and focused"@en ;
-  skos:notation "ruhig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> .

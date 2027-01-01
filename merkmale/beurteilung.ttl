@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/lernstand> a skos:Concept ;
   skos:prefLabel "Vorwissen oder Lernstand klären"@de ;
   skos:prefLabel "clarifying prior knowledge or learning level"@en ;
-  skos:notation "lernstand" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/rueckmeldung> a skos:Concept ;
   skos:prefLabel "Rückmeldung zum Weiterlernen"@de ;
   skos:prefLabel "feedback for further learning"@en ;
-  skos:notation "rueckmeldung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/pruefung> a skos:Concept ;
   skos:prefLabel "auf eine Prüfung vorbereiten oder benoten"@de ;
   skos:prefLabel "preparing for an exam or grading"@en ;
-  skos:notation "pruefung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/keine> a skos:Concept ;
   skos:prefLabel "es wird keine Leistung angeschaut"@de ;
   skos:prefLabel "no performance is looked at"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> .

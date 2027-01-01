@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/keine> a skos:Concept ;
   skos:prefLabel "nein, ein einzelner Schritt"@de ;
   skos:prefLabel "no, a single step"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/teilweise> a skos:Concept ;
   skos:prefLabel "zwei oder drei Schritte"@de ;
   skos:prefLabel "two or three steps"@en ;
-  skos:notation "teilweise" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/vollstaendig> a skos:Concept ;
   skos:prefLabel "ein ganzer Ablauf vom Einstieg bis zum Abschluss"@de ;
   skos:prefLabel "a complete sequence from opening to conclusion"@en ;
-  skos:notation "vollstaendig" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> .

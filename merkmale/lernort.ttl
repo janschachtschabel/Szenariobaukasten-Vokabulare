@@ -18,34 +18,29 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/klassenraum> a skos:Concept ;
   skos:prefLabel "Klassen- oder Seminarraum"@de ;
   skos:prefLabel "classroom or seminar room"@en ;
-  skos:notation "klassenraum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/fachraum> a skos:Concept ;
   skos:prefLabel "Labor, Werkstatt, Küche, Computerraum"@de ;
   skos:prefLabel "lab, workshop, kitchen, computer room"@en ;
-  skos:notation "fachraum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/bewegungsraum> a skos:Concept ;
   skos:prefLabel "Sporthalle, Sportplatz"@de ;
   skos:prefLabel "gym, sports field"@en ;
-  skos:notation "bewegungsraum" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/aussen> a skos:Concept ;
   skos:prefLabel "draußen oder an einem anderen Ort"@de ;
   skos:prefLabel "outdoors or at another location"@en ;
-  skos:notation "aussen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/online> a skos:Concept ;
   skos:prefLabel "online oder hybrid"@de ;
   skos:prefLabel "online or hybrid"@en ;
-  skos:notation "online" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> .

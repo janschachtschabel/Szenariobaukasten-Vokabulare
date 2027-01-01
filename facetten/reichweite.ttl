@@ -8,8 +8,8 @@
 <https://w3id.org/szenariobaukasten/vocab/reichweite/> a skos:ConceptScheme ;
   dct:title "Reichweite"@de ;
   dct:title "Scope"@en ;
-  dct:description "Größe einer didaktischen Einheit; inklusive Hierarchie in Anlehnung an Baumgartner (2011): Interaktion, Szenario, Ensemble, Modul, Curriculum. Die Unterrichtsstunde ist keine eigene Stufe: Mit einem durchgehenden Szenario ist sie R2, aus mehreren Szenarien gebaut ein kleines Ensemble (R3)."@de ;
-  dct:description "Size of a didactic unit; inclusive hierarchy based on Baumgartner (2011): interaction, scenario, ensemble, module, curriculum. The lesson is not a level of its own: with one continuous scenario it is R2, built from several scenarios it is a small ensemble (R3)."@en ;
+  dct:description "Wie groß eine didaktische Einheit ist, von der einzelnen Interaktion bis zum Curriculum, angelehnt an Baumgartner (2011)."@de ;
+  dct:description "How large a didactic unit is, from a single interaction to the curriculum, based on Baumgartner (2011)."@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -19,7 +19,6 @@
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r1> a skos:Concept ;
   skos:prefLabel "Interaktion"@de ;
   skos:prefLabel "Interaction"@en ;
-  skos:notation "r1" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Sekunden bis Minuten"@de ;
@@ -29,7 +28,6 @@
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r2> a skos:Concept ;
   skos:prefLabel "Szenario"@de ;
   skos:prefLabel "Scenario"@en ;
-  skos:notation "r2" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Minuten bis eine Stunde"@de ;
@@ -41,7 +39,6 @@
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r3> a skos:Concept ;
   skos:prefLabel "Ensemble / Reihe"@de ;
   skos:prefLabel "Ensemble / series"@en ;
-  skos:notation "r3" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Stunden bis Wochen"@de ;
@@ -53,7 +50,6 @@
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r4> a skos:Concept ;
   skos:prefLabel "Modul / Kurs"@de ;
   skos:prefLabel "Module / course"@en ;
-  skos:notation "r4" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Halbjahr bis Jahr"@de ;
@@ -64,10 +60,8 @@
 <https://w3id.org/szenariobaukasten/vocab/reichweite/r5> a skos:Concept ;
   skos:prefLabel "Curriculum"@de ;
   skos:prefLabel "Curriculum"@en ;
-  skos:notation "r5" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
   skos:definition "Bildungsgang"@de ;
   skos:definition "Course of education"@en ;
   sbk:rang 5 .
-

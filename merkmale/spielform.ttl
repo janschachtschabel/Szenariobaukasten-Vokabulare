@@ -18,41 +18,35 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/keine> a skos:Concept ;
   skos:prefLabel "es wird nicht gespielt"@de ;
   skos:prefLabel "no game is played"@en ;
-  skos:notation "keine" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/spielelemente> a skos:Concept ;
   skos:prefLabel "Punkte, Wettbewerb oder Rätsel in einer Aufgabe"@de ;
   skos:prefLabel "points, competition or puzzles within a task"@en ;
-  skos:notation "spielelemente" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/regelspiel> a skos:Concept ;
   skos:prefLabel "ein Spiel mit festen Regeln trägt die Arbeit"@de ;
   skos:prefLabel "a game with fixed rules carries the work"@en ;
-  skos:notation "regelspiel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/rolle> a skos:Concept ;
   skos:prefLabel "Personen oder Figuren werden gespielt"@de ;
   skos:prefLabel "people or characters are played"@en ;
-  skos:notation "rolle" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/simulation> a skos:Concept ;
   skos:prefLabel "ein System oder Ablauf wird mit Entscheidungen und Folgen nachgestellt"@de ;
   skos:prefLabel "a system or process is recreated with decisions and consequences"@en ;
-  skos:notation "simulation" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/freispiel> a skos:Concept ;
   skos:prefLabel "freies Spiel ohne feste Vorgabe"@de ;
   skos:prefLabel "free play without fixed rules"@en ;
-  skos:notation "freispiel" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> .

@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/theoretisch> a skos:Concept ;
   skos:prefLabel "am Text, am Begriff, an der Aufgabe"@de ;
   skos:prefLabel "on the text, the concept, the task"@en ;
-  skos:notation "theoretisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/nachgestellt> a skos:Concept ;
   skos:prefLabel "Simulation, Rolle, Modell"@de ;
   skos:prefLabel "simulation, role, model"@en ;
-  skos:notation "nachgestellt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/praktisch> a skos:Concept ;
   skos:prefLabel "mit den Händen oder dem Körper"@de ;
   skos:prefLabel "with the hands or the body"@en ;
-  skos:notation "praktisch" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/echt> a skos:Concept ;
   skos:prefLabel "für einen wirklichen Zweck oder Abnehmer"@de ;
   skos:prefLabel "for a real purpose or audience"@en ;
-  skos:notation "echt" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> .

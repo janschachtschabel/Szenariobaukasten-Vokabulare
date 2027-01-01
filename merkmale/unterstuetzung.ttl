@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/gering> a skos:Concept ;
   skos:prefLabel "die Lernenden kommen allein zurecht"@de ;
   skos:prefLabel "learners manage on their own"@en ;
-  skos:notation "gering" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/hilfen> a skos:Concept ;
   skos:prefLabel "es gibt Hilfen, Beispiele, Gerüste"@de ;
   skos:prefLabel "there are aids, examples, scaffolds"@en ;
-  skos:notation "hilfen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/eng> a skos:Concept ;
   skos:prefLabel "enge Begleitung in kleinen Schritten"@de ;
   skos:prefLabel "close guidance in small steps"@en ;
-  skos:notation "eng" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> .

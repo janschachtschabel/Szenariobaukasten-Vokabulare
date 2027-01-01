@@ -7,8 +7,8 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> a skos:ConceptScheme ;
   dct:title "Lernhandlung"@de ;
   dct:title "Learning action"@en ;
-  dct:description "Welche beobachtbaren Handlungen der Lernenden tragen das Element? Höchstens drei als Kern."@de ;
-  dct:description "Which observable actions of learners carry the element? At most three as core."@en ;
+  dct:description "Welche beobachtbaren Handlungen der Lernenden tragen das Element?"@de ;
+  dct:description "Which observable actions of learners carry the element?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
@@ -18,7 +18,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-explore> a skos:Concept ;
   skos:prefLabel "Offen erkunden"@de ;
   skos:prefLabel "Exploring openly"@en ;
-  skos:notation "act.explore" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.explore> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -26,7 +25,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-observe> a skos:Concept ;
   skos:prefLabel "Beobachten"@de ;
   skos:prefLabel "Observing"@en ;
-  skos:notation "act.observe" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.observe> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -34,7 +32,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-recall> a skos:Concept ;
   skos:prefLabel "Abrufen"@de ;
   skos:prefLabel "Retrieving"@en ;
-  skos:notation "act.recall" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.recall> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -42,7 +39,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-describe> a skos:Concept ;
   skos:prefLabel "Beschreiben"@de ;
   skos:prefLabel "Describing"@en ;
-  skos:notation "act.describe" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.describe> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -50,7 +46,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-explain> a skos:Concept ;
   skos:prefLabel "Erklären"@de ;
   skos:prefLabel "Explaining"@en ;
-  skos:notation "act.explain" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.explain> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -58,7 +53,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-compare> a skos:Concept ;
   skos:prefLabel "Vergleichen"@de ;
   skos:prefLabel "Comparing"@en ;
-  skos:notation "act.compare" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.compare> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -66,7 +60,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-analyse> a skos:Concept ;
   skos:prefLabel "Analysieren"@de ;
   skos:prefLabel "Analyzing"@en ;
-  skos:notation "act.analyse" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.analyse> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -74,7 +67,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-justify> a skos:Concept ;
   skos:prefLabel "Begründen"@de ;
   skos:prefLabel "Justifying"@en ;
-  skos:notation "act.justify" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.justify> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -82,7 +74,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-judge> a skos:Concept ;
   skos:prefLabel "Beurteilen"@de ;
   skos:prefLabel "Judging"@en ;
-  skos:notation "act.judge" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.judge> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -90,7 +81,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-execute-procedure> a skos:Concept ;
   skos:prefLabel "Verfahren ausführen"@de ;
   skos:prefLabel "Carrying out a procedure"@en ;
-  skos:notation "act.execute_procedure" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.execute_procedure> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -98,7 +88,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-perform-movement> a skos:Concept ;
   skos:prefLabel "Bewegung ausführen"@de ;
   skos:prefLabel "Performing a movement"@en ;
-  skos:notation "act.perform_movement" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.perform_movement> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -106,7 +95,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-investigate> a skos:Concept ;
   skos:prefLabel "Untersuchung durchführen"@de ;
   skos:prefLabel "Conducting an investigation"@en ;
-  skos:notation "act.investigate" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.investigate> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -114,7 +102,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-create> a skos:Concept ;
   skos:prefLabel "Ergebnis gestalten oder herstellen"@de ;
   skos:prefLabel "Designing or producing a result"@en ;
-  skos:notation "act.create" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.create> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -122,7 +109,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-plan> a skos:Concept ;
   skos:prefLabel "Planen"@de ;
   skos:prefLabel "Planning"@en ;
-  skos:notation "act.plan" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.plan> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -130,7 +116,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-monitor-adjust> a skos:Concept ;
   skos:prefLabel "Eigenes Vorgehen prüfen und anpassen"@de ;
   skos:prefLabel "Checking and adjusting one's own approach"@en ;
-  skos:notation "act.monitor_adjust" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.monitor_adjust> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -138,7 +123,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-negotiate> a skos:Concept ;
   skos:prefLabel "Aushandeln"@de ;
   skos:prefLabel "Negotiating"@en ;
-  skos:notation "act.negotiate" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.negotiate> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -146,7 +130,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-present> a skos:Concept ;
   skos:prefLabel "Präsentieren"@de ;
   skos:prefLabel "Presenting"@en ;
-  skos:notation "act.present" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.present> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -154,7 +137,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-read> a skos:Concept ;
   skos:prefLabel "Lesend erschließen"@de ;
   skos:prefLabel "Making sense through reading"@en ;
-  skos:notation "act.read" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.read> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -162,7 +144,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-listen-watch> a skos:Concept ;
   skos:prefLabel "Eine Darbietung aufnehmen"@de ;
   skos:prefLabel "Taking in a presentation"@en ;
-  skos:notation "act.listen_watch" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.listen_watch> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -170,7 +151,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-perform-artistic> a skos:Concept ;
   skos:prefLabel "Künstlerisch ausführen"@de ;
   skos:prefLabel "Performing artistically"@en ;
-  skos:notation "act.perform_artistic" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.perform_artistic> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -178,7 +158,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-give-feedback> a skos:Concept ;
   skos:prefLabel "Rückmeldung geben"@de ;
   skos:prefLabel "Giving feedback"@en ;
-  skos:notation "act.give_feedback" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.give_feedback> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -186,7 +165,6 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-ask> a skos:Concept ;
   skos:prefLabel "Fragen stellen"@de ;
   skos:prefLabel "Asking questions"@en ;
-  skos:notation "act.ask" ;
   skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.ask> ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
@@ -194,13 +172,11 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-write> a skos:Concept ;
   skos:prefLabel "Schreiben"@de ;
   skos:prefLabel "Writing"@en ;
-  skos:notation "act.write" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/act-translate> a skos:Concept ;
   skos:prefLabel "Übersetzen"@de ;
   skos:prefLabel "Translating"@en ;
-  skos:notation "act.translate" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> .

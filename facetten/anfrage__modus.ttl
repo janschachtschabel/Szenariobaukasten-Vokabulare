@@ -6,10 +6,10 @@
 @prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> a skos:ConceptScheme ;
-  dct:title "Planungsmodus"@de ;
-  dct:title "Planning mode"@en ;
-  dct:description "Vokabular „Planungsmodus“ des Szenariobaukastens."@de ;
-  dct:description "Vocabulary “Planning mode” of the Szenariobaukasten."@en ;
+  dct:title "Umfang der Planung"@de ;
+  dct:title "Scope of planning"@en ;
+  dct:description "Angabe in einer Anfrage an den Szenariobaukasten: Soll ein ganzer Ablauf oder nur eine einzelne Phase geplant werden?"@de ;
+  dct:description "Part of a request to the Szenariobaukasten: should a whole sequence or only a single phase be planned?"@en ;
   dct:creator "Jan Schachtschabel" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anfrage__modus/" ;
@@ -17,16 +17,17 @@
   skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/phase>, <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/ablauf> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/phase> a skos:Concept ;
-  skos:prefLabel "einzelne Phase"@de ;
-  skos:prefLabel "single phase"@en ;
-  skos:notation "phase" ;
+  skos:prefLabel "Einzelne Phase"@de ;
+  skos:prefLabel "Single phase"@en ;
+  skos:definition "Methoden für einen einzelnen Schritt, etwa den Einstieg."@de ;
+  skos:definition "Methods for a single step, such as the lesson opening."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> .
 
 <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/ablauf> a skos:Concept ;
-  skos:prefLabel "Ablauf"@de ;
-  skos:prefLabel "Sequence"@en ;
-  skos:notation "ablauf" ;
+  skos:prefLabel "Ganzer Ablauf"@de ;
+  skos:prefLabel "Whole sequence"@en ;
+  skos:definition "Eine Stunde oder Einheit mit allen Schritten."@de ;
+  skos:definition "A lesson or unit with all steps."@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> .
-

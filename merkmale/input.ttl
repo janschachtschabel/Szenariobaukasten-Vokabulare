@@ -18,20 +18,17 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/input/keiner> a skos:Concept ;
   skos:prefLabel "Bekanntes wird genutzt"@de ;
   skos:prefLabel "known content is used"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/input/kurz> a skos:Concept ;
   skos:prefLabel "ein kurzer Impuls oder eine kurze Erklärung"@de ;
   skos:prefLabel "a short prompt or a short explanation"@en ;
-  skos:notation "kurz" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/input/ausfuehrlich> a skos:Concept ;
   skos:prefLabel "ein großer Teil der Zeit"@de ;
   skos:prefLabel "a large part of the time"@en ;
-  skos:notation "ausfuehrlich" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> .

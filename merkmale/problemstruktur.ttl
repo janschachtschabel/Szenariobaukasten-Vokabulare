@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/eine-loesung> a skos:Concept ;
   skos:prefLabel "es gibt ein richtiges Ergebnis"@de ;
   skos:prefLabel "there is one correct result"@en ;
-  skos:notation "eine-loesung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/mehrere-loesungen> a skos:Concept ;
   skos:prefLabel "mehrere vertretbare Lösungen oder Deutungen, die begründet werden"@de ;
   skos:prefLabel "several defensible solutions or interpretations that are justified"@en ;
-  skos:notation "mehrere-loesungen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/offen> a skos:Concept ;
   skos:prefLabel "das Ergebnis legen die Lernenden selbst fest"@de ;
   skos:prefLabel "learners determine the result themselves"@en ;
-  skos:notation "offen" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/keine-loesung> a skos:Concept ;
   skos:prefLabel "es geht um Aufnehmen, Erleben, Bewegen oder Austausch"@de ;
   skos:prefLabel "it is about taking in, experiencing, moving or exchanging"@en ;
-  skos:notation "keine-loesung" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .

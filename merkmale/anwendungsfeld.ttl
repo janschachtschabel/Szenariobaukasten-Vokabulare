@@ -18,27 +18,23 @@
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/keiner> a skos:Concept ;
   skos:prefLabel "rein fachlich"@de ;
   skos:prefLabel "purely subject-related"@en ;
-  skos:notation "keiner" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/alltag> a skos:Concept ;
   skos:prefLabel "Alltag der Lernenden"@de ;
   skos:prefLabel "learners' everyday lives"@en ;
-  skos:notation "alltag" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/beruf> a skos:Concept ;
   skos:prefLabel "Beruf oder Ausbildung"@de ;
   skos:prefLabel "work or vocational training"@en ;
-  skos:notation "beruf" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> .
 
 <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/gesellschaft> a skos:Concept ;
   skos:prefLabel "Politik, Umwelt, Kultur"@de ;
   skos:prefLabel "politics, environment, culture"@en ;
-  skos:notation "gesellschaft" ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> .
