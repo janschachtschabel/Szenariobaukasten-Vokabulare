@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> a skos:ConceptScheme ;
+  dct:title "Gegenseitige Abhängigkeit"@de ;
+  dct:title "Interdependence"@en ;
+  dct:description "Brauchen die Lernenden einander, um fertig zu werden?"@de ;
+  dct:description "Do learners need each other to finish?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/keine>, <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/hilfreich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/notwendig> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/keine> a skos:Concept ;
+  skos:prefLabel "jede Person kommt allein ans Ziel"@de ;
+  skos:prefLabel "each person can reach the goal alone"@en ;
+  skos:notation "keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/hilfreich> a skos:Concept ;
+  skos:prefLabel "Zusammenarbeit hilft, ist aber nicht nötig"@de ;
+  skos:prefLabel "collaboration helps but is not necessary"@en ;
+  skos:notation "hilfreich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/notwendig> a skos:Concept ;
+  skos:prefLabel "ohne den Beitrag der anderen fehlt etwas"@de ;
+  skos:prefLabel "without the others' contributions something is missing"@en ;
+  skos:notation "notwendig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> .

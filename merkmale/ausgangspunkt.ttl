@@ -1,0 +1,80 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> a skos:ConceptScheme ;
+  dct:title "Ausgangspunkt"@de ;
+  dct:title "Starting point"@en ;
+  dct:description "Wovon geht die Hauptarbeit aus?"@de ;
+  dct:description "What does the main work start from?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/sachfrage>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/erfahrung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/problemfall>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/streitfrage>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/werk>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/vorhaben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/koennen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/lernstand> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/sachfrage> a skos:Concept ;
+  skos:prefLabel "Sachfrage"@de ;
+  skos:prefLabel "Subject-matter question"@en ;
+  skos:notation "sachfrage" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/sachfrage> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/erfahrung> a skos:Concept ;
+  skos:prefLabel "Erfahrung"@de ;
+  skos:prefLabel "Experience"@en ;
+  skos:notation "erfahrung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/erfahrung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/problemfall> a skos:Concept ;
+  skos:prefLabel "Problem oder Fall"@de ;
+  skos:prefLabel "Problem or case"@en ;
+  skos:notation "problemfall" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/problemfall> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/streitfrage> a skos:Concept ;
+  skos:prefLabel "Streitfrage"@de ;
+  skos:prefLabel "Controversial issue"@en ;
+  skos:notation "streitfrage" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/streitfrage> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/werk> a skos:Concept ;
+  skos:prefLabel "Werk oder Quelle"@de ;
+  skos:prefLabel "Work or source"@en ;
+  skos:notation "werk" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/werk> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/vorhaben> a skos:Concept ;
+  skos:prefLabel "Vorhaben"@de ;
+  skos:prefLabel "Planned undertaking"@en ;
+  skos:notation "vorhaben" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/vorhaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/koennen> a skos:Concept ;
+  skos:prefLabel "Können"@de ;
+  skos:prefLabel "Skill"@en ;
+  skos:notation "koennen" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/koennen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/lernstand> a skos:Concept ;
+  skos:prefLabel "Lernstand"@de ;
+  skos:prefLabel "Learning level"@en ;
+  skos:notation "lernstand" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/lernstand> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> .

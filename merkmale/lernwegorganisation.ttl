@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> a skos:ConceptScheme ;
+  dct:title "Ordnung der Arbeit im Ganzen"@de ;
+  dct:title "Overall organization of work"@en ;
+  dct:description "Wie ist die Arbeit im Ganzen geordnet?"@de ;
+  dct:description "How is the work organized as a whole?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/gleichschritt>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/parallel>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/stationen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/eigener-plan>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/gemeinsames-vorhaben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/runden> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/gleichschritt> a skos:Concept ;
+  skos:prefLabel "alle gehen zusammen Schritt für Schritt vor"@de ;
+  skos:prefLabel "everyone proceeds together step by step"@en ;
+  skos:notation "gleichschritt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/parallel> a skos:Concept ;
+  skos:prefLabel "Gruppen oder Einzelne arbeiten gleichzeitig an eigenen Aufträgen"@de ;
+  skos:prefLabel "groups or individuals work simultaneously on their own assignments"@en ;
+  skos:notation "parallel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/stationen> a skos:Concept ;
+  skos:prefLabel "die Lernenden wechseln zwischen Angeboten oder Orten"@de ;
+  skos:prefLabel "learners move between offerings or locations"@en ;
+  skos:notation "stationen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/eigener-plan> a skos:Concept ;
+  skos:prefLabel "jede Person arbeitet nach eigenem Plan oder Tempo"@de ;
+  skos:prefLabel "each person works according to their own plan or pace"@en ;
+  skos:notation "eigener-plan" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/gemeinsames-vorhaben> a skos:Concept ;
+  skos:prefLabel "alle arbeiten auf ein gemeinsames Ergebnis hin"@de ;
+  skos:prefLabel "everyone works toward a shared result"@en ;
+  skos:notation "gemeinsames-vorhaben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/runden> a skos:Concept ;
+  skos:prefLabel "feste Runden nach Spiel- oder Gesprächsregeln"@de ;
+  skos:prefLabel "fixed rounds following game or discussion rules"@en ;
+  skos:notation "runden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> .

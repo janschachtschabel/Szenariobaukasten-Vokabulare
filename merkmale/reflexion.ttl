@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> a skos:ConceptScheme ;
+  dct:title "Nachdenken über"@de ;
+  dct:title "Reflecting on"@en ;
+  dct:description "Worüber wird nachgedacht?"@de ;
+  dct:description "What is reflected on?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/keine>, <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/ergebnis>, <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/vorgehen> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/keine> a skos:Concept ;
+  skos:prefLabel "kommt nicht vor"@de ;
+  skos:prefLabel "does not occur"@en ;
+  skos:notation "keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/ergebnis> a skos:Concept ;
+  skos:prefLabel "über das Ergebnis"@de ;
+  skos:prefLabel "on the result"@en ;
+  skos:notation "ergebnis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/vorgehen> a skos:Concept ;
+  skos:prefLabel "über das eigene Vorgehen, Lernen oder Verhalten"@de ;
+  skos:prefLabel "on one's own approach, learning or behavior"@en ;
+  skos:notation "vorgehen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> .

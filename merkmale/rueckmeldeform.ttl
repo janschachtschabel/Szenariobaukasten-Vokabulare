@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> a skos:ConceptScheme ;
+  dct:title "Form der Rückmeldung"@de ;
+  dct:title "Form of feedback"@en ;
+  dct:description "Wie wird Rückmeldung gegeben?"@de ;
+  dct:description "How is feedback given?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/muendlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/schriftlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/kriterien>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/signal>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/automatisch> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/muendlich> a skos:Concept ;
+  skos:prefLabel "im Gespräch"@de ;
+  skos:prefLabel "in conversation"@en ;
+  skos:notation "muendlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/schriftlich> a skos:Concept ;
+  skos:prefLabel "schriftlich"@de ;
+  skos:prefLabel "in writing"@en ;
+  skos:notation "schriftlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/kriterien> a skos:Concept ;
+  skos:prefLabel "nach Kriterien oder Checkliste"@de ;
+  skos:prefLabel "based on criteria or a checklist"@en ;
+  skos:notation "kriterien" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/signal> a skos:Concept ;
+  skos:prefLabel "Handzeichen, Karten, Punkte, Skala"@de ;
+  skos:prefLabel "hand signals, cards, dots, scale"@en ;
+  skos:notation "signal" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/automatisch> a skos:Concept ;
+  skos:prefLabel "durch Lösung, Programm oder Spiel"@de ;
+  skos:prefLabel "through a solution, program or game"@en ;
+  skos:notation "automatisch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> .

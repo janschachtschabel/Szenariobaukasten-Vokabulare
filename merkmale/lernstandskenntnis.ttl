@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> a skos:ConceptScheme ;
+  dct:title "Kenntnis des Lernstands"@de ;
+  dct:title "Knowledge of learning level"@en ;
+  dct:description "Welche Angaben zum Lernstand liefert das Element?"@de ;
+  dct:description "What information on learning level does the element provide?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/test>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/beobachtung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/selbsteinschaetzung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/unbekannt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/test> a skos:Concept ;
+  skos:prefLabel "durch Aufgaben oder Test"@de ;
+  skos:prefLabel "through tasks or a test"@en ;
+  skos:notation "test" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/beobachtung> a skos:Concept ;
+  skos:prefLabel "durch Beobachten"@de ;
+  skos:prefLabel "through observation"@en ;
+  skos:notation "beobachtung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/selbsteinschaetzung> a skos:Concept ;
+  skos:prefLabel "durch Einschätzung der Lernenden"@de ;
+  skos:prefLabel "through learners' self-assessment"@en ;
+  skos:notation "selbsteinschaetzung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/unbekannt> a skos:Concept ;
+  skos:prefLabel "im Text ausdrücklich unbekannt, beim Element: es liefert keine"@de ;
+  skos:prefLabel "explicitly unknown in the text; for the element: it provides none"@en ;
+  skos:notation "unbekannt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> .

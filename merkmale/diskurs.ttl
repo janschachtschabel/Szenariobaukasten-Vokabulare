@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> a skos:ConceptScheme ;
+  dct:title "Gespräch untereinander"@de ;
+  dct:title "Discussion among learners"@en ;
+  dct:description "Wie viel wird miteinander verhandelt?"@de ;
+  dct:description "How much is negotiated among learners?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/keiner>, <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/austausch>, <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/argumentieren> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/keiner> a skos:Concept ;
+  skos:prefLabel "kaum Gespräch"@de ;
+  skos:prefLabel "hardly any discussion"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/austausch> a skos:Concept ;
+  skos:prefLabel "Ergebnisse oder Erfahrungen werden ausgetauscht"@de ;
+  skos:prefLabel "results or experiences are exchanged"@en ;
+  skos:notation "austausch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/argumentieren> a skos:Concept ;
+  skos:prefLabel "es wird begründet diskutiert"@de ;
+  skos:prefLabel "reasoned discussion takes place"@en ;
+  skos:notation "argumentieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> .

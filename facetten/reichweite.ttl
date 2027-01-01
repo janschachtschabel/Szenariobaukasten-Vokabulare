@@ -1,0 +1,73 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/reichweite/> a skos:ConceptScheme ;
+  dct:title "Reichweite"@de ;
+  dct:title "Scope"@en ;
+  dct:description "Größe einer didaktischen Einheit; inklusive Hierarchie in Anlehnung an Baumgartner (2011): Interaktion, Szenario, Ensemble, Modul, Curriculum. Die Unterrichtsstunde ist keine eigene Stufe: Mit einem durchgehenden Szenario ist sie R2, aus mehreren Szenarien gebaut ein kleines Ensemble (R3)."@de ;
+  dct:description "Size of a didactic unit; inclusive hierarchy based on Baumgartner (2011): interaction, scenario, ensemble, module, curriculum. The lesson is not a level of its own: with one continuous scenario it is R2, built from several scenarios it is a small ensemble (R3)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/reichweite/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/reichweite/r1>, <https://w3id.org/szenariobaukasten/vocab/reichweite/r2>, <https://w3id.org/szenariobaukasten/vocab/reichweite/r3>, <https://w3id.org/szenariobaukasten/vocab/reichweite/r4>, <https://w3id.org/szenariobaukasten/vocab/reichweite/r5> .
+
+<https://w3id.org/szenariobaukasten/vocab/reichweite/r1> a skos:Concept ;
+  skos:prefLabel "Interaktion"@de ;
+  skos:prefLabel "Interaction"@en ;
+  skos:notation "r1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:definition "Sekunden bis Minuten"@de ;
+  skos:definition "Seconds to minutes"@en ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/reichweite/r2> a skos:Concept ;
+  skos:prefLabel "Szenario"@de ;
+  skos:prefLabel "Scenario"@en ;
+  skos:notation "r2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:definition "Minuten bis eine Stunde"@de ;
+  skos:definition "Minutes to one lesson"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/41> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/42> ;
+  fmt:rang 2 .
+
+<https://w3id.org/szenariobaukasten/vocab/reichweite/r3> a skos:Concept ;
+  skos:prefLabel "Ensemble / Reihe"@de ;
+  skos:prefLabel "Ensemble / series"@en ;
+  skos:notation "r3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:definition "Stunden bis Wochen"@de ;
+  skos:definition "Lessons to weeks"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/43> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/42> ;
+  fmt:rang 3 .
+
+<https://w3id.org/szenariobaukasten/vocab/reichweite/r4> a skos:Concept ;
+  skos:prefLabel "Modul / Kurs"@de ;
+  skos:prefLabel "Module / course"@en ;
+  skos:notation "r4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:definition "Halbjahr bis Jahr"@de ;
+  skos:definition "Half year to year"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/44> ;
+  fmt:rang 4 .
+
+<https://w3id.org/szenariobaukasten/vocab/reichweite/r5> a skos:Concept ;
+  skos:prefLabel "Curriculum"@de ;
+  skos:prefLabel "Curriculum"@en ;
+  skos:notation "r5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/reichweite/> ;
+  skos:definition "Bildungsgang"@de ;
+  skos:definition "Course of education"@en ;
+  fmt:rang 5 .
+

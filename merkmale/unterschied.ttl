@@ -1,0 +1,135 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> a skos:ConceptScheme ;
+  dct:title "Worin sich Lernende unterscheiden"@de ;
+  dct:title "How learners differ"@en ;
+  dct:description "Welche Unterschiede zwischen Lernenden fängt das Element gut auf?"@de ;
+  dct:description "Which differences between learners does the element accommodate well?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/grundlagen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/leistung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/unterforderung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/tempo-langsam>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/tempo-schnell>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/deutsch-gering>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/fachsprache>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/lesen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/anschauung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/selbststaendigkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/konzentration>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/motivation>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/interesse>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/ausdruck>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/zusammenarbeit>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/zurueckhaltung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/alter> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/grundlagen> a skos:Concept ;
+  skos:prefLabel "einigen fehlen Grundlagen"@de ;
+  skos:prefLabel "some lack the basics"@en ;
+  skos:notation "grundlagen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/leistung> a skos:Concept ;
+  skos:prefLabel "verschieden leistungsstark, ohne dass gesagt wird, worin oder in welche Richtung"@de ;
+  skos:prefLabel "differing levels of performance, without saying in what or in which direction"@en ;
+  skos:notation "leistung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/unterforderung> a skos:Concept ;
+  skos:prefLabel "einige sind weit voraus oder langweilen sich"@de ;
+  skos:prefLabel "some are far ahead or bored"@en ;
+  skos:notation "unterforderung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/tempo-langsam> a skos:Concept ;
+  skos:prefLabel "einige brauchen mehr Zeit"@de ;
+  skos:prefLabel "some need more time"@en ;
+  skos:notation "tempo-langsam" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/tempo-schnell> a skos:Concept ;
+  skos:prefLabel "einige sind früh fertig"@de ;
+  skos:prefLabel "some finish early"@en ;
+  skos:notation "tempo-schnell" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/deutsch-gering> a skos:Concept ;
+  skos:prefLabel "einige sprechen oder verstehen kaum Deutsch"@de ;
+  skos:prefLabel "some hardly speak or understand German"@en ;
+  skos:notation "deutsch-gering" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/fachsprache> a skos:Concept ;
+  skos:prefLabel "Fachbegriffe und Bildungssprache fallen einigen schwer"@de ;
+  skos:prefLabel "some find technical terms and academic language difficult"@en ;
+  skos:notation "fachsprache" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/lesen> a skos:Concept ;
+  skos:prefLabel "Lesen fällt einigen schwer"@de ;
+  skos:prefLabel "some find reading difficult"@en ;
+  skos:notation "lesen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/anschauung> a skos:Concept ;
+  skos:prefLabel "einige brauchen Anschauung oder konkretes Material"@de ;
+  skos:prefLabel "some need visual aids or concrete materials"@en ;
+  skos:notation "anschauung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/selbststaendigkeit> a skos:Concept ;
+  skos:prefLabel "einige brauchen enge Führung"@de ;
+  skos:prefLabel "some need close guidance"@en ;
+  skos:notation "selbststaendigkeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/konzentration> a skos:Concept ;
+  skos:prefLabel "einige können sich nur kurz konzentrieren"@de ;
+  skos:prefLabel "some can only concentrate for short periods"@en ;
+  skos:notation "konzentration" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/motivation> a skos:Concept ;
+  skos:prefLabel "einige sind schwer zu gewinnen"@de ;
+  skos:prefLabel "some are hard to engage"@en ;
+  skos:notation "motivation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/interesse> a skos:Concept ;
+  skos:prefLabel "verschiedene Interessen"@de ;
+  skos:prefLabel "different interests"@en ;
+  skos:notation "interesse" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/ausdruck> a skos:Concept ;
+  skos:prefLabel "einige können ihr Wissen schwer sagen oder aufschreiben"@de ;
+  skos:prefLabel "some find it hard to express their knowledge orally or in writing"@en ;
+  skos:notation "ausdruck" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/zusammenarbeit> a skos:Concept ;
+  skos:prefLabel "Zusammenarbeit fällt einigen schwer"@de ;
+  skos:prefLabel "some find collaboration difficult"@en ;
+  skos:notation "zusammenarbeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/zurueckhaltung> a skos:Concept ;
+  skos:prefLabel "einige trauen sich nicht, vor anderen zu sprechen"@de ;
+  skos:prefLabel "some do not dare to speak in front of others"@en ;
+  skos:notation "zurueckhaltung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/alter> a skos:Concept ;
+  skos:prefLabel "verschiedene Altersstufen"@de ;
+  skos:prefLabel "different age groups"@en ;
+  skos:notation "alter" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> .

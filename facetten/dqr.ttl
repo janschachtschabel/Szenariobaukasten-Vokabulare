@@ -1,0 +1,74 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/> a skos:ConceptScheme ;
+  dct:title "DQR / EQR Niveaustufen (1–8)"@de ;
+  dct:title "DQR / EQF levels (1–8)"@en ;
+  dct:description "Deutscher und Europäischer Qualifikationsrahmen für lebenslanges Lernen (Niveaustufen 1 bis 8)."@de ;
+  dct:description "German and European Qualifications Framework for lifelong learning (levels 1 to 8)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/dqr/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-1>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-2>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-3>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-4>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-5>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-6>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-7>, <https://w3id.org/szenariobaukasten/vocab/dqr/dqr-8> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-1> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 1"@de ;
+  skos:prefLabel "DQR/EQF 1"@en ;
+  skos:notation "dqr-1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-2> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 2"@de ;
+  skos:prefLabel "DQR/EQF 2"@en ;
+  skos:notation "dqr-2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-3> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 3"@de ;
+  skos:prefLabel "DQR/EQF 3"@en ;
+  skos:notation "dqr-3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-4> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 4"@de ;
+  skos:prefLabel "DQR/EQF 4"@en ;
+  skos:notation "dqr-4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-5> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 5"@de ;
+  skos:prefLabel "DQR/EQF 5"@en ;
+  skos:notation "dqr-5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-6> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 6"@de ;
+  skos:prefLabel "DQR/EQF 6"@en ;
+  skos:notation "dqr-6" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-7> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 7"@de ;
+  skos:prefLabel "DQR/EQF 7"@en ;
+  skos:notation "dqr-7" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+
+<https://w3id.org/szenariobaukasten/vocab/dqr/dqr-8> a skos:Concept ;
+  skos:prefLabel "DQR/EQR 8"@de ;
+  skos:prefLabel "DQR/EQF 8"@en ;
+  skos:notation "dqr-8" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/dqr/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/dqr/> .
+

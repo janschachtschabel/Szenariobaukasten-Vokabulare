@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> a skos:ConceptScheme ;
+  dct:title "Enge der Hilfe"@de ;
+  dct:title "Intensity of support"@en ;
+  dct:description "Wie eng ist die Hilfe?"@de ;
+  dct:description "How close is the support?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/gering>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/hilfen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/eng> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/gering> a skos:Concept ;
+  skos:prefLabel "die Lernenden kommen allein zurecht"@de ;
+  skos:prefLabel "learners manage on their own"@en ;
+  skos:notation "gering" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/hilfen> a skos:Concept ;
+  skos:prefLabel "es gibt Hilfen, Beispiele, Gerüste"@de ;
+  skos:prefLabel "there are aids, examples, scaffolds"@en ;
+  skos:notation "hilfen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/eng> a skos:Concept ;
+  skos:prefLabel "enge Begleitung in kleinen Schritten"@de ;
+  skos:prefLabel "close guidance in small steps"@en ;
+  skos:notation "eng" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> .

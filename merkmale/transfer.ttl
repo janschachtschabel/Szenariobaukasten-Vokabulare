@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> a skos:ConceptScheme ;
+  dct:title "Übertragung"@de ;
+  dct:title "Transfer"@en ;
+  dct:description "Wird das Gelernte übertragen?"@de ;
+  dct:description "Is what has been learned transferred?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/keiner>, <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/aehnlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/neu> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/keiner> a skos:Concept ;
+  skos:prefLabel "bleibt beim behandelten Gegenstand"@de ;
+  skos:prefLabel "stays with the subject matter covered"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/aehnlich> a skos:Concept ;
+  skos:prefLabel "auf ähnliche Fälle"@de ;
+  skos:prefLabel "to similar cases"@en ;
+  skos:notation "aehnlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/neu> a skos:Concept ;
+  skos:prefLabel "auf eine neue Situation"@de ;
+  skos:prefLabel "to a new situation"@en ;
+  skos:notation "neu" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> .

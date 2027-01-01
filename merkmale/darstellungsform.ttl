@@ -1,0 +1,79 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> a skos:ConceptScheme ;
+  dct:title "Form des Festhaltens"@de ;
+  dct:title "Form of recording"@en ;
+  dct:description "Worin wird das Ergebnis festgehalten?"@de ;
+  dct:description "Where is the result recorded?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/text>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/liste-tabelle>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/netz>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/diagramm-skala>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/karten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/plakat-tafel>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/digital>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/gegenstand>, <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/nichts> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/text> a skos:Concept ;
+  skos:prefLabel "Text, Heft, Protokoll"@de ;
+  skos:prefLabel "text, exercise book, record"@en ;
+  skos:notation "text" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/liste-tabelle> a skos:Concept ;
+  skos:prefLabel "Liste oder Tabelle"@de ;
+  skos:prefLabel "list or table"@en ;
+  skos:notation "liste-tabelle" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/netz> a skos:Concept ;
+  skos:prefLabel "Mindmap, Schaubild, Struktur"@de ;
+  skos:prefLabel "mind map, diagram, structure"@en ;
+  skos:notation "netz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/diagramm-skala> a skos:Concept ;
+  skos:prefLabel "Diagramm, Zeitstrahl, Skala"@de ;
+  skos:prefLabel "chart, timeline, scale"@en ;
+  skos:notation "diagramm-skala" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/karten> a skos:Concept ;
+  skos:prefLabel "Karten oder Zettel"@de ;
+  skos:prefLabel "cards or slips of paper"@en ;
+  skos:notation "karten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/plakat-tafel> a skos:Concept ;
+  skos:prefLabel "Plakat, Tafel, Wand"@de ;
+  skos:prefLabel "poster, board, wall"@en ;
+  skos:notation "plakat-tafel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/digital> a skos:Concept ;
+  skos:prefLabel "Folien, Video, digitales Dokument"@de ;
+  skos:prefLabel "slides, video, digital document"@en ;
+  skos:notation "digital" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/gegenstand> a skos:Concept ;
+  skos:prefLabel "Modell oder Werkstück"@de ;
+  skos:prefLabel "model or workpiece"@en ;
+  skos:notation "gegenstand" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/nichts> a skos:Concept ;
+  skos:prefLabel "es wird nichts festgehalten"@de ;
+  skos:prefLabel "nothing is recorded"@en ;
+  skos:notation "nichts" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> .

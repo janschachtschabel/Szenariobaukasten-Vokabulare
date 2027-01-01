@@ -1,0 +1,65 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> a skos:ConceptScheme ;
+  dct:title "Verteilung der Information"@de ;
+  dct:title "Distribution of information"@en ;
+  dct:description "Wer hat welche Information?"@de ;
+  dct:description "Who has which information?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/gleich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/verteilt>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/an-orten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/ungeordnet>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/widerspruechlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/selbst-gesucht>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/selbst-erzeugt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/gleich> a skos:Concept ;
+  skos:prefLabel "alle haben dasselbe"@de ;
+  skos:prefLabel "everyone has the same"@en ;
+  skos:notation "gleich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/verteilt> a skos:Concept ;
+  skos:prefLabel "Personen oder Gruppen haben Verschiedenes und brauchen einander"@de ;
+  skos:prefLabel "people or groups have different information and need each other"@en ;
+  skos:notation "verteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/an-orten> a skos:Concept ;
+  skos:prefLabel "Material liegt an verschiedenen Stellen"@de ;
+  skos:prefLabel "material is located in different places"@en ;
+  skos:notation "an-orten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/ungeordnet> a skos:Concept ;
+  skos:prefLabel "Einzelteile oder Hinweise müssen verknüpft werden"@de ;
+  skos:prefLabel "individual pieces or clues have to be connected"@en ;
+  skos:notation "ungeordnet" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/widerspruechlich> a skos:Concept ;
+  skos:prefLabel "gegensätzliche Quellen oder Positionen"@de ;
+  skos:prefLabel "contradictory sources or positions"@en ;
+  skos:notation "widerspruechlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/selbst-gesucht> a skos:Concept ;
+  skos:prefLabel "die Lernenden suchen sie selbst"@de ;
+  skos:prefLabel "learners search for it themselves"@en ;
+  skos:notation "selbst-gesucht" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/selbst-erzeugt> a skos:Concept ;
+  skos:prefLabel "sie entsteht aus eigenen Ideen, Versuchen oder Erlebnissen"@de ;
+  skos:prefLabel "it arises from their own ideas, experiments or experiences"@en ;
+  skos:notation "selbst-erzeugt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> .

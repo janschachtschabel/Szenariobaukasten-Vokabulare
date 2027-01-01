@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> a skos:ConceptScheme ;
+  dct:title "Falsche Vorstellungen"@de ;
+  dct:title "Misconceptions"@en ;
+  dct:description "Arbeitet das Element gezielt mit falschen Vorstellungen oder Fehlern?"@de ;
+  dct:description "Does the element deliberately work with misconceptions or errors?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/ja>, <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/nein> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/ja> a skos:Concept ;
+  skos:prefLabel "typische Fehler oder falsche Vorstellungen werden aufgegriffen"@de ;
+  skos:prefLabel "typical errors or misconceptions are addressed"@en ;
+  skos:notation "ja" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/nein> a skos:Concept ;
+  skos:prefLabel "sie spielen keine besondere Rolle"@de ;
+  skos:prefLabel "they play no particular role"@en ;
+  skos:notation "nein" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> .

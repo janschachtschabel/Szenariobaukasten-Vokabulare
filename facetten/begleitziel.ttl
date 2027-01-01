@@ -1,0 +1,45 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/begleitziel/> a skos:ConceptScheme ;
+  dct:title "Begleitziel"@de ;
+  dct:title "Accompanying goal"@en ;
+  dct:description "Was nebenbei gefördert werden soll. Ein Begleitziel wählt nie die Kette: Es ordnet nur unter gleichwertigen Methoden und schlägt einen kurzen Begleitstrang vor. Belegte Wirkungen stammen aus Programmen über mehrere Wochen."@de ;
+  dct:description "What is to be promoted alongside. An accompanying goal never selects the chain: it only ranks among equivalent methods and suggests a short accompanying strand. Documented effects come from programs lasting several weeks."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/begleitziel/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/begleitziel/sprache>, <https://w3id.org/szenariobaukasten/vocab/begleitziel/sozial>, <https://w3id.org/szenariobaukasten/vocab/begleitziel/selbstregulation> .
+
+<https://w3id.org/szenariobaukasten/vocab/begleitziel/sprache> a skos:Concept ;
+  skos:prefLabel "Fach- und Bildungssprache"@de ;
+  skos:prefLabel "subject-specific and academic language"@en ;
+  skos:notation "sprache" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
+  skos:definition "Lernende lesen, schreiben und sprechen in der Sprache des Fachs; Signal an der Methode: Schriftbedarf oder Sprachhandlung mit anderen (C1 partner, kleingruppe-kooperativ, plenum-lernendengeleitet)"@de ;
+  skos:definition "Learners read, write and speak in the language of the subject; signal on the method: need for writing or language action with others (C1 partner, kleingruppe-kooperativ, plenum-lernendengeleitet)"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/begleitziel/sozial> a skos:Concept ;
+  skos:prefLabel "Soziales Lernen"@de ;
+  skos:prefLabel "Social learning"@en ;
+  skos:notation "sozial" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
+  skos:definition "Lernende arbeiten zusammen und schauen auf ihr Miteinander; Signal an der Methode: C1 kleingruppe-kooperativ oder A3 andere"@de ;
+  skos:definition "Learners work together and pay attention to how they interact; signal on the method: C1 kleingruppe-kooperativ or A3 andere"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/begleitziel/selbstregulation> a skos:Concept ;
+  skos:prefLabel "Selbstregulation"@de ;
+  skos:prefLabel "self-regulation"@en ;
+  skos:notation "selbstregulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/begleitziel/> ;
+  skos:definition "Lernende planen, überwachen und bewerten ihr Lernen; Signal an der Methode: D1 metakognitiv oder A1 metakognition"@de ;
+  skos:definition "Learners plan, monitor and evaluate their learning; signal on the method: D1 metakognitiv or A1 metakognition"@en .
+

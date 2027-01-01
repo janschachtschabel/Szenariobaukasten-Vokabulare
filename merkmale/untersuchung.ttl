@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> a skos:ConceptScheme ;
+  dct:title "Anteil an einer Untersuchung"@de ;
+  dct:title "Share in an investigation"@en ;
+  dct:description "Welchen Teil einer Untersuchung übernehmen die Lernenden?"@de ;
+  dct:description "Which part of an investigation do learners take on?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/keine>, <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/zusehen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/nach-anleitung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/selbst-geplant> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/keine> a skos:Concept ;
+  skos:prefLabel "es wird nichts untersucht"@de ;
+  skos:prefLabel "nothing is investigated"@en ;
+  skos:notation "keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/zusehen> a skos:Concept ;
+  skos:prefLabel "eine Vorführung wird beobachtet"@de ;
+  skos:prefLabel "a demonstration is observed"@en ;
+  skos:notation "zusehen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/nach-anleitung> a skos:Concept ;
+  skos:prefLabel "selbst durchführen, Frage und Weg sind vorgegeben"@de ;
+  skos:prefLabel "carrying it out themselves, question and method are given"@en ;
+  skos:notation "nach-anleitung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/selbst-geplant> a skos:Concept ;
+  skos:prefLabel "eigene Vermutungen aufstellen und den Weg selbst planen"@de ;
+  skos:prefLabel "forming their own hypotheses and planning the method themselves"@en ;
+  skos:notation "selbst-geplant" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> .

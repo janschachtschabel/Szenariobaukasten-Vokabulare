@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> a skos:ConceptScheme ;
+  dct:title "Stelle im Ablauf"@de ;
+  dct:title "Position in the sequence"@en ;
+  dct:description "Wo in einem Ablauf steht das Element?"@de ;
+  dct:description "Where in a sequence does the element come?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/einstieg>, <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/hauptteil>, <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/abschluss>, <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/uebergang>, <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/ganzer-ablauf> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/einstieg> a skos:Concept ;
+  skos:prefLabel "am Anfang"@de ;
+  skos:prefLabel "at the beginning"@en ;
+  skos:notation "einstieg" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/hauptteil> a skos:Concept ;
+  skos:prefLabel "in der Mitte"@de ;
+  skos:prefLabel "in the middle"@en ;
+  skos:notation "hauptteil" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/abschluss> a skos:Concept ;
+  skos:prefLabel "am Ende"@de ;
+  skos:prefLabel "at the end"@en ;
+  skos:notation "abschluss" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/uebergang> a skos:Concept ;
+  skos:prefLabel "zwischen zwei Teilen, als Unterbrechung"@de ;
+  skos:prefLabel "between two parts, as a break"@en ;
+  skos:notation "uebergang" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/ganzer-ablauf> a skos:Concept ;
+  skos:prefLabel "es füllt den ganzen Ablauf"@de ;
+  skos:prefLabel "it fills the entire sequence"@en ;
+  skos:notation "ganzer-ablauf" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> .

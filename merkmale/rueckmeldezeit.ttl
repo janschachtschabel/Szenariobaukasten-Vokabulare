@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/> a skos:ConceptScheme ;
+  dct:title "Zeitpunkt der Rückmeldung"@de ;
+  dct:title "Timing of feedback"@en ;
+  dct:description "Wann kommt die Rückmeldung?"@de ;
+  dct:description "When does the feedback come?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/sofort>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/spaeter> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/sofort> a skos:Concept ;
+  skos:prefLabel "während der Arbeit oder direkt danach"@de ;
+  skos:prefLabel "during the work or immediately afterwards"@en ;
+  skos:notation "sofort" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/spaeter> a skos:Concept ;
+  skos:prefLabel "mit Abstand, etwa am nächsten Tag"@de ;
+  skos:prefLabel "with a delay, such as the next day"@en ;
+  skos:notation "spaeter" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/> .

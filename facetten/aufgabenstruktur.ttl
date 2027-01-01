@@ -1,0 +1,352 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> a skos:ConceptScheme ;
+  dct:title "Aufgabenstruktur"@de ;
+  dct:title "Task structure"@en ;
+  dct:description "Zielart, Anforderungsbereich, Problemstruktur, Kontext (Facette D1). Der Anforderungsbereich nennt die Spanne, die eine Methode typischerweise trägt; im Einzelfall entscheidet die Aufgabe."@de ;
+  dct:description "Goal type, requirement level, problem structure, context (facet D1). The requirement level indicates the range a method typically supports; in individual cases, the task decides."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/anforderungsbereich>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/problemstruktur>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/aufgabenkontext> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> a skos:Concept ;
+  skos:prefLabel "Zielart"@de ;
+  skos:prefLabel "Goal type"@en ;
+  skos:notation "wissensart" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fakten>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/konzepte>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/prozeduren>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/metakognitiv>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/einstellungen>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/psychomotorik> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fakten> a skos:Concept ;
+  skos:prefLabel "Fakten"@de ;
+  skos:prefLabel "Facts"@en ;
+  skos:notation "fakten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/konzepte> a skos:Concept ;
+  skos:prefLabel "Konzepte"@de ;
+  skos:prefLabel "Concepts"@en ;
+  skos:notation "konzepte" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/prozeduren> a skos:Concept ;
+  skos:prefLabel "Prozeduren"@de ;
+  skos:prefLabel "Procedures"@en ;
+  skos:notation "prozeduren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/metakognitiv> a skos:Concept ;
+  skos:prefLabel "metakognitiv"@de ;
+  skos:prefLabel "metacognitive"@en ;
+  skos:notation "metakognitiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/einstellungen> a skos:Concept ;
+  skos:prefLabel "Einstellungen & Werte"@de ;
+  skos:prefLabel "Attitudes & values"@en ;
+  skos:notation "einstellungen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/psychomotorik> a skos:Concept ;
+  skos:prefLabel "Motorische Fertigkeiten"@de ;
+  skos:prefLabel "Motor skills"@en ;
+  skos:notation "psychomotorik" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wissensart> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/anforderungsbereich> a skos:Concept ;
+  skos:prefLabel "Anforderungsbereich"@de ;
+  skos:prefLabel "Requirement level (AFB)"@en ;
+  skos:notation "anforderungsbereich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb1>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb2>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb3> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb1> a skos:Concept ;
+  skos:prefLabel "AFB I Reproduzieren"@de ;
+  skos:prefLabel "AFB I Reproducing"@en ;
+  skos:notation "afb1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/anforderungsbereich> ;
+  skos:definition "Wiedergabe und direkte Anwendung in einem abgegrenzten, wiederholenden Zusammenhang"@de ;
+  skos:definition "Reproduction and direct application in a delimited, repetitive context"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb2> a skos:Concept ;
+  skos:prefLabel "AFB II Zusammenhänge herstellen"@de ;
+  skos:prefLabel "AFB II Establishing connections"@en ;
+  skos:notation "afb2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/anforderungsbereich> ;
+  skos:definition "Selbstständiges Auswählen, Anordnen und Verknüpfen bekannter Sachverhalte"@de ;
+  skos:definition "Independent selection, arrangement and linking of familiar content"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb3> a skos:Concept ;
+  skos:prefLabel "AFB III Verallgemeinern und Reflektieren"@de ;
+  skos:prefLabel "AFB III Generalizing and reflecting"@en ;
+  skos:notation "afb3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/anforderungsbereich> ;
+  skos:definition "Bearbeiten komplexer Gegebenheiten mit eigenen Lösungen, Begründungen, Wertungen"@de ;
+  skos:definition "Working on complex situations with own solutions, justifications and evaluations"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/problemstruktur> a skos:Concept ;
+  skos:prefLabel "Problemstruktur"@de ;
+  skos:prefLabel "Problem structure"@en ;
+  skos:notation "problemstruktur" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wohlstrukturiert>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/schlecht-strukturiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wohlstrukturiert> a skos:Concept ;
+  skos:prefLabel "wohlstrukturiert"@de ;
+  skos:prefLabel "well-structured"@en ;
+  skos:notation "wohlstrukturiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/problemstruktur> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/schlecht-strukturiert> a skos:Concept ;
+  skos:prefLabel "schlecht strukturiert"@de ;
+  skos:prefLabel "ill-structured"@en ;
+  skos:notation "schlecht-strukturiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/problemstruktur> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/aufgabenkontext> a skos:Concept ;
+  skos:prefLabel "Kontext"@de ;
+  skos:prefLabel "Context"@en ;
+  skos:notation "aufgabenkontext" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/abstrakt>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fall>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/simulation>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/authentisch> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/abstrakt> a skos:Concept ;
+  skos:prefLabel "abstrakt"@de ;
+  skos:prefLabel "abstract"@en ;
+  skos:notation "abstrakt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/aufgabenkontext> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fall> a skos:Concept ;
+  skos:prefLabel "Fall"@de ;
+  skos:prefLabel "Case"@en ;
+  skos:notation "fall" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/aufgabenkontext> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/simulation> a skos:Concept ;
+  skos:prefLabel "Simulation"@de ;
+  skos:prefLabel "Simulation"@en ;
+  skos:notation "simulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/aufgabenkontext> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/authentisch> a skos:Concept ;
+  skos:prefLabel "authentisch"@de ;
+  skos:prefLabel "authentic"@en ;
+  skos:notation "authentisch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/aufgabenkontext> .
+
+
+# Teilvokabular aufgabenstruktur__anforderungsbereich
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> a skos:ConceptScheme ;
+  dct:title "Aufgabenstruktur – Anforderungsbereich"@de ;
+  dct:title "Task structure – Requirement level"@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Anforderungsbereich“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Task structure – Requirement level” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb1>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb2>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb3> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb1> a skos:Concept ;
+  skos:prefLabel "AFB I Reproduzieren"@de ;
+  skos:prefLabel "AFB I Reproducing"@en ;
+  skos:notation "afb1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> ;
+  skos:definition "Wiedergabe und direkte Anwendung in einem abgegrenzten, wiederholenden Zusammenhang"@de ;
+  skos:definition "Reproduction and direct application in a delimited, repetitive context"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb2> a skos:Concept ;
+  skos:prefLabel "AFB II Zusammenhänge herstellen"@de ;
+  skos:prefLabel "AFB II Establishing connections"@en ;
+  skos:notation "afb2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> ;
+  skos:definition "Selbstständiges Auswählen, Anordnen und Verknüpfen bekannter Sachverhalte"@de ;
+  skos:definition "Independent selection, arrangement and linking of familiar content"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/afb3> a skos:Concept ;
+  skos:prefLabel "AFB III Verallgemeinern und Reflektieren"@de ;
+  skos:prefLabel "AFB III Generalizing and reflecting"@en ;
+  skos:notation "afb3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__anforderungsbereich/> ;
+  skos:definition "Bearbeiten komplexer Gegebenheiten mit eigenen Lösungen, Begründungen, Wertungen"@de ;
+  skos:definition "Working on complex situations with own solutions, justifications and evaluations"@en .
+
+
+# Teilvokabular aufgabenstruktur__aufgabenkontext
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> a skos:ConceptScheme ;
+  dct:title "Aufgabenstruktur – Kontext"@de ;
+  dct:title "Task structure – Context"@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Kontext“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Task structure – Context” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/abstrakt>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fall>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/simulation>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/authentisch> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/abstrakt> a skos:Concept ;
+  skos:prefLabel "abstrakt"@de ;
+  skos:prefLabel "abstract"@en ;
+  skos:notation "abstrakt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fall> a skos:Concept ;
+  skos:prefLabel "Fall"@de ;
+  skos:prefLabel "Case"@en ;
+  skos:notation "fall" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/simulation> a skos:Concept ;
+  skos:prefLabel "Simulation"@de ;
+  skos:prefLabel "Simulation"@en ;
+  skos:notation "simulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/authentisch> a skos:Concept ;
+  skos:prefLabel "authentisch"@de ;
+  skos:prefLabel "authentic"@en ;
+  skos:notation "authentisch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__aufgabenkontext/> .
+
+
+# Teilvokabular aufgabenstruktur__problemstruktur
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__problemstruktur/> a skos:ConceptScheme ;
+  dct:title "Aufgabenstruktur – Problemstruktur"@de ;
+  dct:title "Task structure – Problem structure"@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Problemstruktur“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Task structure – Problem structure” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wohlstrukturiert>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/schlecht-strukturiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/wohlstrukturiert> a skos:Concept ;
+  skos:prefLabel "wohlstrukturiert"@de ;
+  skos:prefLabel "well-structured"@en ;
+  skos:notation "wohlstrukturiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__problemstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__problemstruktur/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/schlecht-strukturiert> a skos:Concept ;
+  skos:prefLabel "schlecht strukturiert"@de ;
+  skos:prefLabel "ill-structured"@en ;
+  skos:notation "schlecht-strukturiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__problemstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__problemstruktur/> .
+
+
+# Teilvokabular aufgabenstruktur__wissensart
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> a skos:ConceptScheme ;
+  dct:title "Aufgabenstruktur – Zielart"@de ;
+  dct:title "Task structure – Goal type"@en ;
+  dct:description "Vokabular „Aufgabenstruktur – Zielart“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Task structure – Goal type” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fakten>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/konzepte>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/prozeduren>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/metakognitiv>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/einstellungen>, <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/psychomotorik> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/fakten> a skos:Concept ;
+  skos:prefLabel "Fakten"@de ;
+  skos:prefLabel "Facts"@en ;
+  skos:notation "fakten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/konzepte> a skos:Concept ;
+  skos:prefLabel "Konzepte"@de ;
+  skos:prefLabel "Concepts"@en ;
+  skos:notation "konzepte" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/prozeduren> a skos:Concept ;
+  skos:prefLabel "Prozeduren"@de ;
+  skos:prefLabel "Procedures"@en ;
+  skos:notation "prozeduren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/metakognitiv> a skos:Concept ;
+  skos:prefLabel "metakognitiv"@de ;
+  skos:prefLabel "metacognitive"@en ;
+  skos:notation "metakognitiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/einstellungen> a skos:Concept ;
+  skos:prefLabel "Einstellungen & Werte"@de ;
+  skos:prefLabel "Attitudes & values"@en ;
+  skos:notation "einstellungen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur/psychomotorik> a skos:Concept ;
+  skos:prefLabel "Motorische Fertigkeiten"@de ;
+  skos:prefLabel "Motor skills"@en ;
+  skos:notation "psychomotorik" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabenstruktur__wissensart/> .
+

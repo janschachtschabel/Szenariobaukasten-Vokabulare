@@ -1,0 +1,36 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/eintragsart/> a skos:ConceptScheme ;
+  dct:title "Eintragsart"@de ;
+  dct:title "Entry type"@en ;
+  dct:description "Was ein Eintrag im Katalog ist."@de ;
+  dct:description "What an entry in the catalog is."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/eintragsart/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/eintragsart/methode>, <https://w3id.org/szenariobaukasten/vocab/eintragsart/hilfe> .
+
+<https://w3id.org/szenariobaukasten/vocab/eintragsart/methode> a skos:Concept ;
+  skos:prefLabel "Methode"@de ;
+  skos:prefLabel "Method"@en ;
+  skos:notation "methode" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/eintragsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/eintragsart/> ;
+  skos:definition "trägt eine Phase und liefert einen Lernstand"@de ;
+  skos:definition "supports a phase and yields a learning level"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/eintragsart/hilfe> a skos:Concept ;
+  skos:prefLabel "Hilfe"@de ;
+  skos:prefLabel "Aid"@en ;
+  skos:notation "hilfe" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/eintragsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/eintragsart/> ;
+  skos:definition "stützt Lernende innerhalb einer Methode; liefert keinen Lernstand; wird wieder abgebaut"@de ;
+  skos:definition "supports learners within a method; yields no learning level; is gradually withdrawn"@en .
+

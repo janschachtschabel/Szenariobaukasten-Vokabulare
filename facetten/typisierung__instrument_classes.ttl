@@ -1,0 +1,81 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> a skos:ConceptScheme ;
+  dct:title "Klasse eines didaktischen Planungsinstruments"@de ;
+  dct:title "Class of a didactic planning instrument"@en ;
+  dct:description "Genau eine Klasse je Ressource, nach der Entscheidungsregel."@de ;
+  dct:description "Exactly one class per resource, according to the decision rule."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.methode>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.geruest>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.plan> .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.methode> a skos:Concept ;
+  skos:prefLabel "Methode und Technik"@de ;
+  skos:prefLabel "Method and technique"@en ;
+  skos:notation "klasse.methode" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
+  skos:definition "Konkrete, übertragbare Vorgehensweise ohne Bindung an ein Thema; die Schritte sagen, was die Beteiligten tun."@de ;
+  skos:definition "Concrete, transferable procedure not tied to a topic; the steps say what the participants do."@en ;
+  skos:altLabel "Unterrichtsmethode"@de ;
+  skos:altLabel "Teaching method"@en ;
+  skos:altLabel "Vorgehensweise"@de ;
+  skos:altLabel "Procedure"@en ;
+  skos:altLabel "Unterrichtstechnik"@de ;
+  skos:altLabel "Teaching technique"@en ;
+  skos:altLabel "Pädagogische Methode"@de ;
+  skos:altLabel "Pedagogical method"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.geruest> a skos:Concept ;
+  skos:prefLabel "Ablaufgerüst"@de ;
+  skos:prefLabel "Sequence framework"@en ;
+  skos:notation "klasse.geruest" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
+  skos:definition "Methodenneutrale Abfolge von Phasen ohne Bindung an ein Thema; mindestens eine Kernphase wird erst mit einer anderen Methode gefüllt."@de ;
+  skos:definition "Method-neutral sequence of phases not tied to a topic; at least one core phase is only filled with another method."@en ;
+  skos:altLabel "Ablaufmodell"@de ;
+  skos:altLabel "Process model"@en ;
+  skos:altLabel "Sequenzmodell"@de ;
+  skos:altLabel "Sequence model"@en ;
+  skos:altLabel "Unterrichtsgerüst"@de ;
+  skos:altLabel "Lesson framework"@en ;
+  skos:altLabel "Edu-Pattern"@de ;
+  skos:altLabel "Edu-Pattern"@en ;
+  skos:altLabel "Planungsgerüst"@de ;
+  skos:altLabel "Planning framework"@en ;
+  skos:altLabel "Template"@de ;
+  skos:altLabel "Template"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/klasse.plan> a skos:Concept ;
+  skos:prefLabel "Ausgearbeiteter Plan"@de ;
+  skos:prefLabel "Ready-made plan"@en ;
+  skos:notation "klasse.plan" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_classes/> ;
+  skos:definition "An ein Thema, ein Fach oder konkrete Materialien gebundene Ausarbeitung, oft mit Zielen, Zeiten und Materialien."@de ;
+  skos:definition "Elaboration tied to a topic, a subject or concrete materials, often with objectives, times and materials."@en ;
+  skos:altLabel "Unterrichtsplanung"@de ;
+  skos:altLabel "Lesson planning"@en ;
+  skos:altLabel "Stundenentwurf"@de ;
+  skos:altLabel "Lesson draft"@en ;
+  skos:altLabel "Unterrichtsbaustein"@de ;
+  skos:altLabel "Teaching building block"@en ;
+  skos:altLabel "Unterrichtsidee"@de ;
+  skos:altLabel "Lesson idea"@en ;
+  skos:altLabel "Unterrichtsreihe"@de ;
+  skos:altLabel "Teaching unit"@en ;
+  skos:altLabel "Unterrichtseinheit"@de ;
+  skos:altLabel "Teaching unit"@en ;
+  skos:altLabel "Lernpfad"@de ;
+  skos:altLabel "Learning path"@en ;
+  skos:altLabel "Go & Teach"@de ;
+  skos:altLabel "Go & Teach"@en .
+

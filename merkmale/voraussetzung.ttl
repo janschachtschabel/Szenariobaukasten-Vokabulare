@@ -1,0 +1,65 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> a skos:ConceptScheme ;
+  dct:title "Was vorher da sein muss"@de ;
+  dct:title "What must be in place beforehand"@en ;
+  dct:description "Welcher Lernzustand muss vorher erreicht sein?"@de ;
+  dct:description "What learning state must have been reached beforehand?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/nichts>, <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/vorwissen-aktiviert>, <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/problem-erschlossen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/erstwissen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/konzept-gesichert>, <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/verfahren-gelaeufig>, <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/eigene-arbeiten> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/nichts> a skos:Concept ;
+  skos:prefLabel "ohne besondere Voraussetzung einsetzbar"@de ;
+  skos:prefLabel "can be used without any particular prerequisite"@en ;
+  skos:notation "nichts" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/vorwissen-aktiviert> a skos:Concept ;
+  skos:prefLabel "Vorwissen ist aktiviert"@de ;
+  skos:prefLabel "prior knowledge has been activated"@en ;
+  skos:notation "vorwissen-aktiviert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/problem-erschlossen> a skos:Concept ;
+  skos:prefLabel "das Problem ist verstanden"@de ;
+  skos:prefLabel "the problem is understood"@en ;
+  skos:notation "problem-erschlossen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/erstwissen> a skos:Concept ;
+  skos:prefLabel "erstes Wissen ist da, aber nicht gesichert"@de ;
+  skos:prefLabel "initial knowledge is there, but not yet consolidated"@en ;
+  skos:notation "erstwissen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/konzept-gesichert> a skos:Concept ;
+  skos:prefLabel "der Zusammenhang ist verstanden und gesichert"@de ;
+  skos:prefLabel "the relationship is understood and consolidated"@en ;
+  skos:notation "konzept-gesichert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/verfahren-gelaeufig> a skos:Concept ;
+  skos:prefLabel "das Verfahren sitzt"@de ;
+  skos:prefLabel "the procedure is mastered"@en ;
+  skos:notation "verfahren-gelaeufig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/eigene-arbeiten> a skos:Concept ;
+  skos:prefLabel "eigene Lösungen, Texte oder Produkte liegen vor"@de ;
+  skos:prefLabel "learners' own solutions, texts or products are available"@en ;
+  skos:notation "eigene-arbeiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> .

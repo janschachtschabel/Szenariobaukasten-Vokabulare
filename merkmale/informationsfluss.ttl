@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> a skos:ConceptScheme ;
+  dct:title "Fluss der Information"@de ;
+  dct:title "Flow of information"@en ;
+  dct:description "Wie fließen Informationen zwischen den Beteiligten?"@de ;
+  dct:description "How does information flow between participants?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/einseitig>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/gegenseitig>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/weitergereicht>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/zusammenlaufend>, <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/keiner> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/einseitig> a skos:Concept ;
+  skos:prefLabel "von einer Seite zu den anderen"@de ;
+  skos:prefLabel "from one side to the others"@en ;
+  skos:notation "einseitig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/gegenseitig> a skos:Concept ;
+  skos:prefLabel "hin und her"@de ;
+  skos:prefLabel "back and forth"@en ;
+  skos:notation "gegenseitig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/weitergereicht> a skos:Concept ;
+  skos:prefLabel "Beiträge wandern weiter und werden ergänzt"@de ;
+  skos:prefLabel "contributions are passed on and added to"@en ;
+  skos:notation "weitergereicht" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/zusammenlaufend> a skos:Concept ;
+  skos:prefLabel "viele Beiträge kommen an einer Stelle zusammen"@de ;
+  skos:prefLabel "many contributions come together in one place"@en ;
+  skos:notation "zusammenlaufend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/keiner> a skos:Concept ;
+  skos:prefLabel "jede Person bleibt bei ihrer Arbeit"@de ;
+  skos:prefLabel "each person stays with their own work"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> .

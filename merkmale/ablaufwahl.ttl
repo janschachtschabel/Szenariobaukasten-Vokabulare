@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> a skos:ConceptScheme ;
+  dct:title "Wahl von Reihenfolge und Tempo"@de ;
+  dct:title "Choice of sequence and pace"@en ;
+  dct:description "Wer bestimmt Reihenfolge und Tempo?"@de ;
+  dct:description "Who determines sequence and pace?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/teilweise>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/lernende> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/lehrkraft> a skos:Concept ;
+  skos:prefLabel "Reihenfolge und Zeit sind für alle gleich"@de ;
+  skos:prefLabel "sequence and time are the same for everyone"@en ;
+  skos:notation "lehrkraft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/teilweise> a skos:Concept ;
+  skos:prefLabel "ein Teil ist frei, etwa die Reihenfolge der Stationen"@de ;
+  skos:prefLabel "part of it is free, such as the order of the stations"@en ;
+  skos:notation "teilweise" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/lernende> a skos:Concept ;
+  skos:prefLabel "jede Person teilt sich Arbeit und Zeit selbst ein"@de ;
+  skos:prefLabel "each person organizes their own work and time"@en ;
+  skos:notation "lernende" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> .

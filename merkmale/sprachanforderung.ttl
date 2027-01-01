@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> a skos:ConceptScheme ;
+  dct:title "Sprachliche Anforderung"@de ;
+  dct:title "Language demand"@en ;
+  dct:description "Was wird sprachlich verlangt?"@de ;
+  dct:description "What is required in terms of language?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/gering>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/fachsprache>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/argumentation>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/viel-text> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/gering> a skos:Concept ;
+  skos:prefLabel "kaum Sprache nötig"@de ;
+  skos:prefLabel "hardly any language needed"@en ;
+  skos:notation "gering" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/fachsprache> a skos:Concept ;
+  skos:prefLabel "Fachwörter"@de ;
+  skos:prefLabel "technical terms"@en ;
+  skos:notation "fachsprache" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/argumentation> a skos:Concept ;
+  skos:prefLabel "zusammenhängend begründen"@de ;
+  skos:prefLabel "giving coherent reasons"@en ;
+  skos:notation "argumentation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/viel-text> a skos:Concept ;
+  skos:prefLabel "lange Texte lesen oder schreiben"@de ;
+  skos:prefLabel "reading or writing long texts"@en ;
+  skos:notation "viel-text" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> .

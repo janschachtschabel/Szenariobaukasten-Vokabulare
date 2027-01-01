@@ -1,0 +1,190 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> a skos:ConceptScheme ;
+  dct:title "Sequenzlogik"@de ;
+  dct:title "Sequence logic"@en ;
+  dct:description "Zeitliche Ordnung (Facette D2). Blockung und Verteilung sind bei R1- und R2-Bausteinen eine Anforderung an die Komposition; erfüllt werden sie durch den Operator Wiederkehr."@de ;
+  dct:description "Temporal order (facet D2). For R1 and R2 building blocks, blocking and spacing are a requirement on the composition; they are met by the operator recurrence."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/reihenfolge>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/blockung>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilung> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/reihenfolge> a skos:Concept ;
+  skos:prefLabel "Reihenfolge"@de ;
+  skos:prefLabel "Order"@en ;
+  skos:notation "reihenfolge" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/instruktion-vor-problem>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/problem-vor-instruktion> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/instruktion-vor-problem> a skos:Concept ;
+  skos:prefLabel "Instruktion vor Problem"@de ;
+  skos:prefLabel "Instruction before problem"@en ;
+  skos:notation "instruktion-vor-problem" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/reihenfolge> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/problem-vor-instruktion> a skos:Concept ;
+  skos:prefLabel "Problem vor Instruktion"@de ;
+  skos:prefLabel "Problem before instruction"@en ;
+  skos:notation "problem-vor-instruktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/reihenfolge> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/blockung> a skos:Concept ;
+  skos:prefLabel "Blockung"@de ;
+  skos:prefLabel "Blocking"@en ;
+  skos:notation "blockung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/geblockt>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verschachtelt> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/geblockt> a skos:Concept ;
+  skos:prefLabel "geblockt"@de ;
+  skos:prefLabel "blocked"@en ;
+  skos:notation "geblockt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/blockung> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verschachtelt> a skos:Concept ;
+  skos:prefLabel "verschachtelt"@de ;
+  skos:prefLabel "interleaved"@en ;
+  skos:notation "verschachtelt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/blockung> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/37-4> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilung> a skos:Concept ;
+  skos:prefLabel "Verteilung"@de ;
+  skos:prefLabel "Spacing"@en ;
+  skos:notation "verteilung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/massiert>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilt> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/massiert> a skos:Concept ;
+  skos:prefLabel "massiert"@de ;
+  skos:prefLabel "massed"@en ;
+  skos:notation "massiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilung> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilt> a skos:Concept ;
+  skos:prefLabel "verteilt"@de ;
+  skos:prefLabel "spaced"@en ;
+  skos:notation "verteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilung> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/37-5> .
+
+
+# Teilvokabular sequenzlogik__blockung
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik__blockung/> a skos:ConceptScheme ;
+  dct:title "Sequenzlogik – Blockung"@de ;
+  dct:title "Sequence logic – Blocking"@en ;
+  dct:description "Vokabular „Sequenzlogik – Blockung“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Sequence logic – Blocking” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/geblockt>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verschachtelt> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/geblockt> a skos:Concept ;
+  skos:prefLabel "geblockt"@de ;
+  skos:prefLabel "blocked"@en ;
+  skos:notation "geblockt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__blockung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__blockung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verschachtelt> a skos:Concept ;
+  skos:prefLabel "verschachtelt"@de ;
+  skos:prefLabel "interleaved"@en ;
+  skos:notation "verschachtelt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__blockung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__blockung/> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/37-4> .
+
+
+# Teilvokabular sequenzlogik__reihenfolge
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik__reihenfolge/> a skos:ConceptScheme ;
+  dct:title "Sequenzlogik – Reihenfolge"@de ;
+  dct:title "Sequence logic – Order"@en ;
+  dct:description "Vokabular „Sequenzlogik – Reihenfolge“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Sequence logic – Order” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/instruktion-vor-problem>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/problem-vor-instruktion> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/instruktion-vor-problem> a skos:Concept ;
+  skos:prefLabel "Instruktion vor Problem"@de ;
+  skos:prefLabel "Instruction before problem"@en ;
+  skos:notation "instruktion-vor-problem" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__reihenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__reihenfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/problem-vor-instruktion> a skos:Concept ;
+  skos:prefLabel "Problem vor Instruktion"@de ;
+  skos:prefLabel "Problem before instruction"@en ;
+  skos:notation "problem-vor-instruktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__reihenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__reihenfolge/> .
+
+
+# Teilvokabular sequenzlogik__verteilung
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik__verteilung/> a skos:ConceptScheme ;
+  dct:title "Sequenzlogik – Verteilung"@de ;
+  dct:title "Sequence logic – Spacing"@en ;
+  dct:description "Vokabular „Sequenzlogik – Verteilung“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Sequence logic – Spacing” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sequenzlogik/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/massiert>, <https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilt> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/massiert> a skos:Concept ;
+  skos:prefLabel "massiert"@de ;
+  skos:prefLabel "massed"@en ;
+  skos:notation "massiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__verteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__verteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/sequenzlogik/verteilt> a skos:Concept ;
+  skos:prefLabel "verteilt"@de ;
+  skos:prefLabel "spaced"@en ;
+  skos:notation "verteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__verteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sequenzlogik__verteilung/> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/37-5> .
+

@@ -1,0 +1,112 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/> a skos:ConceptScheme ;
+  dct:title "Lernzustand"@de ;
+  dct:title "Learning state"@en ;
+  dct:description "Typen für Vor- und Nachbedingungen von Bausteinen. Ein Zustand kann schwächere Zustände implizieren. Je Zielart hat ein Zustand eine Lesart (wissen, bewegung, urteilen, gestalten, handlung); fehlt sie, gilt das Label."@de ;
+  dct:description "Types for preconditions and postconditions of building blocks. A state can imply weaker states. For each goal type, a state has a reading (wissen, bewegung, urteilen, gestalten, handlung); if it is missing, the label applies."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/lernzustand/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/fehlvorstellungen-sichtbar>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/leistung-trainiert>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert>, <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> a skos:Concept ;
+  skos:prefLabel "Vorwissen aktiviert"@de ;
+  skos:prefLabel "Prior knowledge activated"@en ;
+  skos:notation "vorwissen-aktiviert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/fehlvorstellungen-sichtbar> a skos:Concept ;
+  skos:prefLabel "Fehlvorstellungen sichtbar"@de ;
+  skos:prefLabel "Misconceptions visible"@en ;
+  skos:notation "fehlvorstellungen-sichtbar" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> a skos:Concept ;
+  skos:prefLabel "Problem erschlossen"@de ;
+  skos:prefLabel "Problem explored"@en ;
+  skos:notation "problem-erschlossen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> a skos:Concept ;
+  skos:prefLabel "Eigene Lösungsversuche liegen vor"@de ;
+  skos:prefLabel "Own solution attempts available"@en ;
+  skos:notation "loesungsversuche" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> a skos:Concept ;
+  skos:prefLabel "Erstwissen erworben, ungesichert"@de ;
+  skos:prefLabel "Initial knowledge acquired, not yet consolidated"@en ;
+  skos:notation "erstwissen-ungesichert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> a skos:Concept ;
+  skos:prefLabel "Konzept verstanden und gesichert"@de ;
+  skos:prefLabel "Concept understood and consolidated"@en ;
+  skos:notation "konzept-gesichert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig> a skos:Concept ;
+  skos:prefLabel "Prozedur geläufig"@de ;
+  skos:prefLabel "Procedure fluent"@en ;
+  skos:notation "prozedur-gelaeufig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/leistung-trainiert> a skos:Concept ;
+  skos:prefLabel "Körperliche Leistungsfähigkeit trainiert"@de ;
+  skos:prefLabel "Physical fitness trained"@en ;
+  skos:notation "leistung-trainiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> a skos:Concept ;
+  skos:prefLabel "Wissen konsolidiert"@de ;
+  skos:prefLabel "Knowledge consolidated"@en ;
+  skos:notation "wissen-konsolidiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:definition "Durch Abruf oder Übung gefestigt; verteilte Wiederholung verlängert das Behalten"@de ;
+  skos:definition "Reinforced through retrieval or practice; spaced repetition prolongs retention"@en ;
+  fmt:impliziert <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> a skos:Concept ;
+  skos:prefLabel "Transfer gezeigt / Produkt erstellt"@de ;
+  skos:prefLabel "Transfer shown / product created"@en ;
+  skos:notation "transfer-gezeigt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> a skos:Concept ;
+  skos:prefLabel "Lernstand diagnostiziert"@de ;
+  skos:prefLabel "Learning level diagnosed"@en ;
+  skos:notation "lernstand-diagnostiziert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> a skos:Concept ;
+  skos:prefLabel "Eigenes Lernen reflektiert"@de ;
+  skos:prefLabel "Own learning reflected upon"@en ;
+  skos:notation "lernen-reflektiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzustand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzustand/> .
+

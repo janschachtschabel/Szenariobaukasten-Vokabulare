@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> a skos:ConceptScheme ;
+  dct:title "Größe"@de ;
+  dct:title "Size"@en ;
+  dct:description "Wie viel Zeit nimmt das Element ein?"@de ;
+  dct:description "How much time does the element take?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/teilstunde>, <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/einzelstunde>, <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/doppelstunde>, <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/mehrere-termine>, <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/projekt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/teilstunde> a skos:Concept ;
+  skos:prefLabel "unter 30 Minuten"@de ;
+  skos:prefLabel "under 30 minutes"@en ;
+  skos:notation "teilstunde" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/einzelstunde> a skos:Concept ;
+  skos:prefLabel "30 bis 60 Minuten"@de ;
+  skos:prefLabel "30 to 60 minutes"@en ;
+  skos:notation "einzelstunde" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/doppelstunde> a skos:Concept ;
+  skos:prefLabel "über 60 bis 120 Minuten"@de ;
+  skos:prefLabel "over 60 up to 120 minutes"@en ;
+  skos:notation "doppelstunde" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/mehrere-termine> a skos:Concept ;
+  skos:prefLabel "mehrere Stunden oder Termine"@de ;
+  skos:prefLabel "several lessons or sessions"@en ;
+  skos:notation "mehrere-termine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/projekt> a skos:Concept ;
+  skos:prefLabel "ein Projekt über Tage oder Wochen"@de ;
+  skos:prefLabel "a project over days or weeks"@en ;
+  skos:notation "projekt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> .

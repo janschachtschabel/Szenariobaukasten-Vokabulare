@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> a skos:ConceptScheme ;
+  dct:title "Wissensart"@de ;
+  dct:title "Type of knowledge"@en ;
+  dct:description "Was für Wissen oder Können steht im Mittelpunkt?"@de ;
+  dct:description "What kind of knowledge or skill is at the center?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/fakten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/konzept>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/verfahren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/strategie>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/koerperlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/haltung> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/fakten> a skos:Concept ;
+  skos:prefLabel "einzelne Kenntnisse, Namen, Vokabeln"@de ;
+  skos:prefLabel "individual facts, names, vocabulary"@en ;
+  skos:notation "fakten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/konzept> a skos:Concept ;
+  skos:prefLabel "Begriffe, Zusammenhänge, Modelle"@de ;
+  skos:prefLabel "terms, relationships, models"@en ;
+  skos:notation "konzept" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/verfahren> a skos:Concept ;
+  skos:prefLabel "Regeln, Rechenwege, Techniken"@de ;
+  skos:prefLabel "rules, calculation methods, techniques"@en ;
+  skos:notation "verfahren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/strategie> a skos:Concept ;
+  skos:prefLabel "Vorgehen beim Lernen, Lesen, Problemlösen"@de ;
+  skos:prefLabel "approaches to learning, reading, problem solving"@en ;
+  skos:notation "strategie" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/koerperlich> a skos:Concept ;
+  skos:prefLabel "Bewegung oder Handgriff"@de ;
+  skos:prefLabel "movement or manual skill"@en ;
+  skos:notation "koerperlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/haltung> a skos:Concept ;
+  skos:prefLabel "Einstellungen, Werte, Gefühle"@de ;
+  skos:prefLabel "attitudes, values, feelings"@en ;
+  skos:notation "haltung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> .

@@ -1,0 +1,100 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> a skos:ConceptScheme ;
+  dct:title "Fachliche Arbeitsweise"@de ;
+  dct:title "Subject-specific way of working"@en ;
+  dct:description "Welche fachtypische Arbeitsweise trägt die Stunde?"@de ;
+  dct:description "Which subject-specific way of working carries the lesson?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/experiment>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/quellenarbeit>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/textarbeit>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/modellieren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/rechnen-beweisen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/sprachpraxis>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/werken-gestalten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/bewegungspraxis>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/berufspraxis>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/recherche>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/spiel>, <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/gespraech> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/experiment> a skos:Concept ;
+  skos:prefLabel "Versuch oder Beobachtung"@de ;
+  skos:prefLabel "experiment or observation"@en ;
+  skos:notation "experiment" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/quellenarbeit> a skos:Concept ;
+  skos:prefLabel "historische Quellen, Daten, Karten auswerten"@de ;
+  skos:prefLabel "analyzing historical sources, data, maps"@en ;
+  skos:notation "quellenarbeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/textarbeit> a skos:Concept ;
+  skos:prefLabel "Texte oder Medien deuten"@de ;
+  skos:prefLabel "interpreting texts or media"@en ;
+  skos:notation "textarbeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/modellieren> a skos:Concept ;
+  skos:prefLabel "Modell oder Rechnung zu einer Wirklichkeit bilden"@de ;
+  skos:prefLabel "building a model or calculation of a real situation"@en ;
+  skos:notation "modellieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/rechnen-beweisen> a skos:Concept ;
+  skos:prefLabel "rechnen, herleiten, begründen"@de ;
+  skos:prefLabel "calculating, deriving, justifying"@en ;
+  skos:notation "rechnen-beweisen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/sprachpraxis> a skos:Concept ;
+  skos:prefLabel "eine Sprache sprechen, hören, schreiben"@de ;
+  skos:prefLabel "speaking, listening to, writing a language"@en ;
+  skos:notation "sprachpraxis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/werken-gestalten> a skos:Concept ;
+  skos:prefLabel "herstellen, malen, musizieren, programmieren"@de ;
+  skos:prefLabel "making, painting, making music, programming"@en ;
+  skos:notation "werken-gestalten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/bewegungspraxis> a skos:Concept ;
+  skos:prefLabel "Sport, Tanz, Bewegung"@de ;
+  skos:prefLabel "sport, dance, movement"@en ;
+  skos:notation "bewegungspraxis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/berufspraxis> a skos:Concept ;
+  skos:prefLabel "eine berufliche Handlung ausführen"@de ;
+  skos:prefLabel "carrying out a vocational task"@en ;
+  skos:notation "berufspraxis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/recherche> a skos:Concept ;
+  skos:prefLabel "Informationen suchen und prüfen"@de ;
+  skos:prefLabel "searching for and checking information"@en ;
+  skos:notation "recherche" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/spiel> a skos:Concept ;
+  skos:prefLabel "Spiel, Rollenspiel, Planspiel"@de ;
+  skos:prefLabel "game, role play, simulation game"@en ;
+  skos:notation "spiel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/gespraech> a skos:Concept ;
+  skos:prefLabel "Gespräch oder Diskussion"@de ;
+  skos:prefLabel "conversation or discussion"@en ;
+  skos:notation "gespraech" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> .

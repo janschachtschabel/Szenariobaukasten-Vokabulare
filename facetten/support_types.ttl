@@ -1,0 +1,62 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/support_types/> a skos:ConceptScheme ;
+  dct:title "Funktion einer konkreten Hilfe"@de ;
+  dct:title "Function of a concrete support"@en ;
+  dct:description "Vokabular „Funktion einer konkreten Hilfe“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Function of a concrete support” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/support_types/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/support_types/support.access>, <https://w3id.org/szenariobaukasten/vocab/support_types/support.guidance>, <https://w3id.org/szenariobaukasten/vocab/support_types/support.scaffold>, <https://w3id.org/szenariobaukasten/vocab/support_types/support.delegation> .
+
+<https://w3id.org/szenariobaukasten/vocab/support_types/support.access> a skos:Concept ;
+  skos:prefLabel "Zugang eröffnen"@de ;
+  skos:prefLabel "Opening up access"@en ;
+  skos:notation "support.access" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:definition "Die Hilfe ermöglicht Zugriff oder Ausdruck, während die relevante Zielhandlung bei der Person bleibt."@de ;
+  skos:definition "The support enables access or expression, while the relevant target action remains with the person."@en ;
+  skos:altLabel "Zugangshilfe"@de ;
+  skos:altLabel "Access aid"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/support_types/support.guidance> a skos:Concept ;
+  skos:prefLabel "Vorgehen anleiten"@de ;
+  skos:prefLabel "Guiding the procedure"@en ;
+  skos:notation "support.guidance" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:definition "Die Hilfe liefert Informationen, Hinweise, Beispiele oder Schrittstruktur für die Bearbeitung."@de ;
+  skos:definition "The support provides information, hints, examples or a step structure for working on the task."@en ;
+  skos:altLabel "Anleitung"@de ;
+  skos:altLabel "Guidance"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/support_types/support.scaffold> a skos:Concept ;
+  skos:prefLabel "Fachliche Bearbeitung stützen"@de ;
+  skos:prefLabel "Supporting subject-specific work"@en ;
+  skos:notation "support.scaffold" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:definition "Die Hilfe übernimmt begrenzte Teilfunktionen oder bietet ein fachliches Gerüst für eine selbst ausgeführte Tätigkeit."@de ;
+  skos:definition "The support takes over limited subfunctions or offers a subject-specific scaffold for an activity carried out by oneself."@en ;
+  skos:altLabel "Gerüst"@de ;
+  skos:altLabel "Scaffold"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/support_types/support.delegation> a skos:Concept ;
+  skos:prefLabel "Teilhandlung übertragen"@de ;
+  skos:prefLabel "Delegating a partial action"@en ;
+  skos:notation "support.delegation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/support_types/> ;
+  skos:definition "Eine ausdrücklich bezeichnete Teilhandlung wird einem anderen Akteur übertragen."@de ;
+  skos:definition "An explicitly named partial action is delegated to another actor."@en ;
+  skos:altLabel "Aufgabe abgeben"@de ;
+  skos:altLabel "Handing over a task"@en .
+

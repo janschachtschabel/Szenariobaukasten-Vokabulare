@@ -1,0 +1,27 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/exposition/> a skos:ConceptScheme ;
+  dct:title "Öffentliche Exposition"@de ;
+  dct:title "Public exposure"@en ;
+  dct:description "Bauweise: Lernende legen in der Methode etwas vor der Gruppe offen. Gesperrt bei den genannten Situationssignalen."@de ;
+  dct:description "Design: in the method, learners reveal something in front of the group. Blocked for the listed situation signals."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/exposition/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/exposition/positionierung> .
+
+<https://w3id.org/szenariobaukasten/vocab/exposition/positionierung> a skos:Concept ;
+  skos:prefLabel "Sichtbare Positionierung"@de ;
+  skos:prefLabel "Visible positioning"@en ;
+  skos:notation "positionierung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/exposition/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/exposition/> ;
+  skos:definition "Lernende beziehen sichtbar Position im Raum oder per Karte."@de ;
+  skos:definition "Learners visibly take a position in the room or by card."@en .
+

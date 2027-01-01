@@ -1,0 +1,32 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> a skos:ConceptScheme ;
+  dct:title "Vorbereitungsaufwand"@de ;
+  dct:title "Preparation effort"@en ;
+  dct:description "Wie viel Vorbereitung braucht das Element?"@de ;
+  dct:description "How much preparation does the element need?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/gering>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/hoch> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/gering> a skos:Concept ;
+  skos:prefLabel "wenig, etwa bis 15 Minuten"@de ;
+  skos:prefLabel "little, about 15 minutes at most"@en ;
+  skos:notation "gering" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/gering> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/hoch> a skos:Concept ;
+  skos:prefLabel "viel, etwa eigenes Material oder Absprachen"@de ;
+  skos:prefLabel "a lot, such as creating own material or coordinating with others"@en ;
+  skos:notation "hoch" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/hoch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> .

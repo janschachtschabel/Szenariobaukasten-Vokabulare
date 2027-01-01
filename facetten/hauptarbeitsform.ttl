@@ -1,0 +1,149 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> a skos:ConceptScheme ;
+  dct:title "Hauptarbeitsform der Stunde"@de ;
+  dct:title "Main mode of work in the lesson"@en ;
+  dct:description "Was tun die Lernenden die meiste Zeit? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
+  dct:description "What do the learners do most of the time? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/zuhoeren-erarbeiten>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/lesen-deuten>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/diskutieren-abwaegen>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/experimentieren>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/erkunden>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/ueben-anwenden>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/trainieren>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/sprechen-ueben>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/gestalten-bauen>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/spielen-regeln>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/rollenspiel-planspiel>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/recherchieren-praesentieren>, <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/austauschen-reflektieren> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/zuhoeren-erarbeiten> a skos:Concept ;
+  skos:prefLabel "Zuhören und erarbeiten"@de ;
+  skos:prefLabel "Listening and working out"@en ;
+  skos:notation "zuhoeren-erarbeiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Lehrkraft oder Medium bietet Inhalt dar; die Lernenden nehmen auf und erarbeiten ihn im gelenkten Gespräch oder mit Arbeitsblatt, auch fragend-entwickelnd."@de ;
+  skos:definition "The teacher or a medium presents content; the learners take it in and work through it in a guided discussion or with a worksheet, including guided questioning (fragend-entwickelnd)."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.listen_watch> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/lesen-deuten> a skos:Concept ;
+  skos:prefLabel "Lesen und deuten"@de ;
+  skos:prefLabel "Reading and interpreting"@en ;
+  skos:notation "lesen-deuten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Die Lernenden lesen, analysieren oder interpretieren selbst einen Text, ein Werk oder eine Quelle."@de ;
+  skos:definition "The learners read, analyze or interpret a text, a work or a source themselves."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.read> ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.analyse> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/diskutieren-abwaegen> a skos:Concept ;
+  skos:prefLabel "Diskutieren und abwägen"@de ;
+  skos:prefLabel "Discussing and weighing"@en ;
+  skos:notation "diskutieren-abwaegen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Positionen werden ausgetauscht und begründet abgewogen; nicht jedes Unterrichtsgespräch."@de ;
+  skos:definition "Positions are exchanged and weighed with reasons; not every classroom discussion."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.justify> ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.judge> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/experimentieren> a skos:Concept ;
+  skos:prefLabel "Experimentieren"@de ;
+  skos:prefLabel "Experimenting"@en ;
+  skos:notation "experimentieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Eigene Versuche planen, durchführen, auswerten."@de ;
+  skos:definition "Planning, conducting and evaluating their own experiments."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.investigate> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/erkunden> a skos:Concept ;
+  skos:prefLabel "Erkunden"@de ;
+  skos:prefLabel "Exploring"@en ;
+  skos:notation "erkunden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Etwas selbst entdecken, beobachten, vor Ort oder am Material erkunden, ohne festen Versuchsplan."@de ;
+  skos:definition "Discovering, observing, exploring something on site or with materials, without a fixed experimental plan."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.explore> ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.observe> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/ueben-anwenden> a skos:Concept ;
+  skos:prefLabel "Üben und anwenden"@de ;
+  skos:prefLabel "Practicing and applying"@en ;
+  skos:notation "ueben-anwenden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Aufgaben bearbeiten, ein Verfahren anwenden und festigen."@de ;
+  skos:definition "Working on tasks, applying and reinforcing a procedure."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.execute_procedure> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/trainieren> a skos:Concept ;
+  skos:prefLabel "Trainieren"@de ;
+  skos:prefLabel "Training"@en ;
+  skos:notation "trainieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Körperliches oder sportliches Training, Belastung und Erholung."@de ;
+  skos:definition "Physical or athletic training, exertion and recovery."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.perform_movement> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/sprechen-ueben> a skos:Concept ;
+  skos:prefLabel "Sprechen üben"@de ;
+  skos:prefLabel "Speaking practice"@en ;
+  skos:notation "sprechen-ueben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Sprechen in einer (Fremd-)Sprache üben."@de ;
+  skos:definition "Practicing speaking in a (foreign) language."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.communicate> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/gestalten-bauen> a skos:Concept ;
+  skos:prefLabel "Gestalten und bauen"@de ;
+  skos:prefLabel "Designing and building"@en ;
+  skos:notation "gestalten-bauen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Etwas herstellen, schreiben, gestalten, bauen, programmieren."@de ;
+  skos:definition "Making, writing, designing, building, programming something."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.create> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/spielen-regeln> a skos:Concept ;
+  skos:prefLabel "Lernspiel"@de ;
+  skos:prefLabel "Learning game"@en ;
+  skos:notation "spielen-regeln" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Ein Lernspiel mit Regeln."@de ;
+  skos:definition "A learning game with rules."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/rollenspiel-planspiel> a skos:Concept ;
+  skos:prefLabel "Rollenspiel oder Planspiel"@de ;
+  skos:prefLabel "Role play or simulation game"@en ;
+  skos:notation "rollenspiel-planspiel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Rollen übernehmen, simulieren, Planspiel."@de ;
+  skos:definition "Taking on roles, simulating, simulation game."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/recherchieren-praesentieren> a skos:Concept ;
+  skos:prefLabel "Recherchieren und präsentieren"@de ;
+  skos:prefLabel "Researching and presenting"@en ;
+  skos:notation "recherchieren-praesentieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Selbst recherchieren und die Ergebnisse vorstellen."@de ;
+  skos:definition "Researching independently and presenting the results."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.present> .
+
+<https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/austauschen-reflektieren> a skos:Concept ;
+  skos:prefLabel "Austauschen und reflektieren"@de ;
+  skos:prefLabel "Exchanging and reflecting"@en ;
+  skos:notation "austauschen-reflektieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hauptarbeitsform/> ;
+  skos:definition "Über Erfahrungen, Gefühle oder das eigene Lernen sprechen."@de ;
+  skos:definition "Talking about experiences, feelings or one's own learning."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/actions/act.monitor_adjust> .
+

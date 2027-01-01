@@ -1,0 +1,45 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> a skos:ConceptScheme ;
+  dct:title "Gerätearbeit der Lernenden"@de ;
+  dct:title "Learners' device work"@en ;
+  dct:description "Bedarf: Die Lernenden arbeiten selbst an Geräten. Gesperrt bei den genannten Situationssignalen."@de ;
+  dct:description "Requirement: the learners work on devices themselves. Blocked for the listed situation signals."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/geraetearbeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/rechnerarbeit>, <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/medienproduktion>, <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/online-werkzeug> .
+
+<https://w3id.org/szenariobaukasten/vocab/geraetearbeit/rechnerarbeit> a skos:Concept ;
+  skos:prefLabel "Arbeit am Rechner"@de ;
+  skos:prefLabel "Computer work"@en ;
+  skos:notation "rechnerarbeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> ;
+  skos:definition "Lernende arbeiten am Rechner (z. B. Programmieren)."@de ;
+  skos:definition "Learners work on a computer (e.g. programming)."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/geraetearbeit/medienproduktion> a skos:Concept ;
+  skos:prefLabel "Medienproduktion"@de ;
+  skos:prefLabel "Media production"@en ;
+  skos:notation "medienproduktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> ;
+  skos:definition "Lernende produzieren Audio oder Video mit Geräten."@de ;
+  skos:definition "Learners produce audio or video with devices."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/geraetearbeit/online-werkzeug> a skos:Concept ;
+  skos:prefLabel "Online-Werkzeug"@de ;
+  skos:prefLabel "Online tool"@en ;
+  skos:notation "online-werkzeug" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/geraetearbeit/> ;
+  skos:definition "Lernende nutzen ein Online-Werkzeug auf eigenen Geräten (z. B. Live-Abstimmung)."@de ;
+  skos:definition "Learners use an online tool on their own devices (e.g. live polling)."@en .
+

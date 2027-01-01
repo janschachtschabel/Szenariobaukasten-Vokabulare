@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> a skos:ConceptScheme ;
+  dct:title "Vorgabe des Wegs"@de ;
+  dct:title "Specification of the approach"@en ;
+  dct:description "Wie fest ist der Lösungs- oder Arbeitsweg vorgegeben?"@de ;
+  dct:description "How firmly is the solution or working approach specified?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/vorgegeben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/waehlbar>, <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/selbst-entwickeln> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/vorgegeben> a skos:Concept ;
+  skos:prefLabel "der Weg steht fest"@de ;
+  skos:prefLabel "the approach is fixed"@en ;
+  skos:notation "vorgegeben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/waehlbar> a skos:Concept ;
+  skos:prefLabel "die Lernenden wählen aus Wegen"@de ;
+  skos:prefLabel "learners choose among approaches"@en ;
+  skos:notation "waehlbar" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/selbst-entwickeln> a skos:Concept ;
+  skos:prefLabel "sie finden den Weg selbst"@de ;
+  skos:prefLabel "they find the approach themselves"@en ;
+  skos:notation "selbst-entwickeln" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> .

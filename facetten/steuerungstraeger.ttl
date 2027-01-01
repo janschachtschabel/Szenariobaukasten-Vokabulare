@@ -1,0 +1,39 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> a skos:ConceptScheme ;
+  dct:title "Steuerungsträger"@de ;
+  dct:title "Locus of control"@en ;
+  dct:description "Wer eine Steuerungsdimension bestimmt."@de ;
+  dct:description "Who determines a control dimension."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/geteilt>, <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/lernende> .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/lehrkraft> a skos:Concept ;
+  skos:prefLabel "Lehrkraft"@de ;
+  skos:prefLabel "Teacher"@en ;
+  skos:notation "lehrkraft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/geteilt> a skos:Concept ;
+  skos:prefLabel "geteilt"@de ;
+  skos:prefLabel "shared"@en ;
+  skos:notation "geteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/lernende> a skos:Concept ;
+  skos:prefLabel "Lernende"@de ;
+  skos:prefLabel "Learners"@en ;
+  skos:notation "lernende" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungstraeger/> .
+

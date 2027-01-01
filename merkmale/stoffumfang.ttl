@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> a skos:ConceptScheme ;
+  dct:title "Stoffumfang"@de ;
+  dct:title "Amount of content"@en ;
+  dct:description "Wie viel Stoff wird behandelt?"@de ;
+  dct:description "How much content is covered?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/einzelaspekt>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/thema>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/themenfeld> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/einzelaspekt> a skos:Concept ;
+  skos:prefLabel "ein Begriff, eine Regel, ein Text"@de ;
+  skos:prefLabel "one term, one rule, one text"@en ;
+  skos:notation "einzelaspekt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/thema> a skos:Concept ;
+  skos:prefLabel "ein Thema mit mehreren Aspekten"@de ;
+  skos:prefLabel "one topic with several aspects"@en ;
+  skos:notation "thema" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/themenfeld> a skos:Concept ;
+  skos:prefLabel "ein ganzes Gebiet"@de ;
+  skos:prefLabel "an entire field"@en ;
+  skos:notation "themenfeld" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> .

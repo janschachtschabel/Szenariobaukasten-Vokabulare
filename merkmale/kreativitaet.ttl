@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> a skos:ConceptScheme ;
+  dct:title "Eigenes"@de ;
+  dct:title "Own contribution"@en ;
+  dct:description "Wie viel Eigenes entsteht?"@de ;
+  dct:description "How much original work is produced?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/wiedergabe>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/abwandlung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/eigenes> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/wiedergabe> a skos:Concept ;
+  skos:prefLabel "Vorgegebenes wird aufgenommen oder ausgeführt"@de ;
+  skos:prefLabel "given content is taken in or carried out"@en ;
+  skos:notation "wiedergabe" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/abwandlung> a skos:Concept ;
+  skos:prefLabel "ein Muster wird verändert"@de ;
+  skos:prefLabel "a model is modified"@en ;
+  skos:notation "abwandlung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/eigenes> a skos:Concept ;
+  skos:prefLabel "die Lernenden entwickeln etwas Neues"@de ;
+  skos:prefLabel "learners develop something new"@en ;
+  skos:notation "eigenes" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> .

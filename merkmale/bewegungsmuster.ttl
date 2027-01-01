@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> a skos:ConceptScheme ;
+  dct:title "Bewegung im Raum"@de ;
+  dct:title "Movement in the room"@en ;
+  dct:description "Bewegen sich die Lernenden im Raum?"@de ;
+  dct:description "Do learners move around the room?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/sitzplatz>, <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/kreis>, <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/aufstellen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/rundgang>, <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/frei> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/sitzplatz> a skos:Concept ;
+  skos:prefLabel "sie bleiben am Platz"@de ;
+  skos:prefLabel "they stay in their seats"@en ;
+  skos:notation "sitzplatz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/kreis> a skos:Concept ;
+  skos:prefLabel "Kreis, Stuhlkreis, zwei Kreise"@de ;
+  skos:prefLabel "circle, chair circle, two circles"@en ;
+  skos:notation "kreis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/aufstellen> a skos:Concept ;
+  skos:prefLabel "sie stellen sich zu einer Meinung oder Lösung auf"@de ;
+  skos:prefLabel "they position themselves according to an opinion or solution"@en ;
+  skos:notation "aufstellen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/rundgang> a skos:Concept ;
+  skos:prefLabel "sie gehen zu Ergebnissen oder Stationen"@de ;
+  skos:prefLabel "they walk to results or stations"@en ;
+  skos:notation "rundgang" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/frei> a skos:Concept ;
+  skos:prefLabel "sie bewegen sich frei oder treiben Sport"@de ;
+  skos:prefLabel "they move freely or do sports"@en ;
+  skos:notation "frei" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> .

@@ -1,0 +1,53 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/> a skos:ConceptScheme ;
+  dct:title "Planungsprofil"@de ;
+  dct:title "Planning profile"@en ;
+  dct:description "Bereich, nach dessen Begriffen und Modulen ein Entwurf aufgebaut wird (Schule, Berufsschule, Betrieb, Hochschule, Erwachsenenbildung)."@de ;
+  dct:description "Domain whose terms and modules a draft is built on (school, vocational school, company, higher education, adult education)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/planungsprofil/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/planungsprofil/schule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/berufsschule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/betrieb>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/hochschule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/erwachsenenbildung> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/schule> a skos:Concept ;
+  skos:prefLabel "Schule"@de ;
+  skos:prefLabel "School"@en ;
+  skos:notation "schule" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/berufsschule> a skos:Concept ;
+  skos:prefLabel "Berufsschule"@de ;
+  skos:prefLabel "Vocational school"@en ;
+  skos:notation "berufsschule" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/betrieb> a skos:Concept ;
+  skos:prefLabel "Betrieb"@de ;
+  skos:prefLabel "Company"@en ;
+  skos:notation "betrieb" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/hochschule> a skos:Concept ;
+  skos:prefLabel "Hochschule"@de ;
+  skos:prefLabel "Higher education"@en ;
+  skos:notation "hochschule" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/erwachsenenbildung> a skos:Concept ;
+  skos:prefLabel "Erwachsenenbildung"@de ;
+  skos:prefLabel "Adult education"@en ;
+  skos:notation "erwachsenenbildung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> .
+

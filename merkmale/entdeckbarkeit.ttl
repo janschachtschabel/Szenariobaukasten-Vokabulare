@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/> a skos:ConceptScheme ;
+  dct:title "Entdeckbarkeit"@de ;
+  dct:title "Discoverability"@en ;
+  dct:description "Verlangt das Element einen Inhalt, den man selbst herausfinden kann? Kern nur, wenn es sonst nicht funktioniert."@de ;
+  dct:description "Does the element require content that learners can find out for themselves? Core only if it would not work otherwise."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/erschliessbar>, <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/setzung> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/erschliessbar> a skos:Concept ;
+  skos:prefLabel "durch Untersuchen, Vergleichen oder Nachdenken zu finden"@de ;
+  skos:prefLabel "can be found through investigating, comparing or reflecting"@en ;
+  skos:notation "erschliessbar" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/setzung> a skos:Concept ;
+  skos:prefLabel "Namen, Festlegungen oder Regeln, die man mitteilen muss"@de ;
+  skos:prefLabel "names, conventions or rules that have to be told"@en ;
+  skos:notation "setzung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/> .

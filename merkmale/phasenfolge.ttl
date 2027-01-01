@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> a skos:ConceptScheme ;
+  dct:title "Eigener Ablauf"@de ;
+  dct:title "Built-in sequence"@en ;
+  dct:description "Bringt das Element einen eigenen Ablauf mit?"@de ;
+  dct:description "Does the element come with its own sequence?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/keine>, <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/teilweise>, <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/vollstaendig> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/keine> a skos:Concept ;
+  skos:prefLabel "nein, ein einzelner Schritt"@de ;
+  skos:prefLabel "no, a single step"@en ;
+  skos:notation "keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/teilweise> a skos:Concept ;
+  skos:prefLabel "zwei oder drei Schritte"@de ;
+  skos:prefLabel "two or three steps"@en ;
+  skos:notation "teilweise" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/vollstaendig> a skos:Concept ;
+  skos:prefLabel "ein ganzer Ablauf vom Einstieg bis zum Abschluss"@de ;
+  skos:prefLabel "a complete sequence from opening to conclusion"@en ;
+  skos:notation "vollstaendig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> .

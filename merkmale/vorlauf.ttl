@@ -1,0 +1,32 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/> a skos:ConceptScheme ;
+  dct:title "Vorbereitung vor der Stunde"@de ;
+  dct:title "Preparation before the lesson"@en ;
+  dct:description "Setzt das Element voraus, dass die Lernenden vorher selbst Inhalt aufnehmen?"@de ;
+  dct:description "Does the element require learners to take in content on their own beforehand?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/keiner>, <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/selbstlernphase> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/keiner> a skos:Concept ;
+  skos:prefLabel "Kein Vorlauf"@de ;
+  skos:prefLabel "No pre-work"@en ;
+  skos:notation "keiner" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/vorlauf/keiner> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/selbstlernphase> a skos:Concept ;
+  skos:prefLabel "Selbstlernphase"@de ;
+  skos:prefLabel "Self-study phase"@en ;
+  skos:notation "selbstlernphase" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/vorlauf/selbstlernphase> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/> .

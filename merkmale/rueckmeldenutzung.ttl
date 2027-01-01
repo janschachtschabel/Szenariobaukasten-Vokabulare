@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> a skos:ConceptScheme ;
+  dct:title "Nutzung der Rückmeldung"@de ;
+  dct:title "Use of feedback"@en ;
+  dct:description "Was geschieht mit der Rückmeldung?"@de ;
+  dct:description "What happens with the feedback?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/ueberarbeiten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/weiterueben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/naechste-schritte>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/unterricht-anpassen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/nichts> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/ueberarbeiten> a skos:Concept ;
+  skos:prefLabel "das Ergebnis wird verbessert"@de ;
+  skos:prefLabel "the result is improved"@en ;
+  skos:notation "ueberarbeiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/weiterueben> a skos:Concept ;
+  skos:prefLabel "gezielt nochmals üben oder wiederholen"@de ;
+  skos:prefLabel "targeted further practice or review"@en ;
+  skos:notation "weiterueben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/naechste-schritte> a skos:Concept ;
+  skos:prefLabel "Ziele oder nächste Schritte werden festgelegt"@de ;
+  skos:prefLabel "goals or next steps are set"@en ;
+  skos:notation "naechste-schritte" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/unterricht-anpassen> a skos:Concept ;
+  skos:prefLabel "die Lehrkraft passt den Unterricht an"@de ;
+  skos:prefLabel "the teacher adapts the instruction"@en ;
+  skos:notation "unterricht-anpassen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/nichts> a skos:Concept ;
+  skos:prefLabel "es folgt nichts Geplantes"@de ;
+  skos:prefLabel "nothing planned follows"@en ;
+  skos:notation "nichts" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> .

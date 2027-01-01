@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> a skos:ConceptScheme ;
+  dct:title "Entscheidungsrecht insgesamt"@de ;
+  dct:title "Overall decision-making authority"@en ;
+  dct:description "Wer entscheidet über Thema, Weg oder Produkt?"@de ;
+  dct:description "Who decides on topic, approach or product?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/auswahl>, <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/lernende> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/lehrkraft> a skos:Concept ;
+  skos:prefLabel "alles Wesentliche ist vorgegeben"@de ;
+  skos:prefLabel "everything essential is specified"@en ;
+  skos:notation "lehrkraft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/auswahl> a skos:Concept ;
+  skos:prefLabel "die Lernenden wählen aus Vorgaben"@de ;
+  skos:prefLabel "learners choose from given options"@en ;
+  skos:notation "auswahl" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/lernende> a skos:Concept ;
+  skos:prefLabel "die Lernenden entscheiden Wesentliches selbst"@de ;
+  skos:prefLabel "learners decide essential matters themselves"@en ;
+  skos:notation "lernende" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> .

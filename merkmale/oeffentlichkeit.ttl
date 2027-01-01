@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> a skos:ConceptScheme ;
+  dct:title "Wer das Ergebnis sieht"@de ;
+  dct:title "Who sees the result"@en ;
+  dct:description "Wer sieht das Ergebnis der Einzelnen?"@de ;
+  dct:description "Who sees the results of individuals?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/niemand>, <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/anonym>, <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/klasse>, <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/oeffentlich> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/niemand> a skos:Concept ;
+  skos:prefLabel "es bleibt bei der Person"@de ;
+  skos:prefLabel "it stays with the person"@en ;
+  skos:notation "niemand" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/anonym> a skos:Concept ;
+  skos:prefLabel "es wird ohne Namen gezeigt"@de ;
+  skos:prefLabel "it is shown anonymously"@en ;
+  skos:notation "anonym" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/klasse> a skos:Concept ;
+  skos:prefLabel "die eigene Gruppe oder Klasse"@de ;
+  skos:prefLabel "one's own group or class"@en ;
+  skos:notation "klasse" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/oeffentlich> a skos:Concept ;
+  skos:prefLabel "andere Klassen, Eltern, Publikum"@de ;
+  skos:prefLabel "other classes, parents, an audience"@en ;
+  skos:notation "oeffentlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> .

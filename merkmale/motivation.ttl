@@ -1,0 +1,32 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> a skos:ConceptScheme ;
+  dct:title "Ausgangslage Motivation"@de ;
+  dct:title "Initial motivation"@en ;
+  dct:description "Zu welcher Ausgangslage passt das Element?"@de ;
+  dct:description "Which starting situation does the element suit?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/gering>, <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/hoch> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/gering> a skos:Concept ;
+  skos:prefLabel "wenig Interesse, die Gruppe muss gewonnen werden"@de ;
+  skos:prefLabel "little interest, the group has to be won over"@en ;
+  skos:notation "gering" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/gering> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/hoch> a skos:Concept ;
+  skos:prefLabel "schon interessiert oder neugierig"@de ;
+  skos:prefLabel "already interested or curious"@en ;
+  skos:notation "hoch" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/komplexitaet/hoch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> .

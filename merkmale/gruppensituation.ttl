@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> a skos:ConceptScheme ;
+  dct:title "Lage der Gruppe"@de ;
+  dct:title "Group situation"@en ;
+  dct:description "Zu welcher Lage der Gruppe passt das Element?"@de ;
+  dct:description "Which group situation does the element suit?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/neu>, <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/vertraut>, <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/konflikt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/neu> a skos:Concept ;
+  skos:prefLabel "kennt sich noch nicht"@de ;
+  skos:prefLabel "members do not know each other yet"@en ;
+  skos:notation "neu" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/vertraut> a skos:Concept ;
+  skos:prefLabel "kennt sich gut, Vertrauen ist da"@de ;
+  skos:prefLabel "members know each other well, there is trust"@en ;
+  skos:notation "vertraut" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/konflikt> a skos:Concept ;
+  skos:prefLabel "es gibt Spannungen"@de ;
+  skos:prefLabel "there are tensions"@en ;
+  skos:notation "konflikt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> .

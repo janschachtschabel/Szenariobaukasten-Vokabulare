@@ -1,0 +1,128 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> a skos:ConceptScheme ;
+  dct:title "Arbeitsgegenstand"@de ;
+  dct:title "Object of work"@en ;
+  dct:description "Woran hängt die meiste Arbeitszeit?"@de ;
+  dct:description "What does most of the working time revolve around?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/sachinformation>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/werk-medium>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/quelle-daten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/fall-problem>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/positionen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/versuch>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/ort-umgebung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/aufgaben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/sprache>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/koerper>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/eigenes-produkt>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/produkte-anderer>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/eigenes-erleben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/eigenes-lernen> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/sachinformation> a skos:Concept ;
+  skos:prefLabel "Sachinformation"@de ;
+  skos:prefLabel "Factual information"@en ;
+  skos:notation "sachinformation" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/sachinformation> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/werk-medium> a skos:Concept ;
+  skos:prefLabel "Werk oder Medium"@de ;
+  skos:prefLabel "Work or medium"@en ;
+  skos:notation "werk-medium" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/werk-medium> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/quelle-daten> a skos:Concept ;
+  skos:prefLabel "Quellen oder Daten"@de ;
+  skos:prefLabel "Sources or data"@en ;
+  skos:notation "quelle-daten" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/quelle-daten> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/fall-problem> a skos:Concept ;
+  skos:prefLabel "Fall oder Problemsituation"@de ;
+  skos:prefLabel "Case or problem situation"@en ;
+  skos:notation "fall-problem" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/fall-problem> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/positionen> a skos:Concept ;
+  skos:prefLabel "Positionen zu einer Streitfrage"@de ;
+  skos:prefLabel "Positions on a controversial issue"@en ;
+  skos:notation "positionen" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/positionen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/versuch> a skos:Concept ;
+  skos:prefLabel "Versuch"@de ;
+  skos:prefLabel "Experiment"@en ;
+  skos:notation "versuch" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/versuch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/ort-umgebung> a skos:Concept ;
+  skos:prefLabel "Ort oder Umgebung"@de ;
+  skos:prefLabel "Place or surroundings"@en ;
+  skos:notation "ort-umgebung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/ort-umgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/aufgaben> a skos:Concept ;
+  skos:prefLabel "Aufgaben"@de ;
+  skos:prefLabel "Tasks"@en ;
+  skos:notation "aufgaben" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/aufgaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/sprache> a skos:Concept ;
+  skos:prefLabel "Sprache"@de ;
+  skos:prefLabel "Language"@en ;
+  skos:notation "sprache" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/sprache> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/koerper> a skos:Concept ;
+  skos:prefLabel "Körper"@de ;
+  skos:prefLabel "Body"@en ;
+  skos:notation "koerper" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/koerper> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/eigenes-produkt> a skos:Concept ;
+  skos:prefLabel "Eigenes Produkt"@de ;
+  skos:prefLabel "Own product"@en ;
+  skos:notation "eigenes-produkt" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/eigenes-produkt> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/produkte-anderer> a skos:Concept ;
+  skos:prefLabel "Arbeiten anderer"@de ;
+  skos:prefLabel "Work of others"@en ;
+  skos:notation "produkte-anderer" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/produkte-anderer> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/eigenes-erleben> a skos:Concept ;
+  skos:prefLabel "Eigenes Erleben"@de ;
+  skos:prefLabel "Own experience"@en ;
+  skos:notation "eigenes-erleben" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/eigenes-erleben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/eigenes-lernen> a skos:Concept ;
+  skos:prefLabel "Eigenes Lernen"@de ;
+  skos:prefLabel "Own learning"@en ;
+  skos:notation "eigenes-lernen" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/arbeitsgegenstand/eigenes-lernen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> .

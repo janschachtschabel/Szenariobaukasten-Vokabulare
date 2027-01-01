@@ -1,0 +1,721 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/020> a skos:Concept ;
+    skos:altLabel "Arbeit, Wirtschaft, Technik"@de,
+        "Polytechnik"@de,
+        "Polytechnischer Unterricht"@de,
+        "Polytechnic education"@en,
+        "Polytechnics"@en,
+        "Work, economics, technology"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/020> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Arbeitslehre"@de,
+        "Career education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/040> a skos:Concept ;
+    skos:altLabel "Berufsausbildung"@de,
+        "Vocational training"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/040> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Berufliche Bildung"@de,
+        "Vocational education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04001> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04001> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Agrarwirtschaft"@de,
+        "Agricultural economics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04002> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04002> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Bautechnik"@de,
+        "Construction engineering"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04003> a skos:Concept ;
+    skos:altLabel "Chemie, Physik, Biologie"@de,
+        "Naturwissenschaften"@de,
+        "Chemistry, Physics, Biology"@en,
+        "Chemistry, physics, biology"@en,
+        "Natural Sciences"@en,
+        "Natural sciences"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04003> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "MINT"@de,
+        "MINT"@en ;
+    skos:related <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/080>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/100>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/320>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/460> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04005> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04005> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Elektrotechnik"@de,
+        "Electrical engineering"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04006> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04006> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Ernährung und Hauswirtschaft"@de,
+        "Nutrition and home economics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04007> a skos:Concept ;
+    skos:altLabel "Raumgestaltung"@de,
+        "Interior design"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04007> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Farbtechnik und Raumgestaltung"@de,
+        "Color technology and interior design"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04009> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04009> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Holztechnik"@de,
+        "Wood engineering"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04010> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04010> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Körperpflege"@de,
+        "Body care"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04011> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04011> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Metalltechnik"@de,
+        "Metal engineering"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04012> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04012> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Textiltechnik und Bekleidung"@de,
+        "Textile technology and clothing"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04013> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04013> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Wirtschaft und Verwaltung"@de,
+        "Business and administration"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04014> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/04014> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Arbeitssicherheit"@de,
+        "Work safety"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/060> a skos:Concept ;
+    skos:altLabel "Kunsterziehung"@de,
+        "Art"@en,
+        "Art education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/aesthetik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/060> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Kunst"@de,
+        "Art education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/120> a skos:Concept ;
+    skos:altLabel "Muttersprache"@de,
+        "German"@en,
+        "Mother tongue"@en,
+        "german"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/120> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Deutsch"@de,
+        "German as mother tongue"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/12002> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/aesthetik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/12002> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Darstellendes Spiel"@de,
+        "Performing game"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/160> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/160> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Ethik"@de,
+        "Ethics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20001> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20001> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Englisch"@de,
+        "English"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20002> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20002> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Französisch"@de,
+        "French"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20003> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20003> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Alt-Griechisch"@de,
+        "Ancient Greek"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20004> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20004> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Italienisch"@de,
+        "Italian"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20005> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20005> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Latein"@de,
+        "Latin"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20006> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20006> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Russisch"@de,
+        "Russian"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20007> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20007> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Spanisch"@de,
+        "Spanish"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20008> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20008> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Türkisch"@de,
+        "Turkish"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20009> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20009> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sorbisch"@de,
+        "Sorbian"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20041> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20041> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Chinesisch"@de,
+        "Chinese"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20090> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/20090> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Esperanto"@de,
+        "Esperanto"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/220> a skos:Concept ;
+    skos:altLabel "Erdkunde"@de,
+        "Geographie"@de ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/220> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Geografie"@de,
+        "Geography"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/240> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/240> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Geschichte"@de,
+        "History"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/260> a skos:Concept ;
+    skos:altLabel "Gesundheitserziehung"@de,
+        "Health education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/260> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Gesundheit"@de,
+        "Health education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/28002> a skos:Concept ;
+    skos:altLabel "DaF"@de,
+        "DaZ"@de,
+        "Deutsch als Fremdsprache"@de,
+        "Deutsch als Zweit- / Fremdsprache"@de,
+        "German as a foreign language"@en,
+        "German as a second / foreign language"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/28002> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Deutsch als Zweitsprache"@de,
+        "German as second language"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/28010> a skos:Concept ;
+    skos:altLabel "Heimatunterricht"@de,
+        "Local studies"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/28010> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sachunterricht"@de,
+        "Homeland lessons"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/340> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/340> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Interkulturelle Bildung"@de,
+        "Intercultural Education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/380> a skos:Concept ;
+    skos:altLabel "Mathe"@de,
+        "Math"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/mathe-informatik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/380> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Mathematik"@de,
+        "Mathematics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/400> a skos:Concept ;
+    skos:altLabel "Medienerziehung"@de,
+        "Media education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:definition "Mediendidaktik befasst sich mit der Erziehung durch Medien"@de,
+        "Media didactics deals with education through media"@en ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/400> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Mediendidaktik"@de,
+        "Media education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/420> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/aesthetik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/420> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Musik"@de,
+        "Music"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/440> a skos:Concept ;
+    skos:altLabel "Erziehungswissenschaften"@de,
+        "Educational sciences"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/440> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Pädagogik"@de,
+        "Pedagogy"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/44006> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/44006> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sonderpädagogik"@de,
+        "Special needs eduation"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/44007> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/44007> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sozialpädagogik"@de,
+        "Social education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/44099> a skos:Concept ;
+    skos:altLabel "OER"@de,
+        "OER"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/44099> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Open Educational Resources"@de,
+        "Open Educational Resources"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/450> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/450> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Philosophie"@de,
+        "Philosophy"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/46014> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/46014> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Astronomie"@de,
+        "Astronomy"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/480> a skos:Concept ;
+    skos:altLabel "Politische Bildung"@de,
+        "Civic education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/480> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Politik"@de,
+        "Politics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/48005> a skos:Concept ;
+    skos:altLabel "Gesellschaftspolitische Gegenwartsfragen"@de,
+        "Current sociopolitical issues"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/48005> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Gesellschaftskunde"@de,
+        "social studies"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/50001> a skos:Concept ;
+    skos:altLabel "Verbraucherbildung"@de,
+        "Consumer education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/50001> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Hauswirtschaft"@de,
+        "Home economics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/50005> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/aesthetik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/50005> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Werken"@de,
+        "Handicraft"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/510> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/510> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Psychologie"@de,
+        "Psychology"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/520> a skos:Concept ;
+    skos:altLabel "Religionsunterricht"@de,
+        "Religious education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/520> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Religion"@de,
+        "Religious education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/560> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/560> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sexualerziehung"@de,
+        "Sex education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/600> a skos:Concept ;
+    skos:altLabel "Sportunterricht"@de,
+        "Physical education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sport> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/600> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sport"@de,
+        "Physical education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/640> a skos:Concept ;
+    skos:altLabel "Umwelterziehung"@de,
+        "Environmental education"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/640> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Umweltgefährdung, Umweltschutz"@de,
+        "Environmental education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/64018> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/64018> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Nachhaltigkeit"@de,
+        "Sustainability"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/660> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/660> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Verkehrserziehung"@de,
+        "Road safety education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/680> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/680> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Weiterbildung"@de,
+        "Further education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/700> a skos:Concept ;
+    skos:altLabel "Wirtschaftswissenschaften"@de,
+        "Economic sciences"@en,
+        "Economy"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/700> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Wirtschaftskunde"@de,
+        "Economics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/720> a skos:Concept ;
+    skos:altLabel "Sonstiges"@de,
+        "Other"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/720> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Allgemein"@de,
+        "Interdisciplinary media"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/72001> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/72001> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Zeitgemäße Bildung"@de,
+        "Modern education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/72002> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/72002>,
+        <https://d-nb.info/gnd/4047441-0> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Projektmanagement"@de,
+        "Project management"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/72003> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/72003>,
+        <https://d-nb.info/gnd/4543414-1> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Evidenzbasierte Medizin"@de,
+        "Evidence-based medicine"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/900> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/900> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Medienbildung"@de,
+        "media education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/999> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/999> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Sonstiges"@de,
+        "Other"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/niederdeutsch> a skos:Concept ;
+    skos:altLabel "Platt"@de ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/niederdeutsch> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Niederdeutsch"@de,
+        "Platt German"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/oeh01> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/oeh01> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Arbeit, Ernährung, Soziales"@de,
+        "Work, nutrition, social affairs"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/oeh04010> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/oeh04010> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Mechatronik"@de,
+        "Mechatronics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/080> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/080> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Biologie"@de,
+        "Biology"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/100> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/100> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Chemie"@de,
+        "Chemistry"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/320> a skos:Concept ;
+    skos:altLabel "Informations- und Kommunikationstechnologie"@de,
+        "Computer Science"@en,
+        "Information and communication technology"@en ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/mathe-informatik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/320> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Informatik"@de,
+        "ICT"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/460> a skos:Concept ;
+    skos:broadMatch <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/460> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> ;
+    skos:prefLabel "Physik"@de,
+        "Physics"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/discipline/> a skos:ConceptScheme ;
+    dct:creator "OpenEduHub / WirLernenOnline" ;
+    dct:description "Übernommen aus dem OpenEduHub-Vokabular http://w3id.org/openeduhub/vocabs/discipline/ (CC0 1.0). Jeder Begriff verweist mit skos:exactMatch auf das Original; Verweise auf Vokabulare des Szenariobaukastens zeigen, was ihm dort entspricht."@de,
+        """EAF thesaurus with extensions.
+
+Taken over from the OpenEduHub vocabulary http://w3id.org/openeduhub/vocabs/discipline/ (CC0 1.0). Every concept points to the original with skos:exactMatch; links to Szenariobaukasten vocabularies show what corresponds to it there."""@en ;
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:source <http://w3id.org/openeduhub/vocabs/discipline/> ;
+    dct:title "Schulfächer (OpenEduHub)"@de,
+        "School subjects (OpenEduHub)"@en ;
+    vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/oeh/discipline/" ;
+    owl:versionInfo "4.1.0" ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/discipline/> ;
+    skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/020>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/040>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04001>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04002>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04003>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04005>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04006>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04007>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04009>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04010>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04011>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04012>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04013>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/04014>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/060>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/080>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/100>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/120>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/12002>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/160>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20001>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20002>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20003>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20004>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20005>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20006>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20007>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20008>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20009>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20041>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/20090>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/220>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/240>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/260>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/28002>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/28010>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/320>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/340>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/380>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/400>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/420>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/440>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/44006>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/44007>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/44099>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/450>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/460>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/46014>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/480>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/48005>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/50001>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/50005>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/510>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/520>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/560>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/600>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/640>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/64018>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/660>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/680>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/700>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/720>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/72001>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/72002>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/72003>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/900>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/999>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/niederdeutsch>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/oeh01>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/discipline/oeh04010> .
+

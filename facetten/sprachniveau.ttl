@@ -1,0 +1,78 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/> a skos:ConceptScheme ;
+  dct:title "Sprachniveau"@de ;
+  dct:title "Language level"@en ;
+  dct:description "Eignung: Sprachniveau der ganzen Lerngruppe in der Unterrichtssprache nach dem Gemeinsamen Europäischen Referenzrahmen (A1 bis C2). Gilt nur für die ganze Gruppe, nicht für eine Teilgruppe."@de ;
+  dct:description "Suitability: language level of the whole learning group in the language of instruction according to the Common European Framework of Reference (A1 to C2). Applies only to the whole group, not to a subgroup."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/sprachniveau/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/sprachniveau/a1>, <https://w3id.org/szenariobaukasten/vocab/sprachniveau/a2>, <https://w3id.org/szenariobaukasten/vocab/sprachniveau/b1>, <https://w3id.org/szenariobaukasten/vocab/sprachniveau/b2>, <https://w3id.org/szenariobaukasten/vocab/sprachniveau/c1>, <https://w3id.org/szenariobaukasten/vocab/sprachniveau/c2> .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/a1> a skos:Concept ;
+  skos:prefLabel "A1"@de ;
+  skos:prefLabel "A1"@en ;
+  skos:notation "a1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:definition "Anfänger"@de ;
+  skos:definition "Beginner"@en ;
+  fmt:rang 0 .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/a2> a skos:Concept ;
+  skos:prefLabel "A2"@de ;
+  skos:prefLabel "A2"@en ;
+  skos:notation "a2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:definition "Grundlegende Kenntnisse"@de ;
+  skos:definition "Basic knowledge"@en ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/b1> a skos:Concept ;
+  skos:prefLabel "B1"@de ;
+  skos:prefLabel "B1"@en ;
+  skos:notation "b1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:definition "Fortgeschrittene Sprachverwendung"@de ;
+  skos:definition "Advanced language use"@en ;
+  fmt:rang 2 .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/b2> a skos:Concept ;
+  skos:prefLabel "B2"@de ;
+  skos:prefLabel "B2"@en ;
+  skos:notation "b2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:definition "Selbstständige Sprachverwendung"@de ;
+  skos:definition "Independent language use"@en ;
+  fmt:rang 3 .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/c1> a skos:Concept ;
+  skos:prefLabel "C1"@de ;
+  skos:prefLabel "C1"@en ;
+  skos:notation "c1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:definition "Fachkundige Sprachkenntnisse"@de ;
+  skos:definition "Proficient language skills"@en ;
+  fmt:rang 4 .
+
+<https://w3id.org/szenariobaukasten/vocab/sprachniveau/c2> a skos:Concept ;
+  skos:prefLabel "C2"@de ;
+  skos:prefLabel "C2"@en ;
+  skos:notation "c2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/sprachniveau/> ;
+  skos:definition "Annähernd muttersprachliche Kenntnisse"@de ;
+  skos:definition "Near-native skills"@en ;
+  fmt:rang 5 .
+

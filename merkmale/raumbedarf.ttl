@@ -1,0 +1,71 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> a skos:ConceptScheme ;
+  dct:title "Platzbedarf"@de ;
+  dct:title "Space requirements"@en ;
+  dct:description "Welchen Platz braucht das Element?"@de ;
+  dct:description "What space does the element need?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/keiner>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/schreibplatz>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/stellflaeche>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/wandflaeche>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/bewegungsflaeche>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/fachausstattung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/aussenort> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/keiner> a skos:Concept ;
+  skos:prefLabel "ein normaler Sitzplatz genügt"@de ;
+  skos:prefLabel "a normal seat is enough"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/schreibplatz> a skos:Concept ;
+  skos:prefLabel "Schreibplatz"@de ;
+  skos:prefLabel "Writing space"@en ;
+  skos:notation "schreibplatz" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/raumbedarf/schreibplatz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/stellflaeche> a skos:Concept ;
+  skos:prefLabel "Stellfläche"@de ;
+  skos:prefLabel "Space to set things up"@en ;
+  skos:notation "stellflaeche" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/raumbedarf/stellflaeche> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/wandflaeche> a skos:Concept ;
+  skos:prefLabel "Wand- oder Tafelfläche"@de ;
+  skos:prefLabel "Wall or board space"@en ;
+  skos:notation "wandflaeche" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/raumbedarf/wandflaeche> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/bewegungsflaeche> a skos:Concept ;
+  skos:prefLabel "Bewegungsfläche"@de ;
+  skos:prefLabel "Space for movement"@en ;
+  skos:notation "bewegungsflaeche" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/raumbedarf/bewegungsflaeche> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/fachausstattung> a skos:Concept ;
+  skos:prefLabel "Fachausstattung"@de ;
+  skos:prefLabel "Specialist equipment"@en ;
+  skos:notation "fachausstattung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/raumbedarf/fachausstattung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/aussenort> a skos:Concept ;
+  skos:prefLabel "Ort außerhalb des Gebäudes"@de ;
+  skos:prefLabel "Location outside the building"@en ;
+  skos:notation "aussenort" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/raumbedarf/aussenort> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> .

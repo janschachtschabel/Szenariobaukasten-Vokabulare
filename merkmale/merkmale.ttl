@@ -1,0 +1,1300 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/> a skos:ConceptScheme ;
+  dct:title "Merkmale des Szenariobaukastens"@de ;
+  dct:title "Features of the Szenariobaukasten"@en ;
+  dct:description "Alle Merkmale, mit denen der Szenariobaukasten Unterrichtsstunden und Katalogelemente (Methoden, Großformen, Ansätze, Abläufe, Hilfen, Teilgruppen) beschreibt, in Gruppen. Jedes Merkmal hat ein eigenes Vokabular mit seinen Werten."@de ;
+  dct:description "All features the Szenariobaukasten uses to describe lessons and catalog elements (methods, large-scale formats, approaches, lesson sequences, supports, subgroups), in groups. Each feature has its own vocabulary with its values."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmale/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> a skos:Concept ;
+  skos:prefLabel "Ziel und Anspruch"@de ;
+  skos:prefLabel "Goal and demand"@en ;
+  skos:notation "gruppe-ziel-und-anspruch" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/zielart>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernzielniveau>, <https://w3id.org/szenariobaukasten/vocab/merkmale/kompetenzbereich>, <https://w3id.org/szenariobaukasten/vocab/merkmale/wissensart>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernprozess>, <https://w3id.org/szenariobaukasten/vocab/merkmale/anforderungsbereich>, <https://w3id.org/szenariobaukasten/vocab/merkmale/begleitziel>, <https://w3id.org/szenariobaukasten/vocab/merkmale/stoffumfang>, <https://w3id.org/szenariobaukasten/vocab/merkmale/komplexitaet>, <https://w3id.org/szenariobaukasten/vocab/merkmale/sprachanforderung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/zerlegbarkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/strittigkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/entdeckbarkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernfunktion>, <https://w3id.org/szenariobaukasten/vocab/merkmale/stundenfunktion>, <https://w3id.org/szenariobaukasten/vocab/merkmale/voraussetzung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/wirkung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> a skos:Concept ;
+  skos:prefLabel "Anstoß und Weg zum Wissen"@de ;
+  skos:prefLabel "Stimulus and path to knowledge"@en ;
+  skos:notation "gruppe-anstoss-und-weg-zum-wissen" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/ausgangspunkt>, <https://w3id.org/szenariobaukasten/vocab/merkmale/anlass>, <https://w3id.org/szenariobaukasten/vocab/merkmale/aufhaenger>, <https://w3id.org/szenariobaukasten/vocab/merkmale/problemfunktion>, <https://w3id.org/szenariobaukasten/vocab/merkmale/erkenntnisweg>, <https://w3id.org/szenariobaukasten/vocab/merkmale/reihenfolge>, <https://w3id.org/szenariobaukasten/vocab/merkmale/untersuchung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/input>, <https://w3id.org/szenariobaukasten/vocab/merkmale/wissensquelle>, <https://w3id.org/szenariobaukasten/vocab/merkmale/fehlvorstellungen>, <https://w3id.org/szenariobaukasten/vocab/merkmale/aktivierung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/vorlauf>, <https://w3id.org/szenariobaukasten/vocab/merkmale/erfahrungslernen>, <https://w3id.org/szenariobaukasten/vocab/merkmale/reflexion>, <https://w3id.org/szenariobaukasten/vocab/merkmale/transfer>, <https://w3id.org/szenariobaukasten/vocab/merkmale/uebung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/verteilung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/aufgabenmischung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/ansatz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> a skos:Concept ;
+  skos:prefLabel "Tätigkeit und Gegenstand"@de ;
+  skos:prefLabel "Activity and subject matter"@en ;
+  skos:notation "gruppe-taetigkeit-und-gegenstand" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/hauptarbeitsform>, <https://w3id.org/szenariobaukasten/vocab/merkmale/handlung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/handlungsfolge>, <https://w3id.org/szenariobaukasten/vocab/merkmale/facharbeitsweise>, <https://w3id.org/szenariobaukasten/vocab/merkmale/aktivitaet>, <https://w3id.org/szenariobaukasten/vocab/merkmale/kreativitaet>, <https://w3id.org/szenariobaukasten/vocab/merkmale/arbeitsgegenstand>, <https://w3id.org/szenariobaukasten/vocab/merkmale/ausdruck>, <https://w3id.org/szenariobaukasten/vocab/merkmale/repraesentation>, <https://w3id.org/szenariobaukasten/vocab/merkmale/diskurs>, <https://w3id.org/szenariobaukasten/vocab/merkmale/perspektiven>, <https://w3id.org/szenariobaukasten/vocab/merkmale/weltbezug>, <https://w3id.org/szenariobaukasten/vocab/merkmale/praxis>, <https://w3id.org/szenariobaukasten/vocab/merkmale/anwendungsfeld>, <https://w3id.org/szenariobaukasten/vocab/merkmale/spielform>, <https://w3id.org/szenariobaukasten/vocab/merkmale/verfahren> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> a skos:Concept ;
+  skos:prefLabel "Wer bestimmt"@de ;
+  skos:prefLabel "Who decides"@en ;
+  skos:notation "gruppe-wer-bestimmt" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/anleitung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/entscheidungsrecht>, <https://w3id.org/szenariobaukasten/vocab/merkmale/themenwahl>, <https://w3id.org/szenariobaukasten/vocab/merkmale/loesungsweg>, <https://w3id.org/szenariobaukasten/vocab/merkmale/ablaufwahl>, <https://w3id.org/szenariobaukasten/vocab/merkmale/problemstruktur>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rolle>, <https://w3id.org/szenariobaukasten/vocab/merkmale/regelung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernwegorganisation>, <https://w3id.org/szenariobaukasten/vocab/merkmale/phasenfolge> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> a skos:Concept ;
+  skos:prefLabel "Zusammenarbeit"@de ;
+  skos:prefLabel "Collaboration"@en ;
+  skos:notation "gruppe-zusammenarbeit" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/sozialform>, <https://w3id.org/szenariobaukasten/vocab/merkmale/wer-mit-wem>, <https://w3id.org/szenariobaukasten/vocab/merkmale/sozialformwechsel>, <https://w3id.org/szenariobaukasten/vocab/merkmale/zusammenarbeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/abhaengigkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernendenrolle>, <https://w3id.org/szenariobaukasten/vocab/merkmale/arbeitsteilung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/informationsverteilung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/informationsfluss>, <https://w3id.org/szenariobaukasten/vocab/merkmale/wechselprinzip>, <https://w3id.org/szenariobaukasten/vocab/merkmale/beteiligung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppenbildung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/zusammenfuehrung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/ergebnistraeger>, <https://w3id.org/szenariobaukasten/vocab/merkmale/bewegungsmuster> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> a skos:Concept ;
+  skos:prefLabel "Ergebnis und Rückmeldung"@de ;
+  skos:prefLabel "Outcome and feedback"@en ;
+  skos:notation "gruppe-ergebnis-und-rueckmeldung" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/stundenprodukt>, <https://w3id.org/szenariobaukasten/vocab/merkmale/produktart>, <https://w3id.org/szenariobaukasten/vocab/merkmale/darstellungsform>, <https://w3id.org/szenariobaukasten/vocab/merkmale/sicherung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/oeffentlichkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/exposition>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldeform>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldezeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldebezug>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldegehalt>, <https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldenutzung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/beurteilung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/bezugsnorm>, <https://w3id.org/szenariobaukasten/vocab/merkmale/nachweisart>, <https://w3id.org/szenariobaukasten/vocab/merkmale/nachbereitung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> a skos:Concept ;
+  skos:prefLabel "Unterschiede in der Lerngruppe"@de ;
+  skos:prefLabel "Differences within the learning group"@en ;
+  skos:notation "gruppe-unterschiede-in-der-lerngruppe" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/unterschied>, <https://w3id.org/szenariobaukasten/vocab/merkmale/zielstruktur>, <https://w3id.org/szenariobaukasten/vocab/merkmale/differenzierungsart>, <https://w3id.org/szenariobaukasten/vocab/merkmale/zuweisung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernstandskenntnis>, <https://w3id.org/szenariobaukasten/vocab/merkmale/unterstuetzung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/hilfefunktion>, <https://w3id.org/szenariobaukasten/vocab/merkmale/heterogenitaet>, <https://w3id.org/szenariobaukasten/vocab/merkmale/vorwissen>, <https://w3id.org/szenariobaukasten/vocab/merkmale/selbststaendigkeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/konzentration>, <https://w3id.org/szenariobaukasten/vocab/merkmale/motivation>, <https://w3id.org/szenariobaukasten/vocab/merkmale/zugangsvoraussetzung>, <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppensituation> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> a skos:Concept ;
+  skos:prefLabel "Rahmen"@de ;
+  skos:prefLabel "Setting"@en ;
+  skos:notation "gruppe-rahmen" ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/merkmale/granularitaet>, <https://w3id.org/szenariobaukasten/vocab/merkmale/einsatzstelle>, <https://w3id.org/szenariobaukasten/vocab/merkmale/material>, <https://w3id.org/szenariobaukasten/vocab/merkmale/lernort>, <https://w3id.org/szenariobaukasten/vocab/merkmale/raumbedarf>, <https://w3id.org/szenariobaukasten/vocab/merkmale/raumzeit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/technik>, <https://w3id.org/szenariobaukasten/vocab/merkmale/ki-rolle>, <https://w3id.org/szenariobaukasten/vocab/merkmale/bildungsstufe>, <https://w3id.org/szenariobaukasten/vocab/merkmale/fachbereich>, <https://w3id.org/szenariobaukasten/vocab/merkmale/personal>, <https://w3id.org/szenariobaukasten/vocab/merkmale/sicherheit>, <https://w3id.org/szenariobaukasten/vocab/merkmale/aufwand>, <https://w3id.org/szenariobaukasten/vocab/merkmale/vorgaben>, <https://w3id.org/szenariobaukasten/vocab/merkmale/vorliebe> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zielart> a skos:Concept ;
+  skos:prefLabel "Art des Lernziels"@de ;
+  skos:prefLabel "Type of learning objective"@en ;
+  skos:definition "Für welche Art Lernziel ist das Element gemacht?"@de ;
+  skos:definition "What type of learning objective is the element designed for?"@en ;
+  skos:notation "zielart" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zielart/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernzielniveau> a skos:Concept ;
+  skos:prefLabel "Lernzielniveau"@de ;
+  skos:prefLabel "Level of learning objective"@en ;
+  skos:definition "Welche Stufe des Denkens verlangt das Hauptziel?"@de ;
+  skos:definition "What level of thinking does the main objective require?"@en ;
+  skos:notation "lernzielniveau" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernzielniveau/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/kompetenzbereich> a skos:Concept ;
+  skos:prefLabel "Kompetenzbereich"@de ;
+  skos:prefLabel "Competence area"@en ;
+  skos:definition "Welcher Kompetenzbereich steht vorn?"@de ;
+  skos:definition "Which competence area comes first?"@en ;
+  skos:notation "kompetenzbereich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/wissensart> a skos:Concept ;
+  skos:prefLabel "Wissensart"@de ;
+  skos:prefLabel "Type of knowledge"@en ;
+  skos:definition "Was für Wissen oder Können steht im Mittelpunkt?"@de ;
+  skos:definition "What kind of knowledge or skill is at the center?"@en ;
+  skos:notation "wissensart" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensart/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernprozess> a skos:Concept ;
+  skos:prefLabel "Art des Lernens"@de ;
+  skos:prefLabel "Type of learning"@en ;
+  skos:definition "Welche Art von Lernen trägt die Hauptarbeit?"@de ;
+  skos:definition "What type of learning does the main work?"@en ;
+  skos:notation "lernprozess" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernprozess/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/anforderungsbereich> a skos:Concept ;
+  skos:prefLabel "Anforderungsbereich"@de ;
+  skos:prefLabel "Requirement level (AFB)"@en ;
+  skos:definition "Welche Anforderung stellt die Hauptaufgabe?"@de ;
+  skos:definition "What requirement does the main task set?"@en ;
+  skos:notation "anforderungsbereich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/begleitziel> a skos:Concept ;
+  skos:prefLabel "Ziel jenseits des Fachs"@de ;
+  skos:prefLabel "Goal beyond the subject"@en ;
+  skos:definition "Welches Ziel jenseits des Fachs fördert das Element gezielt?"@de ;
+  skos:definition "Which goal beyond the subject does the element specifically promote?"@en ;
+  skos:notation "begleitziel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/stoffumfang> a skos:Concept ;
+  skos:prefLabel "Stoffumfang"@de ;
+  skos:prefLabel "Amount of content"@en ;
+  skos:definition "Wie viel Stoff wird behandelt?"@de ;
+  skos:definition "How much content is covered?"@en ;
+  skos:notation "stoffumfang" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/stoffumfang/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/komplexitaet> a skos:Concept ;
+  skos:prefLabel "Komplexität"@de ;
+  skos:prefLabel "Complexity"@en ;
+  skos:definition "Mit wie verwickelten Gegenständen kommt das Element zurecht?"@de ;
+  skos:definition "How complex a subject matter can the element handle?"@en ;
+  skos:notation "komplexitaet" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/sprachanforderung> a skos:Concept ;
+  skos:prefLabel "Sprachliche Anforderung"@de ;
+  skos:prefLabel "Language demand"@en ;
+  skos:definition "Was wird sprachlich verlangt?"@de ;
+  skos:definition "What is required in terms of language?"@en ;
+  skos:notation "sprachanforderung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/sprachanforderung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zerlegbarkeit> a skos:Concept ;
+  skos:prefLabel "Zerlegbarkeit des Themas"@de ;
+  skos:prefLabel "Divisibility of the topic"@en ;
+  skos:definition "Braucht das Element ein Thema, das sich in Teile zerlegen lässt?"@de ;
+  skos:definition "Does the element need a topic that can be divided into parts?"@en ;
+  skos:notation "zerlegbarkeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/strittigkeit> a skos:Concept ;
+  skos:prefLabel "Strittigkeit"@de ;
+  skos:prefLabel "Controversiality"@en ;
+  skos:definition "Welche Art von Sache braucht das Element?"@de ;
+  skos:definition "What kind of subject matter does the element need?"@en ;
+  skos:notation "strittigkeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/strittigkeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/entdeckbarkeit> a skos:Concept ;
+  skos:prefLabel "Entdeckbarkeit"@de ;
+  skos:prefLabel "Discoverability"@en ;
+  skos:definition "Verlangt das Element einen Inhalt, den man selbst herausfinden kann? Kern nur, wenn es sonst nicht funktioniert."@de ;
+  skos:definition "Does the element require content that learners can find out for themselves? Core only if it would not work otherwise."@en ;
+  skos:notation "entdeckbarkeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/entdeckbarkeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernfunktion> a skos:Concept ;
+  skos:prefLabel "Funktion im Lernprozess"@de ;
+  skos:prefLabel "Function in the learning process"@en ;
+  skos:definition "Welche Funktion im Lernprozess erfüllt das Element?"@de ;
+  skos:definition "What function in the learning process does the element serve?"@en ;
+  skos:notation "lernfunktion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernfunktion/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/stundenfunktion> a skos:Concept ;
+  skos:prefLabel "Stelle im Lernweg"@de ;
+  skos:prefLabel "Position in the learning path"@en ;
+  skos:definition "An welcher Stelle im Lernweg passt das Element?"@de ;
+  skos:definition "At which point in the learning path does the element fit?"@en ;
+  skos:notation "stundenfunktion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/voraussetzung> a skos:Concept ;
+  skos:prefLabel "Was vorher da sein muss"@de ;
+  skos:prefLabel "What must be in place beforehand"@en ;
+  skos:definition "Welcher Lernzustand muss vorher erreicht sein?"@de ;
+  skos:definition "What learning state must have been reached beforehand?"@en ;
+  skos:notation "voraussetzung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/voraussetzung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/wirkung> a skos:Concept ;
+  skos:prefLabel "Was danach da ist"@de ;
+  skos:prefLabel "What is in place afterwards"@en ;
+  skos:definition "Welcher Lernzustand ist danach erreicht?"@de ;
+  skos:definition "What learning state has been reached afterwards?"@en ;
+  skos:notation "wirkung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ziel-und-anspruch> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/wirkung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/ausgangspunkt> a skos:Concept ;
+  skos:prefLabel "Ausgangspunkt"@de ;
+  skos:prefLabel "Starting point"@en ;
+  skos:definition "Wovon geht die Hauptarbeit aus?"@de ;
+  skos:definition "What does the main work start from?"@en ;
+  skos:notation "ausgangspunkt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/ausgangspunkt/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/anlass> a skos:Concept ;
+  skos:prefLabel "Anlass"@de ;
+  skos:prefLabel "Occasion"@en ;
+  skos:definition "Woraus entsteht die Stunde?"@de ;
+  skos:definition "What does the lesson arise from?"@en ;
+  skos:notation "anlass" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/anlass/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/aufhaenger> a skos:Concept ;
+  skos:prefLabel "Anstoß am Anfang"@de ;
+  skos:prefLabel "Initial stimulus"@en ;
+  skos:definition "Wodurch stößt das Element das Lernen an?"@de ;
+  skos:definition "How does the element spark learning?"@en ;
+  skos:notation "aufhaenger" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/problemfunktion> a skos:Concept ;
+  skos:prefLabel "Rolle eines Problems oder Falls"@de ;
+  skos:prefLabel "Role of a problem or case"@en ;
+  skos:definition "Welche Rolle spielt ein Problem oder Fall?"@de ;
+  skos:definition "What role does a problem or case play?"@en ;
+  skos:notation "problemfunktion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/problemfunktion/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/erkenntnisweg> a skos:Concept ;
+  skos:prefLabel "Weg zum neuen Wissen"@de ;
+  skos:prefLabel "Path to new knowledge"@en ;
+  skos:definition "Wie kommen die Lernenden zu neuem Wissen?"@de ;
+  skos:definition "How do learners arrive at new knowledge?"@en ;
+  skos:notation "erkenntnisweg" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/erkenntnisweg/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/reihenfolge> a skos:Concept ;
+  skos:prefLabel "Erklären oder Tun zuerst"@de ;
+  skos:prefLabel "Explaining or doing first"@en ;
+  skos:definition "Was kommt bei der Hauptsache zuerst?"@de ;
+  skos:definition "What comes first in the main part?"@en ;
+  skos:notation "reihenfolge" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/untersuchung> a skos:Concept ;
+  skos:prefLabel "Anteil an einer Untersuchung"@de ;
+  skos:prefLabel "Share in an investigation"@en ;
+  skos:definition "Welchen Teil einer Untersuchung übernehmen die Lernenden?"@de ;
+  skos:definition "Which part of an investigation do learners take on?"@en ;
+  skos:notation "untersuchung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/untersuchung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/input> a skos:Concept ;
+  skos:prefLabel "Neuer Input"@de ;
+  skos:prefLabel "New input"@en ;
+  skos:definition "Wie viel neuen Input gibt das Element?"@de ;
+  skos:definition "How much new input does the element provide?"@en ;
+  skos:notation "input" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/wissensquelle> a skos:Concept ;
+  skos:prefLabel "Woher das Wissen kommt"@de ;
+  skos:prefLabel "Where the knowledge comes from"@en ;
+  skos:definition "Woher kommt das Wissen, mit dem gearbeitet wird?"@de ;
+  skos:definition "Where does the knowledge that is worked with come from?"@en ;
+  skos:notation "wissensquelle" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/fehlvorstellungen> a skos:Concept ;
+  skos:prefLabel "Falsche Vorstellungen"@de ;
+  skos:prefLabel "Misconceptions"@en ;
+  skos:definition "Arbeitet das Element gezielt mit falschen Vorstellungen oder Fehlern?"@de ;
+  skos:definition "Does the element deliberately work with misconceptions or errors?"@en ;
+  skos:notation "fehlvorstellungen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/fehlvorstellungen/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/aktivierung> a skos:Concept ;
+  skos:prefLabel "Vorwissen aufgreifen"@de ;
+  skos:prefLabel "Drawing on prior knowledge"@en ;
+  skos:definition "Greift das Element Vorwissen ausdrücklich auf?"@de ;
+  skos:definition "Does the element explicitly draw on prior knowledge?"@en ;
+  skos:notation "aktivierung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivierung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/vorlauf> a skos:Concept ;
+  skos:prefLabel "Vorbereitung vor der Stunde"@de ;
+  skos:prefLabel "Preparation before the lesson"@en ;
+  skos:definition "Setzt das Element voraus, dass die Lernenden vorher selbst Inhalt aufnehmen?"@de ;
+  skos:definition "Does the element require learners to take in content on their own beforehand?"@en ;
+  skos:notation "vorlauf" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/vorlauf/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/erfahrungslernen> a skos:Concept ;
+  skos:prefLabel "Lernen durch Erfahrung"@de ;
+  skos:prefLabel "Experiential learning"@en ;
+  skos:definition "Lernen die Lernenden durch eigenes Tun oder Erleben?"@de ;
+  skos:definition "Do learners learn through their own doing or experiencing?"@en ;
+  skos:notation "erfahrungslernen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/reflexion> a skos:Concept ;
+  skos:prefLabel "Nachdenken über"@de ;
+  skos:prefLabel "Reflecting on"@en ;
+  skos:definition "Worüber wird nachgedacht?"@de ;
+  skos:definition "What is reflected on?"@en ;
+  skos:notation "reflexion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/reflexion/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/transfer> a skos:Concept ;
+  skos:prefLabel "Übertragung"@de ;
+  skos:prefLabel "Transfer"@en ;
+  skos:definition "Wird das Gelernte übertragen?"@de ;
+  skos:definition "Is what has been learned transferred?"@en ;
+  skos:notation "transfer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/transfer/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/uebung> a skos:Concept ;
+  skos:prefLabel "Rolle des Übens"@de ;
+  skos:prefLabel "Role of practice"@en ;
+  skos:definition "Welche Rolle spielt Üben?"@de ;
+  skos:definition "What role does practice play?"@en ;
+  skos:notation "uebung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/uebung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/verteilung> a skos:Concept ;
+  skos:prefLabel "Verteilung über die Zeit"@de ;
+  skos:prefLabel "Distribution over time"@en ;
+  skos:definition "Findet es an einem Termin statt oder kehrt es wieder?"@de ;
+  skos:definition "Does it take place in one session or does it recur?"@en ;
+  skos:notation "verteilung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/aufgabenmischung> a skos:Concept ;
+  skos:prefLabel "Mischung der Aufgaben"@de ;
+  skos:prefLabel "Mixing of tasks"@en ;
+  skos:definition "Folgen gleichartige oder gemischte Aufgaben aufeinander?"@de ;
+  skos:definition "Do similar or mixed tasks follow one another?"@en ;
+  skos:notation "aufgabenmischung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/ansatz> a skos:Concept ;
+  skos:prefLabel "Ansatzfeld"@de ;
+  skos:prefLabel "Approach field"@en ;
+  skos:definition "Welchem Feld lässt sich das Vorgehen zuordnen?"@de ;
+  skos:definition "Which field can the approach be assigned to?"@en ;
+  skos:notation "ansatz" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-anstoss-und-weg-zum-wissen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/hauptarbeitsform> a skos:Concept ;
+  skos:prefLabel "Hauptarbeitsform"@de ;
+  skos:prefLabel "Main mode of work"@en ;
+  skos:definition "Was tun die Lernenden die meiste Zeit?"@de ;
+  skos:definition "What do learners do most of the time?"@en ;
+  skos:notation "hauptarbeitsform" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/hauptarbeitsform/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/handlung> a skos:Concept ;
+  skos:prefLabel "Lernhandlung"@de ;
+  skos:prefLabel "Learning action"@en ;
+  skos:definition "Welche beobachtbaren Handlungen der Lernenden tragen das Element? Höchstens drei als Kern."@de ;
+  skos:definition "Which observable actions of learners carry the element? At most three as core."@en ;
+  skos:notation "handlung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/handlung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/handlungsfolge> a skos:Concept ;
+  skos:prefLabel "Handlungsfolge"@de ;
+  skos:prefLabel "Sequence of activities"@en ;
+  skos:definition "Welche Tätigkeiten der Lernenden folgen im Element aufeinander? In der Reihenfolge nennen."@de ;
+  skos:definition "Which activities of learners follow one another in the element? List them in order."@en ;
+  skos:notation "handlungsfolge" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/facharbeitsweise> a skos:Concept ;
+  skos:prefLabel "Fachliche Arbeitsweise"@de ;
+  skos:prefLabel "Subject-specific way of working"@en ;
+  skos:definition "Welche fachtypische Arbeitsweise trägt die Stunde?"@de ;
+  skos:definition "Which subject-specific way of working carries the lesson?"@en ;
+  skos:notation "facharbeitsweise" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/facharbeitsweise/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/aktivitaet> a skos:Concept ;
+  skos:prefLabel "Aktivitätsmodus"@de ;
+  skos:prefLabel "Activity mode"@en ;
+  skos:definition "Was tun die Lernenden mit dem Inhalt überwiegend?"@de ;
+  skos:definition "What do learners mainly do with the content?"@en ;
+  skos:notation "aktivitaet" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/kreativitaet> a skos:Concept ;
+  skos:prefLabel "Eigenes"@de ;
+  skos:prefLabel "Own contribution"@en ;
+  skos:definition "Wie viel Eigenes entsteht?"@de ;
+  skos:definition "How much original work is produced?"@en ;
+  skos:notation "kreativitaet" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/kreativitaet/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/arbeitsgegenstand> a skos:Concept ;
+  skos:prefLabel "Arbeitsgegenstand"@de ;
+  skos:prefLabel "Object of work"@en ;
+  skos:definition "Woran hängt die meiste Arbeitszeit?"@de ;
+  skos:definition "What does most of the working time revolve around?"@en ;
+  skos:notation "arbeitsgegenstand" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsgegenstand/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/ausdruck> a skos:Concept ;
+  skos:prefLabel "Form des Arbeitens"@de ;
+  skos:prefLabel "Form of work"@en ;
+  skos:definition "In welcher Form arbeiten oder antworten die Lernenden hauptsächlich?"@de ;
+  skos:definition "In what form do learners mainly work or respond?"@en ;
+  skos:notation "ausdruck" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/repraesentation> a skos:Concept ;
+  skos:prefLabel "Darstellungsebene"@de ;
+  skos:prefLabel "Level of representation"@en ;
+  skos:definition "Auf welcher Ebene wird gearbeitet?"@de ;
+  skos:definition "At which level is the work done?"@en ;
+  skos:notation "repraesentation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/repraesentation/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/diskurs> a skos:Concept ;
+  skos:prefLabel "Gespräch untereinander"@de ;
+  skos:prefLabel "Discussion among learners"@en ;
+  skos:definition "Wie viel wird miteinander verhandelt?"@de ;
+  skos:definition "How much is negotiated among learners?"@en ;
+  skos:notation "diskurs" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/diskurs/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/perspektiven> a skos:Concept ;
+  skos:prefLabel "Sichtweisen"@de ;
+  skos:prefLabel "Perspectives"@en ;
+  skos:definition "Werden Sichtweisen gewechselt?"@de ;
+  skos:definition "Are perspectives changed?"@en ;
+  skos:notation "perspektiven" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/perspektiven/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/weltbezug> a skos:Concept ;
+  skos:prefLabel "Weltbezug"@de ;
+  skos:prefLabel "Relation to the world"@en ;
+  skos:definition "Womit setzen sich die Lernenden auseinander?"@de ;
+  skos:definition "What do learners engage with?"@en ;
+  skos:notation "weltbezug" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/weltbezug/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/praxis> a skos:Concept ;
+  skos:prefLabel "Praxisnähe"@de ;
+  skos:prefLabel "Closeness to practice"@en ;
+  skos:definition "Wie nah ist die Hauptarbeit am Handeln?"@de ;
+  skos:definition "How close is the main work to real action?"@en ;
+  skos:notation "praxis" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/praxis/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/anwendungsfeld> a skos:Concept ;
+  skos:prefLabel "Bezug zur Wirklichkeit"@de ;
+  skos:prefLabel "Connection to real life"@en ;
+  skos:definition "Woher kommt der Bezug zur Wirklichkeit?"@de ;
+  skos:definition "Where does the connection to real life come from?"@en ;
+  skos:notation "anwendungsfeld" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/anwendungsfeld/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/spielform> a skos:Concept ;
+  skos:prefLabel "Spiel oder Simulation"@de ;
+  skos:prefLabel "Game or simulation"@en ;
+  skos:definition "Welche Rolle spielt ein Spiel?"@de ;
+  skos:definition "What role does a game play?"@en ;
+  skos:notation "spielform" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/spielform/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/verfahren> a skos:Concept ;
+  skos:prefLabel "Unterrichtsverfahren"@de ;
+  skos:prefLabel "Teaching technique"@en ;
+  skos:definition "Zu welcher Gruppe von Verfahren gehört das Element?"@de ;
+  skos:definition "Which group of techniques does the element belong to?"@en ;
+  skos:notation "verfahren" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-taetigkeit-und-gegenstand> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/verfahren/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/anleitung> a skos:Concept ;
+  skos:prefLabel "Anleitungsgrad"@de ;
+  skos:prefLabel "Degree of guidance"@en ;
+  skos:definition "Wie viel wird vorgegeben, bevor die Lernenden arbeiten?"@de ;
+  skos:definition "How much is specified before learners start working?"@en ;
+  skos:notation "anleitung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/anleitung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/entscheidungsrecht> a skos:Concept ;
+  skos:prefLabel "Entscheidungsrecht insgesamt"@de ;
+  skos:prefLabel "Overall decision-making authority"@en ;
+  skos:definition "Wer entscheidet über Thema, Weg oder Produkt?"@de ;
+  skos:definition "Who decides on topic, approach or product?"@en ;
+  skos:notation "entscheidungsrecht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/entscheidungsrecht/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/themenwahl> a skos:Concept ;
+  skos:prefLabel "Wahl von Thema oder Frage"@de ;
+  skos:prefLabel "Choice of topic or question"@en ;
+  skos:definition "Wer bestimmt Thema oder Frage?"@de ;
+  skos:definition "Who determines the topic or question?"@en ;
+  skos:notation "themenwahl" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/themenwahl/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/loesungsweg> a skos:Concept ;
+  skos:prefLabel "Vorgabe des Wegs"@de ;
+  skos:prefLabel "Specification of the approach"@en ;
+  skos:definition "Wie fest ist der Lösungs- oder Arbeitsweg vorgegeben?"@de ;
+  skos:definition "How firmly is the solution or working approach specified?"@en ;
+  skos:notation "loesungsweg" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/loesungsweg/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/ablaufwahl> a skos:Concept ;
+  skos:prefLabel "Wahl von Reihenfolge und Tempo"@de ;
+  skos:prefLabel "Choice of sequence and pace"@en ;
+  skos:definition "Wer bestimmt Reihenfolge und Tempo?"@de ;
+  skos:definition "Who determines sequence and pace?"@en ;
+  skos:notation "ablaufwahl" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/ablaufwahl/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/problemstruktur> a skos:Concept ;
+  skos:prefLabel "Offenheit des Ergebnisses"@de ;
+  skos:prefLabel "Openness of the outcome"@en ;
+  skos:definition "Welche Art Lösung verlangt die Hauptaufgabe?"@de ;
+  skos:definition "What kind of solution does the main task require?"@en ;
+  skos:notation "problemstruktur" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rolle> a skos:Concept ;
+  skos:prefLabel "Rolle der Lehrkraft"@de ;
+  skos:prefLabel "Role of the teacher"@en ;
+  skos:definition "Was tut die Lehrkraft überwiegend?"@de ;
+  skos:definition "What does the teacher mainly do?"@en ;
+  skos:notation "rolle" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/regelung> a skos:Concept ;
+  skos:prefLabel "Festigkeit des Ablaufs"@de ;
+  skos:prefLabel "Fixedness of the procedure"@en ;
+  skos:definition "Wie fest ist der Ablauf vorgegeben?"@de ;
+  skos:definition "How firmly is the procedure specified?"@en ;
+  skos:notation "regelung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/regelung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernwegorganisation> a skos:Concept ;
+  skos:prefLabel "Ordnung der Arbeit im Ganzen"@de ;
+  skos:prefLabel "Overall organization of work"@en ;
+  skos:definition "Wie ist die Arbeit im Ganzen geordnet?"@de ;
+  skos:definition "How is the work organized as a whole?"@en ;
+  skos:notation "lernwegorganisation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernwegorganisation/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/phasenfolge> a skos:Concept ;
+  skos:prefLabel "Eigener Ablauf"@de ;
+  skos:prefLabel "Built-in sequence"@en ;
+  skos:definition "Bringt das Element einen eigenen Ablauf mit?"@de ;
+  skos:definition "Does the element come with its own sequence?"@en ;
+  skos:notation "phasenfolge" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-wer-bestimmt> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/phasenfolge/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/sozialform> a skos:Concept ;
+  skos:prefLabel "Sozialform"@de ;
+  skos:prefLabel "Grouping format"@en ;
+  skos:definition "Welche Sozialform hat die Hauptarbeit?"@de ;
+  skos:definition "What grouping format does the main work use?"@en ;
+  skos:notation "sozialform" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialform/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/wer-mit-wem> a skos:Concept ;
+  skos:prefLabel "Wer arbeitet mit wem"@de ;
+  skos:prefLabel "Who works with whom"@en ;
+  skos:definition "Wer arbeitet hauptsächlich mit wem?"@de ;
+  skos:definition "Who mainly works with whom?"@en ;
+  skos:notation "wer-mit-wem" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/wer-mit-wem/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/sozialformwechsel> a skos:Concept ;
+  skos:prefLabel "Wechsel der Sozialform"@de ;
+  skos:prefLabel "Change of grouping format"@en ;
+  skos:definition "Wie wechselt die Sozialform?"@de ;
+  skos:definition "How does the grouping format change?"@en ;
+  skos:notation "sozialformwechsel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zusammenarbeit> a skos:Concept ;
+  skos:prefLabel "Bedeutung der Zusammenarbeit"@de ;
+  skos:prefLabel "Role of collaboration"@en ;
+  skos:definition "Welche Rolle spielt das gemeinsame Arbeiten?"@de ;
+  skos:definition "What role does working together play?"@en ;
+  skos:notation "zusammenarbeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenarbeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/abhaengigkeit> a skos:Concept ;
+  skos:prefLabel "Gegenseitige Abhängigkeit"@de ;
+  skos:prefLabel "Interdependence"@en ;
+  skos:definition "Brauchen die Lernenden einander, um fertig zu werden?"@de ;
+  skos:definition "Do learners need each other to finish?"@en ;
+  skos:notation "abhaengigkeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/abhaengigkeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernendenrolle> a skos:Concept ;
+  skos:prefLabel "Rollen der Lernenden"@de ;
+  skos:prefLabel "Learner roles"@en ;
+  skos:definition "Übernehmen die Lernenden besondere Rollen?"@de ;
+  skos:definition "Do learners take on special roles?"@en ;
+  skos:notation "lernendenrolle" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernendenrolle/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/arbeitsteilung> a skos:Concept ;
+  skos:prefLabel "Arbeitsteilung"@de ;
+  skos:prefLabel "Division of labor"@en ;
+  skos:definition "Bearbeiten Gruppen Gleiches oder Verschiedenes?"@de ;
+  skos:definition "Do groups work on the same or different things?"@en ;
+  skos:notation "arbeitsteilung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/informationsverteilung> a skos:Concept ;
+  skos:prefLabel "Verteilung der Information"@de ;
+  skos:prefLabel "Distribution of information"@en ;
+  skos:definition "Wer hat welche Information?"@de ;
+  skos:definition "Who has which information?"@en ;
+  skos:notation "informationsverteilung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsverteilung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/informationsfluss> a skos:Concept ;
+  skos:prefLabel "Fluss der Information"@de ;
+  skos:prefLabel "Flow of information"@en ;
+  skos:definition "Wie fließen Informationen zwischen den Beteiligten?"@de ;
+  skos:definition "How does information flow between participants?"@en ;
+  skos:notation "informationsfluss" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/informationsfluss/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/wechselprinzip> a skos:Concept ;
+  skos:prefLabel "Was wechselt"@de ;
+  skos:prefLabel "What rotates"@en ;
+  skos:definition "Was wechselt während der Arbeit?"@de ;
+  skos:definition "What changes during the work?"@en ;
+  skos:notation "wechselprinzip" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/wechselprinzip/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/beteiligung> a skos:Concept ;
+  skos:prefLabel "Gleichzeitige Beteiligung"@de ;
+  skos:prefLabel "Simultaneous participation"@en ;
+  skos:definition "Wer ist gleichzeitig aktiv?"@de ;
+  skos:definition "Who is active at the same time?"@en ;
+  skos:notation "beteiligung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/beteiligung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppenbildung> a skos:Concept ;
+  skos:prefLabel "Bildung der Gruppen"@de ;
+  skos:prefLabel "Group formation"@en ;
+  skos:definition "Wie finden Paare oder Gruppen zusammen?"@de ;
+  skos:definition "How do pairs or groups come together?"@en ;
+  skos:notation "gruppenbildung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppenbildung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zusammenfuehrung> a skos:Concept ;
+  skos:prefLabel "Umgang mit den Beiträgen"@de ;
+  skos:prefLabel "Handling of contributions"@en ;
+  skos:definition "Was geschieht mit den einzelnen Beiträgen?"@de ;
+  skos:definition "What happens to the individual contributions?"@en ;
+  skos:notation "zusammenfuehrung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zusammenfuehrung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/ergebnistraeger> a skos:Concept ;
+  skos:prefLabel "Wessen Ergebnis"@de ;
+  skos:prefLabel "Whose result"@en ;
+  skos:definition "Wessen Ergebnis steht am Ende?"@de ;
+  skos:definition "Whose result is there at the end?"@en ;
+  skos:notation "ergebnistraeger" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/ergebnistraeger/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/bewegungsmuster> a skos:Concept ;
+  skos:prefLabel "Bewegung im Raum"@de ;
+  skos:prefLabel "Movement in the room"@en ;
+  skos:definition "Bewegen sich die Lernenden im Raum?"@de ;
+  skos:definition "Do learners move around the room?"@en ;
+  skos:notation "bewegungsmuster" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-zusammenarbeit> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/bewegungsmuster/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/stundenprodukt> a skos:Concept ;
+  skos:prefLabel "Ergebnis der Hauptarbeit"@de ;
+  skos:prefLabel "Result of the main work"@en ;
+  skos:definition "Was steht am Ende der Hauptarbeit?"@de ;
+  skos:definition "What is there at the end of the main work?"@en ;
+  skos:notation "stundenprodukt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/produktart> a skos:Concept ;
+  skos:prefLabel "Art des Ergebnisses"@de ;
+  skos:prefLabel "Type of result"@en ;
+  skos:definition "Welches Ergebnis entsteht?"@de ;
+  skos:definition "What result is produced?"@en ;
+  skos:notation "produktart" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/produktart/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/darstellungsform> a skos:Concept ;
+  skos:prefLabel "Form des Festhaltens"@de ;
+  skos:prefLabel "Form of recording"@en ;
+  skos:definition "Worin wird das Ergebnis festgehalten?"@de ;
+  skos:definition "Where is the result recorded?"@en ;
+  skos:notation "darstellungsform" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/darstellungsform/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/sicherung> a skos:Concept ;
+  skos:prefLabel "Sicherung des Ergebnisses"@de ;
+  skos:prefLabel "Consolidation of results"@en ;
+  skos:definition "Wie und wann werden Ergebnisse geprüft oder festgehalten?"@de ;
+  skos:definition "How and when are results checked or recorded?"@en ;
+  skos:notation "sicherung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/oeffentlichkeit> a skos:Concept ;
+  skos:prefLabel "Wer das Ergebnis sieht"@de ;
+  skos:prefLabel "Who sees the result"@en ;
+  skos:definition "Wer sieht das Ergebnis der Einzelnen?"@de ;
+  skos:definition "Who sees the results of individuals?"@en ;
+  skos:notation "oeffentlichkeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/oeffentlichkeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/exposition> a skos:Concept ;
+  skos:prefLabel "Wie sehr sich Einzelne zeigen"@de ;
+  skos:prefLabel "How much individuals expose themselves"@en ;
+  skos:definition "Was müssen Einzelne vor anderen von sich zeigen?"@de ;
+  skos:definition "What do individuals have to reveal about themselves in front of others?"@en ;
+  skos:notation "exposition" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/exposition/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldung> a skos:Concept ;
+  skos:prefLabel "Wer Rückmeldung gibt"@de ;
+  skos:prefLabel "Who gives feedback"@en ;
+  skos:definition "Wer gibt Rückmeldung?"@de ;
+  skos:definition "Who gives feedback?"@en ;
+  skos:notation "rueckmeldung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldeform> a skos:Concept ;
+  skos:prefLabel "Form der Rückmeldung"@de ;
+  skos:prefLabel "Form of feedback"@en ;
+  skos:definition "Wie wird Rückmeldung gegeben?"@de ;
+  skos:definition "How is feedback given?"@en ;
+  skos:notation "rueckmeldeform" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldeform/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldezeit> a skos:Concept ;
+  skos:prefLabel "Zeitpunkt der Rückmeldung"@de ;
+  skos:prefLabel "Timing of feedback"@en ;
+  skos:definition "Wann kommt die Rückmeldung?"@de ;
+  skos:definition "When does the feedback come?"@en ;
+  skos:notation "rueckmeldezeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldezeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldebezug> a skos:Concept ;
+  skos:prefLabel "Bezug der Rückmeldung"@de ;
+  skos:prefLabel "Focus of feedback"@en ;
+  skos:definition "Worauf bezieht sich die Rückmeldung?"@de ;
+  skos:definition "What does the feedback refer to?"@en ;
+  skos:notation "rueckmeldebezug" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldebezug/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldegehalt> a skos:Concept ;
+  skos:prefLabel "Gehalt der Rückmeldung"@de ;
+  skos:prefLabel "Content of feedback"@en ;
+  skos:definition "Was sagt die Rückmeldung?"@de ;
+  skos:definition "What does the feedback say?"@en ;
+  skos:notation "rueckmeldegehalt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/rueckmeldenutzung> a skos:Concept ;
+  skos:prefLabel "Nutzung der Rückmeldung"@de ;
+  skos:prefLabel "Use of feedback"@en ;
+  skos:definition "Was geschieht mit der Rückmeldung?"@de ;
+  skos:definition "What happens with the feedback?"@en ;
+  skos:notation "rueckmeldenutzung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldenutzung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/beurteilung> a skos:Concept ;
+  skos:prefLabel "Zweck der Leistungsschau"@de ;
+  skos:prefLabel "Purpose of looking at performance"@en ;
+  skos:definition "Wozu wird eine Leistung angeschaut?"@de ;
+  skos:definition "What is performance looked at for?"@en ;
+  skos:notation "beurteilung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/beurteilung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/bezugsnorm> a skos:Concept ;
+  skos:prefLabel "Maßstab"@de ;
+  skos:prefLabel "Reference norm"@en ;
+  skos:definition "Woran wird eine Leistung gemessen?"@de ;
+  skos:definition "Against what is performance measured?"@en ;
+  skos:notation "bezugsnorm" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/bezugsnorm/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/nachweisart> a skos:Concept ;
+  skos:prefLabel "Art des Nachweises"@de ;
+  skos:prefLabel "Type of evidence"@en ;
+  skos:definition "Woran sieht man, was gelernt wurde?"@de ;
+  skos:definition "How can one tell what has been learned?"@en ;
+  skos:notation "nachweisart" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/nachweisart/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/nachbereitung> a skos:Concept ;
+  skos:prefLabel "Weiterarbeit danach"@de ;
+  skos:prefLabel "Follow-up work"@en ;
+  skos:definition "Geht die Arbeit nach der Stunde weiter?"@de ;
+  skos:definition "Does the work continue after the lesson?"@en ;
+  skos:notation "nachbereitung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-ergebnis-und-rueckmeldung> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/nachbereitung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/unterschied> a skos:Concept ;
+  skos:prefLabel "Worin sich Lernende unterscheiden"@de ;
+  skos:prefLabel "How learners differ"@en ;
+  skos:definition "Welche Unterschiede zwischen Lernenden fängt das Element gut auf?"@de ;
+  skos:definition "Which differences between learners does the element accommodate well?"@en ;
+  skos:notation "unterschied" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/unterschied/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zielstruktur> a skos:Concept ;
+  skos:prefLabel "Gleiches Ziel für alle"@de ;
+  skos:prefLabel "Same goal for all"@en ;
+  skos:definition "Welche Zielstruktur trägt das Element?"@de ;
+  skos:definition "Which goal structure does the element support?"@en ;
+  skos:notation "zielstruktur" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zielstruktur/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/differenzierungsart> a skos:Concept ;
+  skos:prefLabel "Was verschieden ist"@de ;
+  skos:prefLabel "What varies"@en ;
+  skos:definition "Worin lässt das Element Unterschiede zu, ohne dass man es umbauen muss?"@de ;
+  skos:definition "In what respects does the element allow for differences without having to be restructured?"@en ;
+  skos:notation "differenzierungsart" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zuweisung> a skos:Concept ;
+  skos:prefLabel "Wer teilt zu"@de ;
+  skos:prefLabel "Who assigns"@en ;
+  skos:definition "Wer entscheidet, wer was bekommt?"@de ;
+  skos:definition "Who decides who gets what?"@en ;
+  skos:notation "zuweisung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernstandskenntnis> a skos:Concept ;
+  skos:prefLabel "Kenntnis des Lernstands"@de ;
+  skos:prefLabel "Knowledge of learning level"@en ;
+  skos:definition "Welche Angaben zum Lernstand liefert das Element?"@de ;
+  skos:definition "What information on learning level does the element provide?"@en ;
+  skos:notation "lernstandskenntnis" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernstandskenntnis/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/unterstuetzung> a skos:Concept ;
+  skos:prefLabel "Enge der Hilfe"@de ;
+  skos:prefLabel "Intensity of support"@en ;
+  skos:definition "Wie eng ist die Hilfe?"@de ;
+  skos:definition "How close is the support?"@en ;
+  skos:notation "unterstuetzung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/unterstuetzung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/hilfefunktion> a skos:Concept ;
+  skos:prefLabel "Funktion der Hilfe"@de ;
+  skos:prefLabel "Function of support"@en ;
+  skos:definition "Wobei hilft das Element den Lernenden?"@de ;
+  skos:definition "What does the element help learners with?"@en ;
+  skos:notation "hilfefunktion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/heterogenitaet> a skos:Concept ;
+  skos:prefLabel "Verschiedenheit der Gruppe"@de ;
+  skos:prefLabel "Diversity of the group"@en ;
+  skos:definition "Mit welcher Lerngruppe kommt das Element zurecht?"@de ;
+  skos:definition "What kind of learning group can the element handle?"@en ;
+  skos:notation "heterogenitaet" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/vorwissen> a skos:Concept ;
+  skos:prefLabel "Vorwissen"@de ;
+  skos:prefLabel "Prior knowledge"@en ;
+  skos:definition "Wie viel Vorwissen setzt das Element voraus, oder bringt die Teilgruppe mit?"@de ;
+  skos:definition "How much prior knowledge does the element require, or does the subgroup bring?"@en ;
+  skos:notation "vorwissen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/vorwissen/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/selbststaendigkeit> a skos:Concept ;
+  skos:prefLabel "Selbstständigkeit"@de ;
+  skos:prefLabel "Independence"@en ;
+  skos:definition "Wie viel Übung im selbstständigen Arbeiten setzt das Element voraus?"@de ;
+  skos:definition "How much practice in independent work does the element require?"@en ;
+  skos:notation "selbststaendigkeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/konzentration> a skos:Concept ;
+  skos:prefLabel "Ausdauer"@de ;
+  skos:prefLabel "Stamina"@en ;
+  skos:definition "Wie lange müssen Lernende am Stück bei einer Sache bleiben?"@de ;
+  skos:definition "How long do learners have to stay with one thing at a stretch?"@en ;
+  skos:notation "konzentration" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/motivation> a skos:Concept ;
+  skos:prefLabel "Ausgangslage Motivation"@de ;
+  skos:prefLabel "Initial motivation"@en ;
+  skos:definition "Zu welcher Ausgangslage passt das Element?"@de ;
+  skos:definition "Which starting situation does the element suit?"@en ;
+  skos:notation "motivation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/motivation/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/zugangsvoraussetzung> a skos:Concept ;
+  skos:prefLabel "Was man können muss, um mitzumachen"@de ;
+  skos:prefLabel "What you need to be able to do to take part"@en ;
+  skos:definition "Was müssen Lernende können, damit sie überhaupt mitmachen können?"@de ;
+  skos:definition "What must learners be able to do to take part at all?"@en ;
+  skos:notation "zugangsvoraussetzung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/zugangsvoraussetzung/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/gruppensituation> a skos:Concept ;
+  skos:prefLabel "Lage der Gruppe"@de ;
+  skos:prefLabel "Group situation"@en ;
+  skos:definition "Zu welcher Lage der Gruppe passt das Element?"@de ;
+  skos:definition "Which group situation does the element suit?"@en ;
+  skos:notation "gruppensituation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-unterschiede-in-der-lerngruppe> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/gruppensituation/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/granularitaet> a skos:Concept ;
+  skos:prefLabel "Größe"@de ;
+  skos:prefLabel "Size"@en ;
+  skos:definition "Wie viel Zeit nimmt das Element ein?"@de ;
+  skos:definition "How much time does the element take?"@en ;
+  skos:notation "granularitaet" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/granularitaet/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/einsatzstelle> a skos:Concept ;
+  skos:prefLabel "Stelle im Ablauf"@de ;
+  skos:prefLabel "Position in the sequence"@en ;
+  skos:definition "Wo in einem Ablauf steht das Element?"@de ;
+  skos:definition "Where in a sequence does the element come?"@en ;
+  skos:notation "einsatzstelle" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/einsatzstelle/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/material> a skos:Concept ;
+  skos:prefLabel "Material"@de ;
+  skos:prefLabel "Material"@en ;
+  skos:definition "Womit wird hauptsächlich gearbeitet?"@de ;
+  skos:definition "What is mainly worked with?"@en ;
+  skos:notation "material" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/material/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/lernort> a skos:Concept ;
+  skos:prefLabel "Lernort"@de ;
+  skos:prefLabel "Learning location"@en ;
+  skos:definition "Wo findet das Element statt?"@de ;
+  skos:definition "Where does the element take place?"@en ;
+  skos:notation "lernort" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/lernort/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/raumbedarf> a skos:Concept ;
+  skos:prefLabel "Platzbedarf"@de ;
+  skos:prefLabel "Space requirements"@en ;
+  skos:definition "Welchen Platz braucht das Element?"@de ;
+  skos:definition "What space does the element need?"@en ;
+  skos:notation "raumbedarf" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/raumbedarf/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/raumzeit> a skos:Concept ;
+  skos:prefLabel "Ort und Zeit gemeinsam"@de ;
+  skos:prefLabel "Shared place and time"@en ;
+  skos:definition "Arbeiten alle zur gleichen Zeit am gleichen Ort?"@de ;
+  skos:definition "Does everyone work at the same time in the same place?"@en ;
+  skos:notation "raumzeit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/technik> a skos:Concept ;
+  skos:prefLabel "Geräte"@de ;
+  skos:prefLabel "Devices"@en ;
+  skos:definition "Welche Geräte braucht das Element?"@de ;
+  skos:definition "What devices does the element need?"@en ;
+  skos:notation "technik" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/ki-rolle> a skos:Concept ;
+  skos:prefLabel "Rolle einer KI"@de ;
+  skos:prefLabel "Role of AI"@en ;
+  skos:definition "Welche Rolle hat eine KI?"@de ;
+  skos:definition "What role does an AI play?"@en ;
+  skos:notation "ki-rolle" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/ki-rolle/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/bildungsstufe> a skos:Concept ;
+  skos:prefLabel "Bildungsstufe"@de ;
+  skos:prefLabel "Educational level"@en ;
+  skos:definition "Für welche Bildungsstufen ist das Element besonders geeignet? Passt es überall gleich gut, leere Liste."@de ;
+  skos:definition "For which educational levels is the element particularly suitable? If it fits all equally well, leave the list empty."@en ;
+  skos:notation "bildungsstufe" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/bildungsstufe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/fachbereich> a skos:Concept ;
+  skos:prefLabel "Fachbereich"@de ;
+  skos:prefLabel "Subject area"@en ;
+  skos:definition "Für welche Fachbereiche ist das Element besonders geeignet? Passt es überall gleich gut, nur uebergreifend."@de ;
+  skos:definition "For which subject areas is the element particularly suitable? If it fits all equally well, only cross-curricular."@en ;
+  skos:notation "fachbereich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/fachbereich/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/personal> a skos:Concept ;
+  skos:prefLabel "Wer unterrichtet"@de ;
+  skos:prefLabel "Who teaches"@en ;
+  skos:definition "Wer muss das Element leiten?"@de ;
+  skos:definition "Who has to lead the element?"@en ;
+  skos:notation "personal" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/sicherheit> a skos:Concept ;
+  skos:prefLabel "Sicherheit"@de ;
+  skos:prefLabel "Safety"@en ;
+  skos:definition "Verlangt das Element Schutzmaßnahmen oder Unterweisung?"@de ;
+  skos:definition "Does the element require safety measures or a safety briefing?"@en ;
+  skos:notation "sicherheit" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/aufwand> a skos:Concept ;
+  skos:prefLabel "Vorbereitungsaufwand"@de ;
+  skos:prefLabel "Preparation effort"@en ;
+  skos:definition "Wie viel Vorbereitung braucht das Element?"@de ;
+  skos:definition "How much preparation does the element need?"@en ;
+  skos:notation "aufwand" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/aufwand/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/vorgaben> a skos:Concept ;
+  skos:prefLabel "Bindende Vorgaben"@de ;
+  skos:prefLabel "Binding requirements"@en ;
+  skos:definition "Dient das Element gezielt der Vorbereitung auf eine Prüfung oder dem Erfüllen einer Vorgabe?"@de ;
+  skos:definition "Does the element specifically serve to prepare for an exam or to meet a requirement?"@en ;
+  skos:notation "vorgaben" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/vorgaben/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmale/vorliebe> a skos:Concept ;
+  skos:prefLabel "Charakter"@de ;
+  skos:prefLabel "Character"@en ;
+  skos:definition "Welchen Charakter hat das Element?"@de ;
+  skos:definition "What character does the element have?"@en ;
+  skos:notation "vorliebe" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/merkmale/gruppe-rahmen> ;
+  rdfs:seeAlso <https://w3id.org/szenariobaukasten/vocab/merkmal/vorliebe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmale/> .

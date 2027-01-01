@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> a skos:ConceptScheme ;
+  dct:title "Funktion der Hilfe"@de ;
+  dct:title "Function of support"@en ;
+  dct:description "Wobei hilft das Element den Lernenden?"@de ;
+  dct:description "What does the element help learners with?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/zugang>, <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/orientierung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/geruest>, <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/uebernahme>, <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/keine> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/zugang> a skos:Concept ;
+  skos:prefLabel "eine Barriere abbauen, etwa Sprache oder Sehen"@de ;
+  skos:prefLabel "removing a barrier, such as language or vision"@en ;
+  skos:notation "zugang" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/orientierung> a skos:Concept ;
+  skos:prefLabel "zeigen, was wann zu tun ist"@de ;
+  skos:prefLabel "showing what to do when"@en ;
+  skos:notation "orientierung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/geruest> a skos:Concept ;
+  skos:prefLabel "einen Schritt stützen, den die Lernenden noch nicht allein schaffen"@de ;
+  skos:prefLabel "supporting a step that learners cannot yet manage alone"@en ;
+  skos:notation "geruest" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/uebernahme> a skos:Concept ;
+  skos:prefLabel "einen Teil der Arbeit abnehmen"@de ;
+  skos:prefLabel "taking over part of the work"@en ;
+  skos:notation "uebernahme" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/keine> a skos:Concept ;
+  skos:prefLabel "das Element ist keine Hilfe"@de ;
+  skos:prefLabel "the element is not a support"@en ;
+  skos:notation "keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/hilfefunktion/> .

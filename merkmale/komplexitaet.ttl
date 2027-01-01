@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> a skos:ConceptScheme ;
+  dct:title "Komplexität"@de ;
+  dct:title "Complexity"@en ;
+  dct:description "Mit wie verwickelten Gegenständen kommt das Element zurecht?"@de ;
+  dct:description "How complex a subject matter can the element handle?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/einfach>, <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/mehrschrittig>, <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/vernetzt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/einfach> a skos:Concept ;
+  skos:prefLabel "ein Aspekt oder Schritt"@de ;
+  skos:prefLabel "one aspect or step"@en ;
+  skos:notation "einfach" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/mehrschrittig> a skos:Concept ;
+  skos:prefLabel "mehrere Schritte nacheinander"@de ;
+  skos:prefLabel "several steps in sequence"@en ;
+  skos:notation "mehrschrittig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/vernetzt> a skos:Concept ;
+  skos:prefLabel "mehrere Einflüsse zugleich"@de ;
+  skos:prefLabel "several factors at once"@en ;
+  skos:notation "vernetzt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/komplexitaet/> .

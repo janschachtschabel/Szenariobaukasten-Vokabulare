@@ -1,0 +1,78 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> a skos:ConceptScheme ;
+  dct:title "Beschreibungsstufe"@de ;
+  dct:title "Description level"@en ;
+  dct:description "Abstraktionsgrad einer Beschreibung nach Baumgartner (2011)."@de ;
+  dct:description "Level of abstraction of a description according to Baumgartner (2011)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s1>, <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s2>, <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s3>, <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s4>, <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s5>, <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s6> .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s1> a skos:Concept ;
+  skos:prefLabel "Praxisbeschreibung"@de ;
+  skos:prefLabel "Practice description"@en ;
+  skos:notation "s1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:definition "Bericht über eine konkrete Durchführung"@de ;
+  skos:definition "Report on a concrete implementation"@en ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s2> a skos:Concept ;
+  skos:prefLabel "Muster"@de ;
+  skos:prefLabel "Pattern"@en ;
+  skos:notation "s2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:definition "Benannte Methode mit Kontext, Problem, Lösung und Kernkomponenten"@de ;
+  skos:definition "Named method with context, problem, solution and core components"@en ;
+  fmt:rang 2 .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s3> a skos:Concept ;
+  skos:prefLabel "Modell / Profil"@de ;
+  skos:prefLabel "Model / profile"@en ;
+  skos:notation "s3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:definition "Abstrahiertes Bündel von Facettenwerten"@de ;
+  skos:definition "Abstracted bundle of facet values"@en ;
+  fmt:rang 3 .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s4> a skos:Concept ;
+  skos:prefLabel "Prinzip"@de ;
+  skos:prefLabel "Principle"@en ;
+  skos:notation "s4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:definition "Einzelner Facettenwert"@de ;
+  skos:definition "Single facet value"@en ;
+  fmt:rang 4 .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s5> a skos:Concept ;
+  skos:prefLabel "Dimension"@de ;
+  skos:prefLabel "Dimension"@en ;
+  skos:notation "s5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:definition "Facette"@de ;
+  skos:definition "Facet"@en ;
+  fmt:rang 5 .
+
+<https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/s6> a skos:Concept ;
+  skos:prefLabel "Kategorie"@de ;
+  skos:prefLabel "Category"@en ;
+  skos:notation "s6" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/beschreibungsstufe/> ;
+  skos:definition "Domäne"@de ;
+  skos:definition "Domain"@en ;
+  fmt:rang 6 .
+

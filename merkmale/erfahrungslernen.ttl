@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> a skos:ConceptScheme ;
+  dct:title "Lernen durch Erfahrung"@de ;
+  dct:title "Experiential learning"@en ;
+  dct:description "Lernen die Lernenden durch eigenes Tun oder Erleben?"@de ;
+  dct:description "Do learners learn through their own doing or experiencing?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/keines>, <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/ausprobieren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/erleben> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/keines> a skos:Concept ;
+  skos:prefLabel "nein"@de ;
+  skos:prefLabel "no"@en ;
+  skos:notation "keines" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/ausprobieren> a skos:Concept ;
+  skos:prefLabel "sie probieren aus"@de ;
+  skos:prefLabel "they try things out"@en ;
+  skos:notation "ausprobieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/erleben> a skos:Concept ;
+  skos:prefLabel "sie bringen eigene Erlebnisse ein oder machen neue"@de ;
+  skos:prefLabel "they bring in their own experiences or have new ones"@en ;
+  skos:notation "erleben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/erfahrungslernen/> .

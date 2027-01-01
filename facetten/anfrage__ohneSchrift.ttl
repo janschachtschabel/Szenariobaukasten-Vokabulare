@@ -1,0 +1,32 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> a skos:ConceptScheme ;
+  dct:title "Was die Lernenden noch nicht können"@de ;
+  dct:title "What the learners cannot do yet"@en ;
+  dct:description "Vokabular „Was die Lernenden noch nicht können“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “What the learners cannot do yet” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/lesen>, <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/schreiben> .
+
+<https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/lesen> a skos:Concept ;
+  skos:prefLabel "Lesen"@de ;
+  skos:prefLabel "Reading"@en ;
+  skos:notation "lesen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> .
+
+<https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/schreiben> a skos:Concept ;
+  skos:prefLabel "Schreiben"@de ;
+  skos:prefLabel "Writing"@en ;
+  skos:notation "schreiben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__ohneSchrift/> .
+

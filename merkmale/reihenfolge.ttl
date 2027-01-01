@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> a skos:ConceptScheme ;
+  dct:title "Erklären oder Tun zuerst"@de ;
+  dct:title "Explaining or doing first"@en ;
+  dct:description "Was kommt bei der Hauptsache zuerst?"@de ;
+  dct:description "What comes first in the main part?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/erklaerung-zuerst>, <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/aufgabe-zuerst>, <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/erkunden-zuerst>, <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/nur-anwendung> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/erklaerung-zuerst> a skos:Concept ;
+  skos:prefLabel "erst wird erklärt oder vorgemacht, danach damit gearbeitet"@de ;
+  skos:prefLabel "first explanation or demonstration, then working with it"@en ;
+  skos:notation "erklaerung-zuerst" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/aufgabe-zuerst> a skos:Concept ;
+  skos:prefLabel "erst Aufgabe, Problem oder Fall, danach die Erklärung"@de ;
+  skos:prefLabel "first a task, problem or case, then the explanation"@en ;
+  skos:notation "aufgabe-zuerst" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/erkunden-zuerst> a skos:Concept ;
+  skos:prefLabel "erst frei probieren, beobachten, untersuchen, danach benennen"@de ;
+  skos:prefLabel "first freely trying, observing, investigating, then naming"@en ;
+  skos:notation "erkunden-zuerst" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/nur-anwendung> a skos:Concept ;
+  skos:prefLabel "nichts Neues, Bekanntes wird abgerufen, geübt oder angewendet"@de ;
+  skos:prefLabel "nothing new, known content is retrieved, practiced or applied"@en ;
+  skos:notation "nur-anwendung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/reihenfolge/> .

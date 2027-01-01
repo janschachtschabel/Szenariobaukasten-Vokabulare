@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> a skos:ConceptScheme ;
+  dct:title "Verteilung über die Zeit"@de ;
+  dct:title "Distribution over time"@en ;
+  dct:description "Findet es an einem Termin statt oder kehrt es wieder?"@de ;
+  dct:description "Does it take place in one session or does it recur?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/am-stueck>, <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/verteilt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/am-stueck> a skos:Concept ;
+  skos:prefLabel "an einem Termin"@de ;
+  skos:prefLabel "in one session"@en ;
+  skos:notation "am-stueck" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/verteilt> a skos:Concept ;
+  skos:prefLabel "über mehrere Termine mit Abstand wiederholt oder fortgeführt"@de ;
+  skos:prefLabel "repeated or continued over several spaced sessions"@en ;
+  skos:notation "verteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/verteilung/> .

@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> a skos:ConceptScheme ;
+  dct:title "Aktivitätsmodus"@de ;
+  dct:title "Activity mode"@en ;
+  dct:description "Was tun die Lernenden mit dem Inhalt überwiegend?"@de ;
+  dct:description "What do learners mainly do with the content?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/aufnehmend>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/aktiv>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/konstruktiv>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/interaktiv> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/aufnehmend> a skos:Concept ;
+  skos:prefLabel "zuhören, zusehen, lesen"@de ;
+  skos:prefLabel "listening, watching, reading"@en ;
+  skos:notation "aufnehmend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/aktiv> a skos:Concept ;
+  skos:prefLabel "ausführen, üben, markieren, nachmachen"@de ;
+  skos:prefLabel "carrying out, practicing, highlighting, imitating"@en ;
+  skos:notation "aktiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/konstruktiv> a skos:Concept ;
+  skos:prefLabel "selbst etwas erzeugen, erklären, folgern"@de ;
+  skos:prefLabel "producing, explaining, inferring something themselves"@en ;
+  skos:notation "konstruktiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/interaktiv> a skos:Concept ;
+  skos:prefLabel "gemeinsam im Austausch etwas erzeugen, das keiner allein hätte"@de ;
+  skos:prefLabel "producing something together through exchange that no one would have produced alone"@en ;
+  skos:notation "interaktiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aktivitaet/> .

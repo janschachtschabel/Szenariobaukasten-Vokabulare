@@ -1,0 +1,60 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> a skos:ConceptScheme ;
+  dct:title "Lernzielniveaustufen (Bloom / Anderson & Krathwohl)"@de ;
+  dct:title "Levels of learning objectives (Bloom / Anderson & Krathwohl)"@en ;
+  dct:description "Kognitive Prozessdimension nach Bloom (1956) / Anderson & Krathwohl (2001): von Erinnern bis Erschaffen."@de ;
+  dct:description "Cognitive process dimension according to Bloom (1956) / Anderson & Krathwohl (2001): from remembering to creating."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/lernzielniveau/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/erinnern>, <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/verstehen>, <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/anwenden>, <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/analysieren>, <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/bewerten>, <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/erschaffen> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/erinnern> a skos:Concept ;
+  skos:prefLabel "1 · Erinnern"@de ;
+  skos:prefLabel "1 · Remember"@en ;
+  skos:notation "erinnern" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/verstehen> a skos:Concept ;
+  skos:prefLabel "2 · Verstehen"@de ;
+  skos:prefLabel "2 · Understand"@en ;
+  skos:notation "verstehen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/anwenden> a skos:Concept ;
+  skos:prefLabel "3 · Anwenden"@de ;
+  skos:prefLabel "3 · Apply"@en ;
+  skos:notation "anwenden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/analysieren> a skos:Concept ;
+  skos:prefLabel "4 · Analysieren"@de ;
+  skos:prefLabel "4 · Analyze"@en ;
+  skos:notation "analysieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/bewerten> a skos:Concept ;
+  skos:prefLabel "5 · Bewerten"@de ;
+  skos:prefLabel "5 · Evaluate"@en ;
+  skos:notation "bewerten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernzielniveau/erschaffen> a skos:Concept ;
+  skos:prefLabel "6 · Erschaffen"@de ;
+  skos:prefLabel "6 · Create"@en ;
+  skos:notation "erschaffen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernzielniveau/> .
+

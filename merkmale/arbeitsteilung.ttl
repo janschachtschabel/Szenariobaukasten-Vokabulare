@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> a skos:ConceptScheme ;
+  dct:title "Arbeitsteilung"@de ;
+  dct:title "Division of labor"@en ;
+  dct:description "Bearbeiten Gruppen Gleiches oder Verschiedenes?"@de ;
+  dct:description "Do groups work on the same or different things?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/gleich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/geteilt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/gleich> a skos:Concept ;
+  skos:prefLabel "alle dasselbe"@de ;
+  skos:prefLabel "all the same"@en ;
+  skos:notation "gleich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/geteilt> a skos:Concept ;
+  skos:prefLabel "Teilthemen werden aufgeteilt"@de ;
+  skos:prefLabel "subtopics are divided up"@en ;
+  skos:notation "geteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/arbeitsteilung/> .

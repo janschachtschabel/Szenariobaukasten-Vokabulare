@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> a skos:ConceptScheme ;
+  dct:title "Geräte"@de ;
+  dct:title "Devices"@en ;
+  dct:description "Welche Geräte braucht das Element?"@de ;
+  dct:description "What devices does the element need?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/technik/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/keine>, <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/projektion>, <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/je-gruppe>, <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/je-person> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/technik/keine> a skos:Concept ;
+  skos:prefLabel "Tafel und Papier genügen"@de ;
+  skos:prefLabel "board and paper are enough"@en ;
+  skos:notation "keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/technik/projektion> a skos:Concept ;
+  skos:prefLabel "ein Gerät mit Projektion"@de ;
+  skos:prefLabel "one device with projection"@en ;
+  skos:notation "projektion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/technik/je-gruppe> a skos:Concept ;
+  skos:prefLabel "ein Gerät je Paar oder Gruppe"@de ;
+  skos:prefLabel "one device per pair or group"@en ;
+  skos:notation "je-gruppe" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/technik/je-person> a skos:Concept ;
+  skos:prefLabel "ein Gerät je Person"@de ;
+  skos:prefLabel "one device per person"@en ;
+  skos:notation "je-person" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/technik/> .

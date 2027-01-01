@@ -1,0 +1,72 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> a skos:ConceptScheme ;
+  dct:title "Ziel jenseits des Fachs"@de ;
+  dct:title "Goal beyond the subject"@en ;
+  dct:description "Welches Ziel jenseits des Fachs fördert das Element gezielt?"@de ;
+  dct:description "Which goal beyond the subject does the element specifically promote?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/interesse>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/haltung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/gemeinschaft>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/selbstvertrauen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/sprache>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/zusammenarbeiten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/selbstregulation>, <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/keines> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/interesse> a skos:Concept ;
+  skos:prefLabel "Interesse oder Freude wecken"@de ;
+  skos:prefLabel "sparking interest or enjoyment"@en ;
+  skos:notation "interesse" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/haltung> a skos:Concept ;
+  skos:prefLabel "Einstellung oder Wert"@de ;
+  skos:prefLabel "attitude or value"@en ;
+  skos:notation "haltung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/gemeinschaft> a skos:Concept ;
+  skos:prefLabel "Zusammenhalt, Umgang miteinander"@de ;
+  skos:prefLabel "cohesion, interacting with one another"@en ;
+  skos:notation "gemeinschaft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/selbstvertrauen> a skos:Concept ;
+  skos:prefLabel "sich etwas zutrauen"@de ;
+  skos:prefLabel "believing in oneself"@en ;
+  skos:notation "selbstvertrauen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/sprache> a skos:Concept ;
+  skos:prefLabel "Fach- und Bildungssprache"@de ;
+  skos:prefLabel "subject-specific and academic language"@en ;
+  skos:notation "sprache" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/zusammenarbeiten> a skos:Concept ;
+  skos:prefLabel "Teamarbeit als eigenes Lernziel"@de ;
+  skos:prefLabel "teamwork as a learning objective in its own right"@en ;
+  skos:notation "zusammenarbeiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/selbstregulation> a skos:Concept ;
+  skos:prefLabel "Selbstregulation"@de ;
+  skos:prefLabel "self-regulation"@en ;
+  skos:notation "selbstregulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/keines> a skos:Concept ;
+  skos:prefLabel "rein fachlich"@de ;
+  skos:prefLabel "purely subject-related"@en ;
+  skos:notation "keines" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/begleitziel/> .

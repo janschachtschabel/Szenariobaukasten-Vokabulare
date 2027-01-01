@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> a skos:ConceptScheme ;
+  dct:title "Sicherheit"@de ;
+  dct:title "Safety"@en ;
+  dct:description "Verlangt das Element Schutzmaßnahmen oder Unterweisung?"@de ;
+  dct:description "Does the element require safety measures or a safety briefing?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/ja>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/nein> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/ja> a skos:Concept ;
+  skos:prefLabel "Unterweisung, Gefahren, Schutzmaßnahmen"@de ;
+  skos:prefLabel "safety briefing, hazards, protective measures"@en ;
+  skos:notation "ja" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/nein> a skos:Concept ;
+  skos:prefLabel "nein"@de ;
+  skos:prefLabel "no"@en ;
+  skos:notation "nein" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sicherheit/> .

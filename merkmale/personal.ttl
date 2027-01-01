@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> a skos:ConceptScheme ;
+  dct:title "Wer unterrichtet"@de ;
+  dct:title "Who teaches"@en ;
+  dct:description "Wer muss das Element leiten?"@de ;
+  dct:description "Who has to lead the element?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/personal/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/allein>, <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/team>, <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/fachfremd>, <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/externe> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/personal/allein> a skos:Concept ;
+  skos:prefLabel "eine Lehrkraft genügt"@de ;
+  skos:prefLabel "one teacher is enough"@en ;
+  skos:notation "allein" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/personal/team> a skos:Concept ;
+  skos:prefLabel "mehrere Personen nötig oder sehr hilfreich"@de ;
+  skos:prefLabel "several people needed or very helpful"@en ;
+  skos:notation "team" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/personal/fachfremd> a skos:Concept ;
+  skos:prefLabel "auch ohne Fachkenntnis gut zu leiten"@de ;
+  skos:prefLabel "can be led well even without subject expertise"@en ;
+  skos:notation "fachfremd" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/personal/externe> a skos:Concept ;
+  skos:prefLabel "Fachleute oder Betreuung von außen nötig"@de ;
+  skos:prefLabel "external experts or supervision needed"@en ;
+  skos:notation "externe" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/personal/> .

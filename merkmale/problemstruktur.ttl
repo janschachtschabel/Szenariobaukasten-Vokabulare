@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> a skos:ConceptScheme ;
+  dct:title "Offenheit des Ergebnisses"@de ;
+  dct:title "Openness of the outcome"@en ;
+  dct:description "Welche Art Lösung verlangt die Hauptaufgabe?"@de ;
+  dct:description "What kind of solution does the main task require?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/eine-loesung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/mehrere-loesungen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/offen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/keine-loesung> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/eine-loesung> a skos:Concept ;
+  skos:prefLabel "es gibt ein richtiges Ergebnis"@de ;
+  skos:prefLabel "there is one correct result"@en ;
+  skos:notation "eine-loesung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/mehrere-loesungen> a skos:Concept ;
+  skos:prefLabel "mehrere vertretbare Lösungen oder Deutungen, die begründet werden"@de ;
+  skos:prefLabel "several defensible solutions or interpretations that are justified"@en ;
+  skos:notation "mehrere-loesungen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/offen> a skos:Concept ;
+  skos:prefLabel "das Ergebnis legen die Lernenden selbst fest"@de ;
+  skos:prefLabel "learners determine the result themselves"@en ;
+  skos:notation "offen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/keine-loesung> a skos:Concept ;
+  skos:prefLabel "es geht um Aufnehmen, Erleben, Bewegen oder Austausch"@de ;
+  skos:prefLabel "it is about taking in, experiencing, moving or exchanging"@en ;
+  skos:notation "keine-loesung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/problemstruktur/> .

@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/engagement/> a skos:ConceptScheme ;
+  dct:title "Engagementmodus"@de ;
+  dct:title "Engagement mode"@en ;
+  dct:description "Intendierter kognitiver Engagementmodus nach ICAP (Facette A2). Der Rang ordnet die Darstellung, nicht die Wirksamkeit."@de ;
+  dct:description "Intended cognitive engagement mode according to ICAP (facet A2). The rank orders the presentation, not the effectiveness."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/engagement/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/engagement/passiv>, <https://w3id.org/szenariobaukasten/vocab/engagement/aktiv>, <https://w3id.org/szenariobaukasten/vocab/engagement/konstruktiv>, <https://w3id.org/szenariobaukasten/vocab/engagement/interaktiv> .
+
+<https://w3id.org/szenariobaukasten/vocab/engagement/passiv> a skos:Concept ;
+  skos:prefLabel "passiv"@de ;
+  skos:prefLabel "passive"@en ;
+  skos:notation "passiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:definition "Aufnehmen ohne weitere sichtbare Handlung (zuhören, lesen, zusehen)"@de ;
+  skos:definition "Taking in without any further visible action (listening, reading, watching)"@en ;
+  fmt:rang 0 .
+
+<https://w3id.org/szenariobaukasten/vocab/engagement/aktiv> a skos:Concept ;
+  skos:prefLabel "aktiv"@de ;
+  skos:prefLabel "active"@en ;
+  skos:notation "aktiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:definition "Material handhaben, ohne Neues zu erzeugen (markieren, abschreiben, wiederholen, auswählen)"@de ;
+  skos:definition "Handling material without generating anything new (highlighting, copying, repeating, selecting)"@en ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/engagement/konstruktiv> a skos:Concept ;
+  skos:prefLabel "konstruktiv"@de ;
+  skos:prefLabel "constructive"@en ;
+  skos:notation "konstruktiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:definition "Äußerungen erzeugen, die über das Material hinausgehen (erklären, begründen, vergleichen, Fragen stellen)"@de ;
+  skos:definition "Generating utterances that go beyond the material (explaining, justifying, comparing, asking questions)"@en ;
+  fmt:rang 2 .
+
+<https://w3id.org/szenariobaukasten/vocab/engagement/interaktiv> a skos:Concept ;
+  skos:prefLabel "interaktiv"@de ;
+  skos:prefLabel "interactive"@en ;
+  skos:notation "interaktiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/engagement/> ;
+  skos:definition "Im Dialog wechselseitig konstruktiv aufeinander aufbauen"@de ;
+  skos:definition "Building on each other constructively and reciprocally in dialogue"@en ;
+  fmt:rang 3 .
+

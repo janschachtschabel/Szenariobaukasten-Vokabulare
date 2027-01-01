@@ -1,0 +1,64 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> a skos:ConceptScheme ;
+  dct:title "Ergebnis der Hauptarbeit"@de ;
+  dct:title "Result of the main work"@en ;
+  dct:description "Was steht am Ende der Hauptarbeit?"@de ;
+  dct:description "What is there at the end of the main work?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/ergebnissicherung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/loesung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/eigenes-werk>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/gemeinsames-vorhaben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/urteil>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/keines> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/ergebnissicherung> a skos:Concept ;
+  skos:prefLabel "Ergebnissicherung"@de ;
+  skos:prefLabel "Securing results"@en ;
+  skos:notation "ergebnissicherung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/ergebnissicherung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/loesung> a skos:Concept ;
+  skos:prefLabel "Lösung"@de ;
+  skos:prefLabel "Solution"@en ;
+  skos:notation "loesung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/loesung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/eigenes-werk> a skos:Concept ;
+  skos:prefLabel "Eigenes Werk"@de ;
+  skos:prefLabel "Own work"@en ;
+  skos:notation "eigenes-werk" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/eigenes-werk> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/gemeinsames-vorhaben> a skos:Concept ;
+  skos:prefLabel "Gemeinsames Vorhaben"@de ;
+  skos:prefLabel "Joint project"@en ;
+  skos:notation "gemeinsames-vorhaben" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/gemeinsames-vorhaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/urteil> a skos:Concept ;
+  skos:prefLabel "Urteil"@de ;
+  skos:prefLabel "Judgment"@en ;
+  skos:notation "urteil" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/urteil> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/keines> a skos:Concept ;
+  skos:prefLabel "Kein Produkt"@de ;
+  skos:prefLabel "No product"@en ;
+  skos:notation "keines" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/keines> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenprodukt/> .

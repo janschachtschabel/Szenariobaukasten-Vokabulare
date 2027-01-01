@@ -1,0 +1,42 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/vorwissen/> a skos:ConceptScheme ;
+  dct:title "Vorwissen"@de ;
+  dct:title "Prior knowledge"@en ;
+  dct:description "Eignung: Vorwissen der Lerngruppe zum Zielgegenstand. Voraussetzungswissen steht in den Vorbedingungen."@de ;
+  dct:description "Suitability: prior knowledge of the learning group about the target subject matter. Prerequisite knowledge is stated in the preconditions."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/vorwissen/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/vorwissen/gering>, <https://w3id.org/szenariobaukasten/vocab/vorwissen/mittel>, <https://w3id.org/szenariobaukasten/vocab/vorwissen/hoch> .
+
+<https://w3id.org/szenariobaukasten/vocab/vorwissen/gering> a skos:Concept ;
+  skos:prefLabel "gering"@de ;
+  skos:prefLabel "low"@en ;
+  skos:notation "gering" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
+  fmt:rang 0 .
+
+<https://w3id.org/szenariobaukasten/vocab/vorwissen/mittel> a skos:Concept ;
+  skos:prefLabel "mittel"@de ;
+  skos:prefLabel "medium"@en ;
+  skos:notation "mittel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/vorwissen/hoch> a skos:Concept ;
+  skos:prefLabel "hoch"@de ;
+  skos:prefLabel "high"@en ;
+  skos:notation "hoch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorwissen/> ;
+  fmt:rang 2 .
+

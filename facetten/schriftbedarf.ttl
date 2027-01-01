@@ -1,0 +1,36 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/schriftbedarf/> a skos:ConceptScheme ;
+  dct:title "Schriftbedarf"@de ;
+  dct:title "Literacy requirements"@en ;
+  dct:description "Ob die Lernenden in der Methode Text lesen oder schreiben. Wer schreibt, braucht in der Regel einen Schreibplatz."@de ;
+  dct:description "Whether learners read or write text in the method. Those who write usually need a writing place."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/schriftbedarf/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/schriftbedarf/liest>, <https://w3id.org/szenariobaukasten/vocab/schriftbedarf/schreibt> .
+
+<https://w3id.org/szenariobaukasten/vocab/schriftbedarf/liest> a skos:Concept ;
+  skos:prefLabel "Lesen"@de ;
+  skos:prefLabel "Reading"@en ;
+  skos:notation "liest" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schriftbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schriftbedarf/> ;
+  skos:definition "Lernende lesen Text"@de ;
+  skos:definition "Learners read text"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/schriftbedarf/schreibt> a skos:Concept ;
+  skos:prefLabel "Schreiben"@de ;
+  skos:prefLabel "Writing"@en ;
+  skos:notation "schreibt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schriftbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schriftbedarf/> ;
+  skos:definition "Lernende schreiben Text"@de ;
+  skos:definition "Learners write text"@en .
+

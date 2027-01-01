@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> a skos:ConceptScheme ;
+  dct:title "Mischung der Aufgaben"@de ;
+  dct:title "Mixing of tasks"@en ;
+  dct:description "Folgen gleichartige oder gemischte Aufgaben aufeinander?"@de ;
+  dct:description "Do similar or mixed tasks follow one another?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/gleichartig>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/gemischt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/gleichartig> a skos:Concept ;
+  skos:prefLabel "gleiche Aufgaben hintereinander"@de ;
+  skos:prefLabel "the same tasks one after another"@en ;
+  skos:notation "gleichartig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/gemischt> a skos:Concept ;
+  skos:prefLabel "verschiedene Aufgabentypen wechseln sich ab"@de ;
+  skos:prefLabel "different task types alternate"@en ;
+  skos:notation "gemischt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufgabenmischung/> .

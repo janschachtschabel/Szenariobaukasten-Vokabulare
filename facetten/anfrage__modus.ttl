@@ -1,0 +1,32 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> a skos:ConceptScheme ;
+  dct:title "Planungsmodus"@de ;
+  dct:title "Planning mode"@en ;
+  dct:description "Vokabular „Planungsmodus“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Planning mode” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anfrage__modus/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/phase>, <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/ablauf> .
+
+<https://w3id.org/szenariobaukasten/vocab/anfrage__modus/phase> a skos:Concept ;
+  skos:prefLabel "einzelne Phase"@de ;
+  skos:prefLabel "single phase"@en ;
+  skos:notation "phase" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> .
+
+<https://w3id.org/szenariobaukasten/vocab/anfrage__modus/ablauf> a skos:Concept ;
+  skos:prefLabel "Ablauf"@de ;
+  skos:prefLabel "Sequence"@en ;
+  skos:notation "ablauf" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anfrage__modus/> .
+

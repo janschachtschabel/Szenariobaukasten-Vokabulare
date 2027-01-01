@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> a skos:ConceptScheme ;
+  dct:title "Anstoß am Anfang"@de ;
+  dct:title "Initial stimulus"@en ;
+  dct:description "Wodurch stößt das Element das Lernen an?"@de ;
+  dct:description "How does the element spark learning?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/leitfrage>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/phaenomen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/auftrag>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/geschichte>, <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/keiner> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/leitfrage> a skos:Concept ;
+  skos:prefLabel "eine ausformulierte Frage"@de ;
+  skos:prefLabel "a fully formulated question"@en ;
+  skos:notation "leitfrage" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/phaenomen> a skos:Concept ;
+  skos:prefLabel "eine Beobachtung oder ein Widerspruch"@de ;
+  skos:prefLabel "an observation or a contradiction"@en ;
+  skos:notation "phaenomen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/auftrag> a skos:Concept ;
+  skos:prefLabel "ein Auftrag oder Problem"@de ;
+  skos:prefLabel "a task or problem"@en ;
+  skos:notation "auftrag" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/geschichte> a skos:Concept ;
+  skos:prefLabel "Erzählung, Bild, Lied, Film"@de ;
+  skos:prefLabel "story, picture, song, film"@en ;
+  skos:notation "geschichte" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/keiner> a skos:Concept ;
+  skos:prefLabel "kein besonderer Anstoß"@de ;
+  skos:prefLabel "no particular stimulus"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/aufhaenger/> .

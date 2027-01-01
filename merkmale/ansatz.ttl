@@ -1,0 +1,112 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> a skos:ConceptScheme ;
+  dct:title "Ansatzfeld"@de ;
+  dct:title "Approach field"@en ;
+  dct:description "Welchem Feld lässt sich das Vorgehen zuordnen?"@de ;
+  dct:description "Which field can the approach be assigned to?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/instruktion>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/kooperativ>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/forschend>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/offen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/diskurs>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/kreativ>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/visualisierung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/uebung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/diagnose-feedback>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/reflexion>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/spiel-simulation>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/digital-ki> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/instruktion> a skos:Concept ;
+  skos:prefLabel "Instruktion & Darbietung"@de ;
+  skos:prefLabel "Instruction & presentation"@en ;
+  skos:notation "instruktion" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/instruktion> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/kooperativ> a skos:Concept ;
+  skos:prefLabel "Kooperatives Lernen"@de ;
+  skos:prefLabel "Cooperative learning"@en ;
+  skos:notation "kooperativ" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/kooperativ> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/forschend> a skos:Concept ;
+  skos:prefLabel "Forschendes & problemorientiertes Lernen"@de ;
+  skos:prefLabel "Inquiry-based & problem-based learning"@en ;
+  skos:notation "forschend" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/forschend> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/offen> a skos:Concept ;
+  skos:prefLabel "Offener Unterricht & Freiarbeit"@de ;
+  skos:prefLabel "Open instruction & free work"@en ;
+  skos:notation "offen" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/offen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/diskurs> a skos:Concept ;
+  skos:prefLabel "Diskurs & Debatte"@de ;
+  skos:prefLabel "Discourse & debate"@en ;
+  skos:notation "diskurs" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/diskurs> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/kreativ> a skos:Concept ;
+  skos:prefLabel "Kreativität & Ideenfindung"@de ;
+  skos:prefLabel "Creativity & idea generation"@en ;
+  skos:notation "kreativ" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/kreativ> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/visualisierung> a skos:Concept ;
+  skos:prefLabel "Visualisierung & Textarbeit"@de ;
+  skos:prefLabel "Visualization & text work"@en ;
+  skos:notation "visualisierung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/visualisierung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/uebung> a skos:Concept ;
+  skos:prefLabel "Übung & Abruf"@de ;
+  skos:prefLabel "Practice & retrieval"@en ;
+  skos:notation "uebung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/uebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/diagnose-feedback> a skos:Concept ;
+  skos:prefLabel "Diagnose & Feedback"@de ;
+  skos:prefLabel "Diagnosis & feedback"@en ;
+  skos:notation "diagnose-feedback" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/diagnose-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/reflexion> a skos:Concept ;
+  skos:prefLabel "Reflexion & Metakognition"@de ;
+  skos:prefLabel "Reflection & metacognition"@en ;
+  skos:notation "reflexion" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/reflexion> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/spiel-simulation> a skos:Concept ;
+  skos:prefLabel "Spiel, Rolle & Simulation"@de ;
+  skos:prefLabel "Game, role & simulation"@en ;
+  skos:notation "spiel-simulation" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/spiel-simulation> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/digital-ki> a skos:Concept ;
+  skos:prefLabel "Digitales & KI-gestütztes Lernen"@de ;
+  skos:prefLabel "Digital & AI-supported learning"@en ;
+  skos:notation "digital-ki" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/ansatz/digital-ki> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ansatz/> .

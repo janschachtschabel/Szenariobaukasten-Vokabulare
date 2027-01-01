@@ -1,0 +1,206 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/> a skos:ConceptScheme ;
+  dct:title "Raumtyp"@de ;
+  dct:title "Room type"@en ;
+  dct:description "Rahmenbedingung des Szenarios: Art des Raums, in dem gelernt wird. Jeder Raumtyp bietet Raumeigenschaften, gegen die der Raumbedarf der Methoden geprüft wird; ein Raumtyp ist eine Vorbelegung, die Eigenschaften sind in der Situation überschreibbar. Der Wert fachraum bleibt für ältere Aufrufe und nennt keine Art der Fachausstattung."@de ;
+  dct:description "Scenario condition: type of room in which learning takes place. Each room type offers room features against which the room requirements of the methods are checked; a room type is a default setting, the features can be overridden in the situation. The value fachraum is kept for older requests and does not name any type of specialist equipment."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/raumtyp/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/raumtyp/klassenraum>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/hoersaal>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/bewegungsraum>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/fachraum-nawi>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/musikraum>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/werkraum>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/lehrkueche>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/computerraum>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/draussen>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/ausserschulisch>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/digital>, <https://w3id.org/szenariobaukasten/vocab/raumtyp/fachraum> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/klassenraum> a skos:Concept ;
+  skos:prefLabel "Klassen- oder Seminarraum"@de ;
+  skos:prefLabel "classroom or seminar room"@en ;
+  skos:notation "klassenraum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Raum mit Tischen und Stühlen, auch mit Gruppentischen oder Stuhlkreis"@de ;
+  skos:definition "Room with tables and chairs, also with group tables or a chair circle"@en ;
+  skos:altLabel "Seminarraum"@de ;
+  skos:altLabel "Seminar room"@en ;
+  skos:altLabel "Gruppenraum"@de ;
+  skos:altLabel "Group room"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/hoersaal> a skos:Concept ;
+  skos:prefLabel "Hörsaal"@de ;
+  skos:prefLabel "Lecture hall"@en ;
+  skos:notation "hoersaal" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Großer Raum mit fester Bestuhlung, kaum Platz für Bewegung oder Umstellen"@de ;
+  skos:definition "Large room with fixed seating, hardly any space for movement or rearranging"@en ;
+  skos:altLabel "Vorlesungssaal"@de ;
+  skos:altLabel "Lecture theater"@en ;
+  skos:altLabel "Aula mit fester Bestuhlung"@de ;
+  skos:altLabel "Auditorium with fixed seating"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/bewegungsraum> a skos:Concept ;
+  skos:prefLabel "Sporthalle, Sportplatz"@de ;
+  skos:prefLabel "gym, sports field"@en ;
+  skos:notation "bewegungsraum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Sporthalle, Gymnastikraum, Aula oder freie Fläche, auf der sich alle bewegen können"@de ;
+  skos:definition "Sports hall, exercise room, assembly hall or open space where everyone can move"@en ;
+  skos:altLabel "Turnhalle"@de ;
+  skos:altLabel "Gym"@en ;
+  skos:altLabel "Sporthalle"@de ;
+  skos:altLabel "Sports hall"@en ;
+  skos:altLabel "Gymnastikraum"@de ;
+  skos:altLabel "Exercise room"@en ;
+  skos:altLabel "Aula"@de ;
+  skos:altLabel "Assembly hall"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/fachraum-nawi> a skos:Concept ;
+  skos:prefLabel "Fachraum Naturwissenschaften"@de ;
+  skos:prefLabel "Science lab"@en ;
+  skos:notation "fachraum-nawi" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Fachraum mit Labor- oder Experimentierausstattung"@de ;
+  skos:definition "Specialist room with laboratory or experimental equipment"@en ;
+  skos:altLabel "Labor"@de ;
+  skos:altLabel "Lab"@en ;
+  skos:altLabel "Physikraum"@de ;
+  skos:altLabel "Physics room"@en ;
+  skos:altLabel "Chemieraum"@de ;
+  skos:altLabel "Chemistry room"@en ;
+  skos:altLabel "Biologieraum"@de ;
+  skos:altLabel "Biology room"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/musikraum> a skos:Concept ;
+  skos:prefLabel "Musikraum"@de ;
+  skos:prefLabel "Music room"@en ;
+  skos:notation "musikraum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Raum mit Instrumenten und Platz zum Musizieren"@de ;
+  skos:definition "Room with instruments and space for making music"@en ;
+  skos:altLabel "Musiksaal"@de ;
+  skos:altLabel "Music hall"@en ;
+  skos:altLabel "Probenraum"@de ;
+  skos:altLabel "Rehearsal room"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/werkraum> a skos:Concept ;
+  skos:prefLabel "Kunst- oder Werkraum, Werkstatt"@de ;
+  skos:prefLabel "Art room or workroom, workshop"@en ;
+  skos:notation "werkraum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Kunst- oder Werkraum, Werkstatt mit Werkzeugen und Arbeitsplätzen"@de ;
+  skos:definition "Art room or workroom, workshop with tools and workstations"@en ;
+  skos:altLabel "Kunstraum"@de ;
+  skos:altLabel "Art room"@en ;
+  skos:altLabel "Werkstatt"@de ;
+  skos:altLabel "Workshop"@en ;
+  skos:altLabel "Technikraum"@de ;
+  skos:altLabel "Technology room"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/lehrkueche> a skos:Concept ;
+  skos:prefLabel "Lehrküche"@de ;
+  skos:prefLabel "Teaching kitchen"@en ;
+  skos:notation "lehrkueche" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Küche für den Unterricht mit Herden und Arbeitsflächen"@de ;
+  skos:definition "Teaching kitchen with stoves and work surfaces"@en ;
+  skos:altLabel "Schulküche"@de ;
+  skos:altLabel "School kitchen"@en ;
+  skos:altLabel "Küche"@de ;
+  skos:altLabel "Kitchen"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/computerraum> a skos:Concept ;
+  skos:prefLabel "Computerraum"@de ;
+  skos:prefLabel "Computer room"@en ;
+  skos:notation "computerraum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Raum mit Rechnern an festen Arbeitsplätzen"@de ;
+  skos:definition "Room with computers at fixed workstations"@en ;
+  skos:altLabel "PC-Raum"@de ;
+  skos:altLabel "PC room"@en ;
+  skos:altLabel "Medienraum"@de ;
+  skos:altLabel "Media room"@en ;
+  skos:altLabel "Rechnerraum"@de ;
+  skos:altLabel "Computer lab"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/draussen> a skos:Concept ;
+  skos:prefLabel "Außengelände"@de ;
+  skos:prefLabel "Outdoor area"@en ;
+  skos:notation "draussen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Schulhof, Gelände, Natur, Betrieb, Museum oder anderer Ort außerhalb des Unterrichtsraums"@de ;
+  skos:definition "Schoolyard, grounds, nature, company, museum or other place outside the classroom"@en ;
+  skos:altLabel "Schulhof"@de ;
+  skos:altLabel "Schoolyard"@en ;
+  skos:altLabel "im Freien"@de ;
+  skos:altLabel "outdoors"@en ;
+  skos:altLabel "Exkursion"@de ;
+  skos:altLabel "Field trip"@en ;
+  skos:altLabel "außerschulischer Lernort"@de ;
+  skos:altLabel "out-of-school learning site"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/ausserschulisch> a skos:Concept ;
+  skos:prefLabel "Außerschulischer Ort, Arbeitsplatz im Betrieb"@de ;
+  skos:prefLabel "Out-of-school site, workplace in a company"@en ;
+  skos:notation "ausserschulisch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Betrieb, Museum oder anderer Ort außerhalb der Schule; weitere Eigenschaften nach Angabe"@de ;
+  skos:definition "Company, museum or other place outside school; further features as specified"@en ;
+  skos:altLabel "Betrieb"@de ;
+  skos:altLabel "Company"@en ;
+  skos:altLabel "Museum"@de ;
+  skos:altLabel "Museum"@en ;
+  skos:altLabel "Arbeitsplatz im Betrieb"@de ;
+  skos:altLabel "Workplace in a company"@en ;
+  skos:altLabel "Exkursionsort"@de ;
+  skos:altLabel "Field trip site"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/digital> a skos:Concept ;
+  skos:prefLabel "Digitaler Raum"@de ;
+  skos:prefLabel "Digital room"@en ;
+  skos:notation "digital" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Online-Raum für Distanz- oder Fernlernen; jede Person hat ihren eigenen Platz"@de ;
+  skos:definition "Online room for distance or remote learning; each person has their own place"@en ;
+  skos:altLabel "online"@de ;
+  skos:altLabel "online"@en ;
+  skos:altLabel "Distanz"@de ;
+  skos:altLabel "Distance"@en ;
+  skos:altLabel "virtueller Raum"@de ;
+  skos:altLabel "virtual room"@en ;
+  skos:altLabel "Videokonferenz"@de ;
+  skos:altLabel "Video conference"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumtyp/fachraum> a skos:Concept ;
+  skos:prefLabel "Fachraum oder Werkstatt"@de ;
+  skos:prefLabel "Specialist room or workshop"@en ;
+  skos:notation "fachraum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumtyp/> ;
+  skos:definition "Labor, Werkstatt, Lehrküche, Musikraum, Übungsraum oder Skills Lab mit fachlicher Ausstattung"@de ;
+  skos:definition "Laboratory, workshop, teaching kitchen, music room, practice room or skills lab with specialist equipment"@en ;
+  skos:altLabel "Labor"@de ;
+  skos:altLabel "Lab"@en ;
+  skos:altLabel "Werkstatt"@de ;
+  skos:altLabel "Workshop"@en ;
+  skos:altLabel "Lehrküche"@de ;
+  skos:altLabel "Teaching kitchen"@en ;
+  skos:altLabel "Übungsraum"@de ;
+  skos:altLabel "Practice room"@en ;
+  skos:altLabel "Skills Lab"@de ;
+  skos:altLabel "Skills Lab"@en ;
+  skos:altLabel "Werkraum"@de ;
+  skos:altLabel "Workroom"@en .
+

@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/anleitung/> a skos:ConceptScheme ;
+  dct:title "Anleitungsgrad"@de ;
+  dct:title "Degree of guidance"@en ;
+  dct:description "Menge expliziter Struktur und Information (Facette B1)."@de ;
+  dct:description "Amount of explicit structure and information (facet B1)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/anleitung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/anleitung/explizit>, <https://w3id.org/szenariobaukasten/vocab/anleitung/geleitet>, <https://w3id.org/szenariobaukasten/vocab/anleitung/offen> .
+
+<https://w3id.org/szenariobaukasten/vocab/anleitung/explizit> a skos:Concept ;
+  skos:prefLabel "explizit-instruiert"@de ;
+  skos:prefLabel "explicitly instructed"@en ;
+  skos:notation "explizit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anleitung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anleitung/> ;
+  skos:definition "Vollständige Information und Modellierung vor oder während der Bearbeitung"@de ;
+  skos:definition "Complete information and modeling before or during the task"@en ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/31> ;
+  fmt:rang 2 .
+
+<https://w3id.org/szenariobaukasten/vocab/anleitung/geleitet> a skos:Concept ;
+  skos:prefLabel "geleitet-entdeckend"@de ;
+  skos:prefLabel "guided discovery"@en ;
+  skos:notation "geleitet" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anleitung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anleitung/> ;
+  skos:definition "Eigene Erarbeitung mit Hinweisen, Strukturhilfen oder Rückmeldung"@de ;
+  skos:definition "Independent work with hints, structural aids or feedback"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/14-1> ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/anleitung/offen> a skos:Concept ;
+  skos:prefLabel "offen-entdeckend"@de ;
+  skos:prefLabel "open discovery"@en ;
+  skos:notation "offen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/anleitung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/anleitung/> ;
+  skos:definition "Eigene Erarbeitung ohne inhaltliche Hilfen"@de ;
+  skos:definition "Independent work without content-related support"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/14-2> ;
+  fmt:rang 0 .
+

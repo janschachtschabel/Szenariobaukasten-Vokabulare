@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> a skos:ConceptScheme ;
+  dct:title "Rolle der Lehrkraft"@de ;
+  dct:title "Role of the teacher"@en ;
+  dct:description "Was tut die Lehrkraft überwiegend?"@de ;
+  dct:description "What does the teacher mainly do?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/erklaeren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/anleiten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/moderieren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/begleiten> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/erklaeren> a skos:Concept ;
+  skos:prefLabel "vortragen, vormachen, erklären"@de ;
+  skos:prefLabel "presenting, demonstrating, explaining"@en ;
+  skos:notation "erklaeren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/anleiten> a skos:Concept ;
+  skos:prefLabel "Schritt für Schritt führen"@de ;
+  skos:prefLabel "guiding step by step"@en ;
+  skos:notation "anleiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/moderieren> a skos:Concept ;
+  skos:prefLabel "Gespräch und Austausch leiten"@de ;
+  skos:prefLabel "moderating conversation and exchange"@en ;
+  skos:notation "moderieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/begleiten> a skos:Concept ;
+  skos:prefLabel "beraten, während die Lernenden selbst arbeiten"@de ;
+  skos:prefLabel "advising while learners work on their own"@en ;
+  skos:notation "begleiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rolle/> .

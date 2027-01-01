@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> a skos:ConceptScheme ;
+  dct:title "Wer teilt zu"@de ;
+  dct:title "Who assigns"@en ;
+  dct:description "Wer entscheidet, wer was bekommt?"@de ;
+  dct:description "Who decides who gets what?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/lernende>, <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/beide>, <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/entfaellt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/lehrkraft> a skos:Concept ;
+  skos:prefLabel "die Lehrkraft teilt zu"@de ;
+  skos:prefLabel "the teacher assigns"@en ;
+  skos:notation "lehrkraft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/lernende> a skos:Concept ;
+  skos:prefLabel "die Lernenden wählen"@de ;
+  skos:prefLabel "learners choose"@en ;
+  skos:notation "lernende" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/beide> a skos:Concept ;
+  skos:prefLabel "gemeinsam"@de ;
+  skos:prefLabel "jointly"@en ;
+  skos:notation "beide" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/entfaellt> a skos:Concept ;
+  skos:prefLabel "es wird nichts Verschiedenes verteilt"@de ;
+  skos:prefLabel "nothing different is distributed"@en ;
+  skos:notation "entfaellt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zuweisung/> .

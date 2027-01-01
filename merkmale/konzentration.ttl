@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> a skos:ConceptScheme ;
+  dct:title "Ausdauer"@de ;
+  dct:title "Stamina"@en ;
+  dct:description "Wie lange müssen Lernende am Stück bei einer Sache bleiben?"@de ;
+  dct:description "How long do learners have to stay with one thing at a stretch?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/kurz>, <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/lang> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/kurz> a skos:Concept ;
+  skos:prefLabel "nur kurze Abschnitte gelingen"@de ;
+  skos:prefLabel "only short segments work"@en ;
+  skos:notation "kurz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/lang> a skos:Concept ;
+  skos:prefLabel "lange ruhige Arbeit gelingt"@de ;
+  skos:prefLabel "long, quiet work is possible"@en ;
+  skos:notation "lang" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/konzentration/> .

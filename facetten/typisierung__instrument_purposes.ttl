@@ -1,0 +1,734 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> a skos:ConceptScheme ;
+  dct:title "Einsatzzweck"@de ;
+  dct:title "Purpose of use"@en ;
+  dct:description "Ein bis drei Oberzwecke je Ressource, der erste ist der Hauptzweck; Teilzwecke für Navigation und feine Zuordnung."@de ;
+  dct:description "One to three main purposes per resource, the first is the primary purpose; sub-purposes for navigation and fine-grained assignment."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.aufmerksamkeit>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.vorwissen>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.ziel>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.klima>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.struktur>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.problem>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.rezeption>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.notieren>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.impuls>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.vormachen>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.beispiele>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.zusammenfassung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.angeleitet>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.entdeckend>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.begriffe>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.analyse>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.abrufen>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.muster>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.automatisieren>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.fehler>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.fall>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.produkt>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.konstruktion>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.transfer>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.debatte>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.argumentation>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.fragend>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.perspektive>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.tandem>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.arbeitsteilig>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.erklaeren>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.rollen>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.simulation>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.spiel>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.praxis>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.ort>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.ideen>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.prototyp>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.inszenieren>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.medien>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.selbst>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.rueckmeldung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.bilanz>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.strategie>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.kurzcheck>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.kriterien>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.selbst_peer>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.leistung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.planung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.wahl>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.vereinbarung>, <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.routinen> .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg> a skos:Concept ;
+  skos:prefLabel "Einstieg und Aktivierung"@de ;
+  skos:prefLabel "Lesson opening and activation"@en ;
+  skos:notation "zweck.einstieg" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Interesse wecken, ankommen, an Vorwissen anknüpfen, Ziele klären."@de ;
+  skos:definition "Arouse interest, settle in, connect to prior knowledge, clarify goals."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.aufmerksamkeit> a skos:Concept ;
+  skos:prefLabel "Aufmerksamkeit bündeln"@de ;
+  skos:prefLabel "Focusing attention"@en ;
+  skos:notation "zweck.einstieg.aufmerksamkeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Einstieg und Aktivierung“: Aufmerksamkeit bündeln."@de ;
+  skos:definition "Sub-purpose of “Lesson opening and activation”: Focusing attention."@en ;
+  skos:altLabel "Energizer"@de ;
+  skos:altLabel "Energizer"@en ;
+  skos:altLabel "Hook"@de ;
+  skos:altLabel "Hook"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.vorwissen> a skos:Concept ;
+  skos:prefLabel "Vorwissen aktivieren"@de ;
+  skos:prefLabel "Activating prior knowledge"@en ;
+  skos:notation "zweck.einstieg.vorwissen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Einstieg und Aktivierung“: Vorwissen aktivieren."@de ;
+  skos:definition "Sub-purpose of “Lesson opening and activation”: Activating prior knowledge."@en ;
+  skos:altLabel "Anknüpfen"@de ;
+  skos:altLabel "Connecting to prior knowledge"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.ziel> a skos:Concept ;
+  skos:prefLabel "Ziel und Nutzen klären"@de ;
+  skos:prefLabel "Clarifying goals and benefits"@en ;
+  skos:notation "zweck.einstieg.ziel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Einstieg und Aktivierung“: Ziel und Nutzen klären."@de ;
+  skos:definition "Sub-purpose of “Lesson opening and activation”: Clarifying goals and benefits."@en ;
+  skos:altLabel "Zieltransparenz"@de ;
+  skos:altLabel "Goal transparency"@en ;
+  skos:altLabel "Lebensweltbezug"@de ;
+  skos:altLabel "Real-life relevance"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.einstieg.klima> a skos:Concept ;
+  skos:prefLabel "Lernklima aufbauen"@de ;
+  skos:prefLabel "Building a learning climate"@en ;
+  skos:notation "zweck.einstieg.klima" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Einstieg und Aktivierung“: Lernklima aufbauen."@de ;
+  skos:definition "Sub-purpose of “Lesson opening and activation”: Building a learning climate."@en ;
+  skos:altLabel "Icebreaker"@de ;
+  skos:altLabel "Icebreaker"@en ;
+  skos:altLabel "Warm-up"@de ;
+  skos:altLabel "Warm-up"@en ;
+  skos:altLabel "Teambuilding"@de ;
+  skos:altLabel "Team building"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung> a skos:Concept ;
+  skos:prefLabel "Orientierung und Vorstrukturierung"@de ;
+  skos:prefLabel "Orientation and pre-structuring"@en ;
+  skos:notation "zweck.orientierung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Thema verorten, Struktur anbieten, Inhalte aufnehmen und ordnen."@de ;
+  skos:definition "Situate the topic, offer structure, take in and organize content."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.struktur> a skos:Concept ;
+  skos:prefLabel "Struktur vorgeben"@de ;
+  skos:prefLabel "Providing structure"@en ;
+  skos:notation "zweck.orientierung.struktur" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Orientierung und Vorstrukturierung“: Struktur vorgeben."@de ;
+  skos:definition "Sub-purpose of “Orientation and pre-structuring”: Providing structure."@en ;
+  skos:altLabel "Advance Organizer"@de ;
+  skos:altLabel "Advance Organizer"@en ;
+  skos:altLabel "Gliederung"@de ;
+  skos:altLabel "Outline"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.problem> a skos:Concept ;
+  skos:prefLabel "Problem präsentieren"@de ;
+  skos:prefLabel "Presenting a problem"@en ;
+  skos:notation "zweck.orientierung.problem" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Orientierung und Vorstrukturierung“: Problem präsentieren."@de ;
+  skos:definition "Sub-purpose of “Orientation and pre-structuring”: Presenting a problem."@en ;
+  skos:altLabel "Leitfrage"@de ;
+  skos:altLabel "Guiding question"@en ;
+  skos:altLabel "Widerspruch"@de ;
+  skos:altLabel "Contradiction"@en ;
+  skos:altLabel "Anomalie"@de ;
+  skos:altLabel "Anomaly"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.rezeption> a skos:Concept ;
+  skos:prefLabel "Inhalte aufnehmen"@de ;
+  skos:prefLabel "Taking in content"@en ;
+  skos:notation "zweck.orientierung.rezeption" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Orientierung und Vorstrukturierung“: Inhalte aufnehmen."@de ;
+  skos:definition "Sub-purpose of “Orientation and pre-structuring”: Taking in content."@en ;
+  skos:altLabel "Lektüre"@de ;
+  skos:altLabel "Reading"@en ;
+  skos:altLabel "Medieninput"@de ;
+  skos:altLabel "Media input"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.orientierung.notieren> a skos:Concept ;
+  skos:prefLabel "Notieren und Markieren"@de ;
+  skos:prefLabel "Note-taking and highlighting"@en ;
+  skos:notation "zweck.orientierung.notieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Orientierung und Vorstrukturierung“: Notieren und Markieren."@de ;
+  skos:definition "Sub-purpose of “Orientation and pre-structuring”: Note-taking and highlighting."@en ;
+  skos:altLabel "Annotation"@de ;
+  skos:altLabel "Annotation"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung> a skos:Concept ;
+  skos:prefLabel "Darbietung und Instruktion"@de ;
+  skos:prefLabel "Presentation and instruction"@en ;
+  skos:notation "zweck.darbietung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Inhalte darstellen, erklären, vormachen und zusammenfassen."@de ;
+  skos:definition "Present, explain, demonstrate and summarize content."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.impuls> a skos:Concept ;
+  skos:prefLabel "Kurzvortrag und Impuls"@de ;
+  skos:prefLabel "Short lecture and prompt"@en ;
+  skos:notation "zweck.darbietung.impuls" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Darbietung und Instruktion“: Kurzvortrag und Impuls."@de ;
+  skos:definition "Sub-purpose of “Presentation and instruction”: Short lecture and prompt."@en ;
+  skos:altLabel "Mini-Lecture"@de ;
+  skos:altLabel "Mini-Lecture"@en ;
+  skos:altLabel "Input"@de ;
+  skos:altLabel "Input"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.vormachen> a skos:Concept ;
+  skos:prefLabel "Vormachen und Modellieren"@de ;
+  skos:prefLabel "Demonstrating and modeling"@en ;
+  skos:notation "zweck.darbietung.vormachen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Darbietung und Instruktion“: Vormachen und Modellieren."@de ;
+  skos:definition "Sub-purpose of “Presentation and instruction”: Demonstrating and modeling."@en ;
+  skos:altLabel "Demonstration"@de ;
+  skos:altLabel "Demonstration"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.beispiele> a skos:Concept ;
+  skos:prefLabel "Lösungsbeispiele"@de ;
+  skos:prefLabel "Worked examples"@en ;
+  skos:notation "zweck.darbietung.beispiele" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Darbietung und Instruktion“: Lösungsbeispiele."@de ;
+  skos:definition "Sub-purpose of “Presentation and instruction”: Worked examples."@en ;
+  skos:altLabel "Worked Examples"@de ;
+  skos:altLabel "Musterlösung"@de ;
+  skos:altLabel "Model solution"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.darbietung.zusammenfassung> a skos:Concept ;
+  skos:prefLabel "Strukturierende Zusammenfassung"@de ;
+  skos:prefLabel "Structuring summary"@en ;
+  skos:notation "zweck.darbietung.zusammenfassung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Darbietung und Instruktion“: Strukturierende Zusammenfassung."@de ;
+  skos:definition "Sub-purpose of “Presentation and instruction”: Structuring summary."@en ;
+  skos:altLabel "Tafelbild"@de ;
+  skos:altLabel "Board summary"@en ;
+  skos:altLabel "Recap"@de ;
+  skos:altLabel "Recap"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung> a skos:Concept ;
+  skos:prefLabel "Erarbeitung"@de ;
+  skos:prefLabel "Elaboration"@en ;
+  skos:notation "zweck.erarbeitung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Neue Inhalte selbst erschließen, angeleitet oder entdeckend."@de ;
+  skos:definition "Work out new content oneself, guided or through discovery."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.angeleitet> a skos:Concept ;
+  skos:prefLabel "Angeleitete Erarbeitung"@de ;
+  skos:prefLabel "Guided elaboration"@en ;
+  skos:notation "zweck.erarbeitung.angeleitet" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erarbeitung“: Angeleitete Erarbeitung."@de ;
+  skos:definition "Sub-purpose of “Elaboration”: Guided elaboration."@en ;
+  skos:altLabel "Guided Discovery"@de ;
+  skos:altLabel "Guided Discovery"@en ;
+  skos:altLabel "Scaffolding"@de ;
+  skos:altLabel "Scaffolding"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.entdeckend> a skos:Concept ;
+  skos:prefLabel "Offene Erkundung"@de ;
+  skos:prefLabel "Open exploration"@en ;
+  skos:notation "zweck.erarbeitung.entdeckend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erarbeitung“: Offene Erkundung."@de ;
+  skos:definition "Sub-purpose of “Elaboration”: Open exploration."@en ;
+  skos:altLabel "Inquiry"@de ;
+  skos:altLabel "Inquiry"@en ;
+  skos:altLabel "Exploratives Lernen"@de ;
+  skos:altLabel "Exploratory learning"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.begriffe> a skos:Concept ;
+  skos:prefLabel "Begriffe und Konzepte bilden"@de ;
+  skos:prefLabel "Forming terms and concepts"@en ;
+  skos:notation "zweck.erarbeitung.begriffe" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erarbeitung“: Begriffe und Konzepte bilden."@de ;
+  skos:definition "Sub-purpose of “Elaboration”: Forming terms and concepts."@en ;
+  skos:altLabel "Concept Formation"@de ;
+  skos:altLabel "Concept Formation"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung.analyse> a skos:Concept ;
+  skos:prefLabel "Analysieren und Interpretieren"@de ;
+  skos:prefLabel "Analyzing and interpreting"@en ;
+  skos:notation "zweck.erarbeitung.analyse" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erarbeitung“: Analysieren und Interpretieren."@de ;
+  skos:definition "Sub-purpose of “Elaboration”: Analyzing and interpreting."@en ;
+  skos:altLabel "Textanalyse"@de ;
+  skos:altLabel "Text analysis"@en ;
+  skos:altLabel "Quellenanalyse"@de ;
+  skos:altLabel "Source analysis"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung> a skos:Concept ;
+  skos:prefLabel "Übung und Festigung"@de ;
+  skos:prefLabel "Practice and consolidation"@en ;
+  skos:notation "zweck.uebung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Gelerntes abrufen, einüben, automatisieren und Fehler bearbeiten."@de ;
+  skos:definition "Retrieve, practice and automatize what has been learned and work on errors."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.abrufen> a skos:Concept ;
+  skos:prefLabel "Wiederholen und Abrufen"@de ;
+  skos:prefLabel "Reviewing and retrieving"@en ;
+  skos:notation "zweck.uebung.abrufen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Übung und Festigung“: Wiederholen und Abrufen."@de ;
+  skos:definition "Sub-purpose of “Practice and consolidation”: Reviewing and retrieving."@en ;
+  skos:altLabel "Retrieval Practice"@de ;
+  skos:altLabel "Retrieval Practice"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.muster> a skos:Concept ;
+  skos:prefLabel "Üben an Musteraufgaben"@de ;
+  skos:prefLabel "Practicing with model tasks"@en ;
+  skos:notation "zweck.uebung.muster" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Übung und Festigung“: Üben an Musteraufgaben."@de ;
+  skos:definition "Sub-purpose of “Practice and consolidation”: Practicing with model tasks."@en ;
+  skos:altLabel "Near Transfer"@de ;
+  skos:altLabel "Near Transfer"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.automatisieren> a skos:Concept ;
+  skos:prefLabel "Automatisieren"@de ;
+  skos:prefLabel "Automatizing"@en ;
+  skos:notation "zweck.uebung.automatisieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Übung und Festigung“: Automatisieren."@de ;
+  skos:definition "Sub-purpose of “Practice and consolidation”: Automatizing."@en ;
+  skos:altLabel "Drill"@de ;
+  skos:altLabel "Drill"@en ;
+  skos:altLabel "Fluency"@de ;
+  skos:altLabel "Fluency"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.uebung.fehler> a skos:Concept ;
+  skos:prefLabel "Fehler analysieren und korrigieren"@de ;
+  skos:prefLabel "Analyzing and correcting errors"@en ;
+  skos:notation "zweck.uebung.fehler" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Übung und Festigung“: Fehler analysieren und korrigieren."@de ;
+  skos:definition "Sub-purpose of “Practice and consolidation”: Analyzing and correcting errors."@en ;
+  skos:altLabel "Fehleranalyse"@de ;
+  skos:altLabel "Error analysis"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung> a skos:Concept ;
+  skos:prefLabel "Anwendung und Problemlösen"@de ;
+  skos:prefLabel "Application and problem solving"@en ;
+  skos:notation "zweck.anwendung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Wissen auf Fälle, Probleme und Produkte übertragen."@de ;
+  skos:definition "Transfer knowledge to cases, problems and products."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.fall> a skos:Concept ;
+  skos:prefLabel "Fälle und Szenarien bearbeiten"@de ;
+  skos:prefLabel "Working on cases and scenarios"@en ;
+  skos:notation "zweck.anwendung.fall" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Anwendung und Problemlösen“: Fälle und Szenarien bearbeiten."@de ;
+  skos:definition "Sub-purpose of “Application and problem solving”: Working on cases and scenarios."@en ;
+  skos:altLabel "Case"@de ;
+  skos:altLabel "Case"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.produkt> a skos:Concept ;
+  skos:prefLabel "Projekt- und Produktaufgaben"@de ;
+  skos:prefLabel "Project and product tasks"@en ;
+  skos:notation "zweck.anwendung.produkt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Anwendung und Problemlösen“: Projekt- und Produktaufgaben."@de ;
+  skos:definition "Sub-purpose of “Application and problem solving”: Project and product tasks."@en ;
+  skos:altLabel "Projektarbeit"@de ;
+  skos:altLabel "Project work"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.konstruktion> a skos:Concept ;
+  skos:prefLabel "Entwerfen und Konstruieren"@de ;
+  skos:prefLabel "Designing and constructing"@en ;
+  skos:notation "zweck.anwendung.konstruktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Anwendung und Problemlösen“: Entwerfen und Konstruieren."@de ;
+  skos:definition "Sub-purpose of “Application and problem solving”: Designing and constructing."@en ;
+  skos:altLabel "Engineering Challenge"@de ;
+  skos:altLabel "Engineering Challenge"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.anwendung.transfer> a skos:Concept ;
+  skos:prefLabel "Transfer"@de ;
+  skos:prefLabel "Transfer"@en ;
+  skos:notation "zweck.anwendung.transfer" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Anwendung und Problemlösen“: Transfer."@de ;
+  skos:definition "Sub-purpose of “Application and problem solving”: Transfer."@en ;
+  skos:altLabel "Far Transfer"@de ;
+  skos:altLabel "Far Transfer"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs> a skos:Concept ;
+  skos:prefLabel "Kommunikation und Diskurs"@de ;
+  skos:prefLabel "Communication and discourse"@en ;
+  skos:notation "zweck.diskurs" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Standpunkte austauschen, begründen, abwägen und Perspektiven wechseln."@de ;
+  skos:definition "Exchange, justify and weigh points of view and switch perspectives."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.debatte> a skos:Concept ;
+  skos:prefLabel "Diskussion und Debatte"@de ;
+  skos:prefLabel "Discussion and debate"@en ;
+  skos:notation "zweck.diskurs.debatte" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kommunikation und Diskurs“: Diskussion und Debatte."@de ;
+  skos:definition "Sub-purpose of “Communication and discourse”: Discussion and debate."@en ;
+  skos:altLabel "Pro und Contra"@de ;
+  skos:altLabel "Pro and con"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.argumentation> a skos:Concept ;
+  skos:prefLabel "Argumentieren und Begründen"@de ;
+  skos:prefLabel "Arguing and justifying"@en ;
+  skos:notation "zweck.diskurs.argumentation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kommunikation und Diskurs“: Argumentieren und Begründen."@de ;
+  skos:definition "Sub-purpose of “Communication and discourse”: Arguing and justifying."@en ;
+  skos:altLabel "Evidence-based Reasoning"@de ;
+  skos:altLabel "Evidence-based Reasoning"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.fragend> a skos:Concept ;
+  skos:prefLabel "Fragend-entwickelndes Gespräch"@de ;
+  skos:prefLabel "Guided questioning dialogue"@en ;
+  skos:notation "zweck.diskurs.fragend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kommunikation und Diskurs“: Fragend-entwickelndes Gespräch."@de ;
+  skos:definition "Sub-purpose of “Communication and discourse”: Guided questioning dialogue."@en ;
+  skos:altLabel "Sokratisches Gespräch"@de ;
+  skos:altLabel "Socratic dialogue"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.diskurs.perspektive> a skos:Concept ;
+  skos:prefLabel "Perspektivwechsel und Kontroverse"@de ;
+  skos:prefLabel "Change of perspective and controversy"@en ;
+  skos:notation "zweck.diskurs.perspektive" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kommunikation und Diskurs“: Perspektivwechsel und Kontroverse."@de ;
+  skos:definition "Sub-purpose of “Communication and discourse”: Change of perspective and controversy."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation> a skos:Concept ;
+  skos:prefLabel "Kooperation"@de ;
+  skos:prefLabel "Cooperation"@en ;
+  skos:notation "zweck.kooperation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Gemeinsam lernen mit gegenseitiger Abhängigkeit und geteilter Verantwortung."@de ;
+  skos:definition "Learning together with mutual interdependence and shared responsibility."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.tandem> a skos:Concept ;
+  skos:prefLabel "Strukturierter Austausch zu zweit"@de ;
+  skos:prefLabel "Structured exchange in pairs"@en ;
+  skos:notation "zweck.kooperation.tandem" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kooperation“: Strukturierter Austausch zu zweit."@de ;
+  skos:definition "Sub-purpose of “Cooperation”: Structured exchange in pairs."@en ;
+  skos:altLabel "Lerntandem"@de ;
+  skos:altLabel "Learning tandem"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.arbeitsteilig> a skos:Concept ;
+  skos:prefLabel "Arbeitsteilige Gruppenarbeit"@de ;
+  skos:prefLabel "Group work with division of labor"@en ;
+  skos:notation "zweck.kooperation.arbeitsteilig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kooperation“: Arbeitsteilige Gruppenarbeit."@de ;
+  skos:definition "Sub-purpose of “Cooperation”: Group work with division of labor."@en ;
+  skos:altLabel "Expertengruppen"@de ;
+  skos:altLabel "Expert groups"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.erklaeren> a skos:Concept ;
+  skos:prefLabel "Gegenseitig erklären"@de ;
+  skos:prefLabel "Explaining to each other"@en ;
+  skos:notation "zweck.kooperation.erklaeren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kooperation“: Gegenseitig erklären."@de ;
+  skos:definition "Sub-purpose of “Cooperation”: Explaining to each other."@en ;
+  skos:altLabel "Cooperative Script"@de ;
+  skos:altLabel "Cooperative Script"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.kooperation.rollen> a skos:Concept ;
+  skos:prefLabel "Rollen und Aufgaben koordinieren"@de ;
+  skos:prefLabel "Coordinating roles and tasks"@en ;
+  skos:notation "zweck.kooperation.rollen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kooperation“: Rollen und Aufgaben koordinieren."@de ;
+  skos:definition "Sub-purpose of “Cooperation”: Coordinating roles and tasks."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung> a skos:Concept ;
+  skos:prefLabel "Erfahrung und Handlung"@de ;
+  skos:prefLabel "Experience and action"@en ;
+  skos:notation "zweck.erfahrung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Durch eigenes Tun lernen: simulieren, spielen, experimentieren, vor Ort erkunden."@de ;
+  skos:definition "Learning by doing: simulating, playing, experimenting, exploring on site."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.simulation> a skos:Concept ;
+  skos:prefLabel "Simulation und Planspiel"@de ;
+  skos:prefLabel "Simulation and simulation game"@en ;
+  skos:notation "zweck.erfahrung.simulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erfahrung und Handlung“: Simulation und Planspiel."@de ;
+  skos:definition "Sub-purpose of “Experience and action”: Simulation and simulation game."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.spiel> a skos:Concept ;
+  skos:prefLabel "Rollenspiel und szenisches Spiel"@de ;
+  skos:prefLabel "Role play and dramatic play"@en ;
+  skos:notation "zweck.erfahrung.spiel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erfahrung und Handlung“: Rollenspiel und szenisches Spiel."@de ;
+  skos:definition "Sub-purpose of “Experience and action”: Role play and dramatic play."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.praxis> a skos:Concept ;
+  skos:prefLabel "Experiment und praktische Übung"@de ;
+  skos:prefLabel "Experiment and practical exercise"@en ;
+  skos:notation "zweck.erfahrung.praxis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erfahrung und Handlung“: Experiment und praktische Übung."@de ;
+  skos:definition "Sub-purpose of “Experience and action”: Experiment and practical exercise."@en ;
+  skos:altLabel "Labor"@de ;
+  skos:altLabel "Lab"@en ;
+  skos:altLabel "Werkstatt"@de ;
+  skos:altLabel "Workshop"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erfahrung.ort> a skos:Concept ;
+  skos:prefLabel "Lernen vor Ort"@de ;
+  skos:prefLabel "Learning on site"@en ;
+  skos:notation "zweck.erfahrung.ort" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Erfahrung und Handlung“: Lernen vor Ort."@de ;
+  skos:definition "Sub-purpose of “Experience and action”: Learning on site."@en ;
+  skos:altLabel "Exkursion"@de ;
+  skos:altLabel "Field trip"@en ;
+  skos:altLabel "Feldstudie"@de ;
+  skos:altLabel "Field study"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung> a skos:Concept ;
+  skos:prefLabel "Kreative Produktion und Gestaltung"@de ;
+  skos:prefLabel "Creative production and design"@en ;
+  skos:notation "zweck.gestaltung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Ideen finden und Neues entwerfen, herstellen oder inszenieren."@de ;
+  skos:definition "Find ideas and design, make or stage something new."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.ideen> a skos:Concept ;
+  skos:prefLabel "Ideen finden"@de ;
+  skos:prefLabel "Finding ideas"@en ;
+  skos:notation "zweck.gestaltung.ideen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kreative Produktion und Gestaltung“: Ideen finden."@de ;
+  skos:definition "Sub-purpose of “Creative production and design”: Finding ideas."@en ;
+  skos:altLabel "Brainstorming"@de ;
+  skos:altLabel "Brainstorming"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.prototyp> a skos:Concept ;
+  skos:prefLabel "Prototypen und Artefakte bauen"@de ;
+  skos:prefLabel "Building prototypes and artifacts"@en ;
+  skos:notation "zweck.gestaltung.prototyp" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kreative Produktion und Gestaltung“: Prototypen und Artefakte bauen."@de ;
+  skos:definition "Sub-purpose of “Creative production and design”: Building prototypes and artifacts."@en ;
+  skos:altLabel "Making"@de ;
+  skos:altLabel "Making"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.inszenieren> a skos:Concept ;
+  skos:prefLabel "Erzählen und Inszenieren"@de ;
+  skos:prefLabel "Storytelling and staging"@en ;
+  skos:notation "zweck.gestaltung.inszenieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kreative Produktion und Gestaltung“: Erzählen und Inszenieren."@de ;
+  skos:definition "Sub-purpose of “Creative production and design”: Storytelling and staging."@en ;
+  skos:altLabel "Storytelling"@de ;
+  skos:altLabel "Storytelling"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.gestaltung.medien> a skos:Concept ;
+  skos:prefLabel "Medien produzieren"@de ;
+  skos:prefLabel "Producing media"@en ;
+  skos:notation "zweck.gestaltung.medien" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Kreative Produktion und Gestaltung“: Medien produzieren."@de ;
+  skos:definition "Sub-purpose of “Creative production and design”: Producing media."@en ;
+  skos:altLabel "Remix"@de ;
+  skos:altLabel "Remix"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion> a skos:Concept ;
+  skos:prefLabel "Reflexion und Metakognition"@de ;
+  skos:prefLabel "Reflection and metacognition"@en ;
+  skos:notation "zweck.reflexion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Über das eigene Lernen nachdenken, Rückmeldung geben und Strategien anpassen."@de ;
+  skos:definition "Think about one's own learning, give feedback and adapt strategies."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.selbst> a skos:Concept ;
+  skos:prefLabel "Selbstreflexion"@de ;
+  skos:prefLabel "Self-reflection"@en ;
+  skos:notation "zweck.reflexion.selbst" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Reflexion und Metakognition“: Selbstreflexion."@de ;
+  skos:definition "Sub-purpose of “Reflection and metacognition”: Self-reflection."@en ;
+  skos:altLabel "Lerntagebuch"@de ;
+  skos:altLabel "Learning journal"@en ;
+  skos:altLabel "Journal"@de ;
+  skos:altLabel "Journal"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.rueckmeldung> a skos:Concept ;
+  skos:prefLabel "Rückmeldung geben und nehmen"@de ;
+  skos:prefLabel "Giving and receiving feedback"@en ;
+  skos:notation "zweck.reflexion.rueckmeldung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Reflexion und Metakognition“: Rückmeldung geben und nehmen."@de ;
+  skos:definition "Sub-purpose of “Reflection and metacognition”: Giving and receiving feedback."@en ;
+  skos:altLabel "Peer-Feedback"@de ;
+  skos:altLabel "Peer feedback"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.bilanz> a skos:Concept ;
+  skos:prefLabel "Lernbilanz und Rückblick"@de ;
+  skos:prefLabel "Learning review and retrospective"@en ;
+  skos:notation "zweck.reflexion.bilanz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Reflexion und Metakognition“: Lernbilanz und Rückblick."@de ;
+  skos:definition "Sub-purpose of “Reflection and metacognition”: Learning review and retrospective."@en ;
+  skos:altLabel "Retrospektive"@de ;
+  skos:altLabel "Retrospective"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.reflexion.strategie> a skos:Concept ;
+  skos:prefLabel "Strategien reflektieren"@de ;
+  skos:prefLabel "Reflecting on strategies"@en ;
+  skos:notation "zweck.reflexion.strategie" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Reflexion und Metakognition“: Strategien reflektieren."@de ;
+  skos:definition "Sub-purpose of “Reflection and metacognition”: Reflecting on strategies."@en ;
+  skos:altLabel "Plan-Do-Review"@de ;
+  skos:altLabel "Plan-Do-Review"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand> a skos:Concept ;
+  skos:prefLabel "Lernstand sichtbar machen und bewerten"@de ;
+  skos:prefLabel "Making the learning level visible and assessing it"@en ;
+  skos:notation "zweck.lernstand" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Lernstände erheben, rückmelden und beurteilen, formativ oder summativ."@de ;
+  skos:definition "Assess learning levels, give feedback and evaluate, formatively or summatively."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.kurzcheck> a skos:Concept ;
+  skos:prefLabel "Kurzer formativer Check"@de ;
+  skos:prefLabel "Short formative check"@en ;
+  skos:notation "zweck.lernstand.kurzcheck" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernstand sichtbar machen und bewerten“: Kurzer formativer Check."@de ;
+  skos:definition "Sub-purpose of “Making the learning level visible and assessing it”: Short formative check."@en ;
+  skos:altLabel "Exit Ticket"@de ;
+  skos:altLabel "Exit Ticket"@en ;
+  skos:altLabel "Monitoring"@de ;
+  skos:altLabel "Monitoring"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.kriterien> a skos:Concept ;
+  skos:prefLabel "Kriterienbasiert beurteilen"@de ;
+  skos:prefLabel "Criteria-based assessment"@en ;
+  skos:notation "zweck.lernstand.kriterien" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernstand sichtbar machen und bewerten“: Kriterienbasiert beurteilen."@de ;
+  skos:definition "Sub-purpose of “Making the learning level visible and assessing it”: Criteria-based assessment."@en ;
+  skos:altLabel "Rubric"@de ;
+  skos:altLabel "Rubric"@en ;
+  skos:altLabel "Kriterienraster"@de ;
+  skos:altLabel "Criteria grid"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.selbst_peer> a skos:Concept ;
+  skos:prefLabel "Selbst- und Peer-Beurteilung"@de ;
+  skos:prefLabel "Self- and peer assessment"@en ;
+  skos:notation "zweck.lernstand.selbst_peer" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernstand sichtbar machen und bewerten“: Selbst- und Peer-Beurteilung."@de ;
+  skos:definition "Sub-purpose of “Making the learning level visible and assessing it”: Self- and peer assessment."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.lernstand.leistung> a skos:Concept ;
+  skos:prefLabel "Authentische Leistungsaufgabe"@de ;
+  skos:prefLabel "Authentic performance task"@en ;
+  skos:notation "zweck.lernstand.leistung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernstand sichtbar machen und bewerten“: Authentische Leistungsaufgabe."@de ;
+  skos:definition "Sub-purpose of “Making the learning level visible and assessing it”: Authentic performance task."@en ;
+  skos:altLabel "Performance Task"@de ;
+  skos:altLabel "Performance Task"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation> a skos:Concept ;
+  skos:prefLabel "Lernorganisation und Steuerung"@de ;
+  skos:prefLabel "Learning organization and management"@en ;
+  skos:notation "zweck.organisation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Rahmen, Wege, Wahl und Vereinbarungen des Lernens organisieren."@de ;
+  skos:definition "Organize the framework, paths, choice and agreements of learning."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.planung> a skos:Concept ;
+  skos:prefLabel "Ziele setzen und Lernen planen"@de ;
+  skos:prefLabel "Setting goals and planning learning"@en ;
+  skos:notation "zweck.organisation.planung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernorganisation und Steuerung“: Ziele setzen und Lernen planen."@de ;
+  skos:definition "Sub-purpose of “Learning organization and management”: Setting goals and planning learning."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.wahl> a skos:Concept ;
+  skos:prefLabel "Lernwege und Wahl"@de ;
+  skos:prefLabel "Learning paths and choice"@en ;
+  skos:notation "zweck.organisation.wahl" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernorganisation und Steuerung“: Lernwege und Wahl."@de ;
+  skos:definition "Sub-purpose of “Learning organization and management”: Learning paths and choice."@en ;
+  skos:altLabel "Choice Board"@de ;
+  skos:altLabel "Choice Board"@en ;
+  skos:altLabel "Lernmenü"@de ;
+  skos:altLabel "Learning menu"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.vereinbarung> a skos:Concept ;
+  skos:prefLabel "Lernverträge und Vereinbarungen"@de ;
+  skos:prefLabel "Learning contracts and agreements"@en ;
+  skos:notation "zweck.organisation.vereinbarung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernorganisation und Steuerung“: Lernverträge und Vereinbarungen."@de ;
+  skos:definition "Sub-purpose of “Learning organization and management”: Learning contracts and agreements."@en ;
+  skos:altLabel "Learning Contract"@de ;
+  skos:altLabel "Learning Contract"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.organisation.routinen> a skos:Concept ;
+  skos:prefLabel "Routinen und Klassenführung"@de ;
+  skos:prefLabel "Routines and classroom management"@en ;
+  skos:notation "zweck.organisation.routinen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
+  skos:definition "Teilzweck von „Lernorganisation und Steuerung“: Routinen und Klassenführung."@de ;
+  skos:definition "Sub-purpose of “Learning organization and management”: Routines and classroom management."@en .
+

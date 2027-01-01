@@ -1,0 +1,44 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> a skos:ConceptScheme ;
+  dct:title "Gehalt der Rückmeldung"@de ;
+  dct:title "Content of feedback"@en ;
+  dct:description "Was sagt die Rückmeldung?"@de ;
+  dct:description "What does the feedback say?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/nur-ergebnis>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/loesung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/begruendung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/naechster-schritt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/nur-ergebnis> a skos:Concept ;
+  skos:prefLabel "richtig oder falsch, Punktzahl"@de ;
+  skos:prefLabel "right or wrong, score"@en ;
+  skos:notation "nur-ergebnis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/loesung> a skos:Concept ;
+  skos:prefLabel "die richtige Lösung"@de ;
+  skos:prefLabel "the correct solution"@en ;
+  skos:notation "loesung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/begruendung> a skos:Concept ;
+  skos:prefLabel "warum etwas stimmt oder nicht"@de ;
+  skos:prefLabel "why something is right or not"@en ;
+  skos:notation "begruendung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/naechster-schritt> a skos:Concept ;
+  skos:prefLabel "was als Nächstes zu tun ist"@de ;
+  skos:prefLabel "what to do next"@en ;
+  skos:notation "naechster-schritt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/rueckmeldegehalt/> .

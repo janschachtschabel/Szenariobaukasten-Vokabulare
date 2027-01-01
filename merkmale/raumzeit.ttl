@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> a skos:ConceptScheme ;
+  dct:title "Ort und Zeit gemeinsam"@de ;
+  dct:title "Shared place and time"@en ;
+  dct:description "Arbeiten alle zur gleichen Zeit am gleichen Ort?"@de ;
+  dct:description "Does everyone work at the same time in the same place?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/vor-ort>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/online-gleichzeitig>, <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/zeitversetzt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/vor-ort> a skos:Concept ;
+  skos:prefLabel "alle am gleichen Ort"@de ;
+  skos:prefLabel "everyone in the same place"@en ;
+  skos:notation "vor-ort" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/online-gleichzeitig> a skos:Concept ;
+  skos:prefLabel "online zur gleichen Zeit"@de ;
+  skos:prefLabel "online at the same time"@en ;
+  skos:notation "online-gleichzeitig" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/zeitversetzt> a skos:Concept ;
+  skos:prefLabel "jede Person zu ihrer Zeit"@de ;
+  skos:prefLabel "each person at their own time"@en ;
+  skos:notation "zeitversetzt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/raumzeit/> .

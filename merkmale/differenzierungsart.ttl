@@ -1,0 +1,107 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> a skos:ConceptScheme ;
+  dct:title "Was verschieden ist"@de ;
+  dct:title "What varies"@en ;
+  dct:description "Worin lässt das Element Unterschiede zu, ohne dass man es umbauen muss?"@de ;
+  dct:description "In what respects does the element allow for differences without having to be restructured?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/nichts>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/niveaus>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/hilfen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/umfang>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/zeit>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/sprache>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/zugang>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/lernweg>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/thema>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/produkt>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/gruppen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/rueckmeldung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/umgebung> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/nichts> a skos:Concept ;
+  skos:prefLabel "alle tun dasselbe"@de ;
+  skos:prefLabel "everyone does the same"@en ;
+  skos:notation "nichts" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/niveaus> a skos:Concept ;
+  skos:prefLabel "Aufgaben auf mehreren Schwierigkeitsstufen"@de ;
+  skos:prefLabel "tasks at several levels of difficulty"@en ;
+  skos:notation "niveaus" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/hilfen> a skos:Concept ;
+  skos:prefLabel "verschieden viele oder starke Hilfen"@de ;
+  skos:prefLabel "varying amounts or strength of support"@en ;
+  skos:notation "hilfen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/umfang> a skos:Concept ;
+  skos:prefLabel "verschieden viele Aufgaben, Pflicht und Zusatz"@de ;
+  skos:prefLabel "varying numbers of tasks, required and optional"@en ;
+  skos:notation "umfang" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/zeit> a skos:Concept ;
+  skos:prefLabel "verschiedenes Tempo"@de ;
+  skos:prefLabel "different pace"@en ;
+  skos:notation "zeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/sprache> a skos:Concept ;
+  skos:prefLabel "sprachlich verschiedene Fassungen"@de ;
+  skos:prefLabel "linguistically different versions"@en ;
+  skos:notation "sprache" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/zugang> a skos:Concept ;
+  skos:prefLabel "verschiedene Darstellung, etwa Bild, Handlung, Text"@de ;
+  skos:prefLabel "different representation, such as image, action, text"@en ;
+  skos:notation "zugang" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/lernweg> a skos:Concept ;
+  skos:prefLabel "verschiedene Wege zum Ziel"@de ;
+  skos:prefLabel "different paths to the goal"@en ;
+  skos:notation "lernweg" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/thema> a skos:Concept ;
+  skos:prefLabel "verschiedene Themen oder Beispiele"@de ;
+  skos:prefLabel "different topics or examples"@en ;
+  skos:notation "thema" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/produkt> a skos:Concept ;
+  skos:prefLabel "verschiedene Formen des Ergebnisses"@de ;
+  skos:prefLabel "different forms of result"@en ;
+  skos:notation "produkt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/gruppen> a skos:Concept ;
+  skos:prefLabel "verschiedene Zusammensetzung der Gruppen"@de ;
+  skos:prefLabel "different group composition"@en ;
+  skos:notation "gruppen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/rueckmeldung> a skos:Concept ;
+  skos:prefLabel "verschieden viel Rückmeldung"@de ;
+  skos:prefLabel "varying amounts of feedback"@en ;
+  skos:notation "rueckmeldung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/umgebung> a skos:Concept ;
+  skos:prefLabel "verschiedener Arbeitsplatz, etwa ruhige Ecke"@de ;
+  skos:prefLabel "different workplace, such as a quiet corner"@en ;
+  skos:notation "umgebung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/differenzierungsart/> .

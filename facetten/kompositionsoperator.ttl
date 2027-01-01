@@ -1,0 +1,73 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> a skos:ConceptScheme ;
+  dct:title "Kompositionsoperator"@de ;
+  dct:title "Composition operator"@en ;
+  dct:description "Wie Bausteine kombiniert werden."@de ;
+  dct:description "How building blocks are combined."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/sequenz>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/schachtelung>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/parallel>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/wiederkehr>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/alternative>, <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/verweis> .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/sequenz> a skos:Concept ;
+  skos:prefLabel "Sequenz"@de ;
+  skos:prefLabel "Sequence"@en ;
+  skos:notation "sequenz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:definition "Bausteine folgen nacheinander"@de ;
+  skos:definition "Building blocks follow one another"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/schachtelung> a skos:Concept ;
+  skos:prefLabel "Schachtelung"@de ;
+  skos:prefLabel "Nesting"@en ;
+  skos:notation "schachtelung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:definition "Ein Baustein füllt einen Slot eines Bausteins höherer Reichweite"@de ;
+  skos:definition "A building block fills a slot of a building block of wider scope"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/parallel> a skos:Concept ;
+  skos:prefLabel "Parallel"@de ;
+  skos:prefLabel "Parallel"@en ;
+  skos:notation "parallel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:definition "Ein Begleitstrang läuft neben dem Hauptablauf"@de ;
+  skos:definition "An accompanying strand runs alongside the main sequence"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/wiederkehr> a skos:Concept ;
+  skos:prefLabel "Wiederkehr"@de ;
+  skos:prefLabel "Recurrence"@en ;
+  skos:notation "wiederkehr" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:definition "Ein Baustein kehrt verteilt mehrfach wieder"@de ;
+  skos:definition "A building block recurs several times, spaced out"@en ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/37-5> .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/alternative> a skos:Concept ;
+  skos:prefLabel "Alternative"@de ;
+  skos:prefLabel "Alternative"@en ;
+  skos:notation "alternative" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:definition "Adaptive Verzweigung nach Diagnose oder Wahl"@de ;
+  skos:definition "Adaptive branching based on diagnosis or choice"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/verweis> a skos:Concept ;
+  skos:prefLabel "Verweis"@de ;
+  skos:prefLabel "Reference"@en ;
+  skos:notation "verweis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/kompositionsoperator/> ;
+  skos:definition "Ein vollständiges Arrangement wird in eines höherer Reichweite eingebunden"@de ;
+  skos:definition "A complete arrangement is embedded in one of wider scope"@en .
+

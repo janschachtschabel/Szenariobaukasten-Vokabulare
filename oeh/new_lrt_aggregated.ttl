@@ -1,0 +1,1088 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/02bfd0fe-96ab-4dd6-a306-ec362ec25ea0> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/02bfd0fe-96ab-4dd6-a306-ec362ec25ea0> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Tests / Fragebögen"@de,
+        "Tests / questionnaires"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/abrufquiz>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ampelspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/computerunterstuetztes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entry-ticket>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/exit-ticket>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fuenf-e-zyklus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gamification>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenrallye>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenturnier>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/just-in-time-teaching>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-lernbegleiter-adaptiv>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klassenarbeit-summativ>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kompetenzraster-diagnose>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernbuero>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/live-abstimmung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mastery-learning-bloom>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/muendliche-leistungsabfrage>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/multiple-choice-test>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/nachsteuern-lernstand>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/peer-instruction>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/poe-hoersaalexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rosenshine-daily-review>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/spiral-wiederholung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/team-based-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vokabeltest-kurzkontrolle> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/05aa0f49-7e1b-498b-a7d5-c5fc8e73b2e2> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/05aa0f49-7e1b-498b-a7d5-c5fc8e73b2e2> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Interaktives Medium"@de,
+        "Interactive medium"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/abrufquiz>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bedingung-veraendern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/belehrbarer-ki-agent>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/blended-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/computerunterstuetztes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entdeckendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/erklaervideo>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/flashcard-spaced-repetition>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/flipped>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gamification>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/just-in-time-teaching>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karteikarten-leitner>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karten-auswerten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-lernbegleiter-adaptiv>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterien-kartensortierung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lueckentext>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/microlearning-impuls>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/microlearning-spaced>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/multiple-choice-test>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/peer-instruction>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/planspiel-simulation-computer>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/programmierte-unterweisung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/serious-game>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/station-rotation-blended>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationsrotation-getaktet>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vbe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/virtuelle-ortserkundung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/zeitstrahl> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/0b2d7dec-8eb1-4a28-9cf2-4f3a4f5a511b> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/0b2d7dec-8eb1-4a28-9cf2-4f3a4f5a511b> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Übungsmaterial"@de,
+        "Practice material"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ablaufkarten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/abrufquiz>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/blitz-anwendung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cognitive-apprenticeship>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/computerunterstuetztes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cooperatives-offenes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/daltonplan>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/darstellungswechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/direkte-instruktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/einzelarbeit-uebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fehleranalyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/flashcard-spaced-repetition>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freiarbeit>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gradual-release>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenrallye>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenturnier>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/induktives-entdecken>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/input-anwendungs-wechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karteikarten-leitner>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-lernbegleiter-adaptiv>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrgang>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernbuero>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lerntempo-duett>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lerntheke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernwerkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesung-selbst-pruefen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesungsbeispiele>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesungsschema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lueckentext>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mastery-learning-bloom>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/microlearning-spaced>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/nachsteuern-lernstand>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/numbered-heads-together>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pair-programming>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/partneruebung-rollenwechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/peer-tutoring>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/programmierte-unterweisung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/referenz-selbstabgleich>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rosenshine-daily-review>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/scaffolding-hilfen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/spiral-wiederholung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/station-rotation-blended>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationenlernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationsrotation-getaktet>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturlegetechnik>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/transferaufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/uebung-variation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/verschachteltes-ueben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/werkstattunterricht>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wochenplanarbeit> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/0d1f8d25-7a81-44d5-b250-1c42bb71c167> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/0d1f8d25-7a81-44d5-b250-1c42bb71c167> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Regelungsintrumente"@de,
+        "Regulatory instruments"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/101c0c66-5202-4eba-9ebf-79f4903752b9> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/101c0c66-5202-4eba-9ebf-79f4903752b9> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Methoden"@de,
+        "Methods"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/11f438d7-cb11-49c2-8e67-2dd7df677092> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/11f438d7-cb11-49c2-8e67-2dd7df677092> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Unterrichtsidee"@de,
+        "Lesson idea"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/1c610f61-9bf0-4d77-8536-b713a3733510> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/1c610f61-9bf0-4d77-8536-b713a3733510> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Primärmaterial"@de,
+        "Primary material"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/1e300ea3-a687-45a3-b215-9c240c1666dc> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/1e300ea3-a687-45a3-b215-9c240c1666dc> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Präsentation"@de,
+        "Presentation"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/advance-organizer>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deduktives-erlaeutern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/direkte-instruktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/elevator-pitch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/getaktete-ergebnisrunde>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/impulsreferat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/input-anwendungs-wechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrervortrag>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/museumsgang>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/referat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorlesung-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vortrag-prompts> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/25957b6b-338e-4379-ba4f-67fc7654ef34> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/25957b6b-338e-4379-ba4f-67fc7654ef34> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Modell / 3D"@de,
+        "Model / 3D"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/analogiebildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bedingung-veraendern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bestimmungsuebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cognitive-apprenticeship>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/design-thinking>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/drei-stufen-lektion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/handlungsbegleitendes-sprechen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/handlungsorientiertes-projekt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/laborfuehrerschein>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/makerspace-tueftelwerkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/materialarbeit-enaktiv>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schaetzen-nachmessen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schnitzeljagd>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sinneserkundung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stop-motion-erklaerfilm>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturlegetechnik>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vier-stufen-methode> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/2c151a4e-556e-42db-9e44-3a581deb5834> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/2c151a4e-556e-42db-9e44-3a581deb5834> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Textbausteine"@de,
+        "Text building blocks"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/2e678af3-1026-4171-b88e-3b3a915d1673> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/2e678af3-1026-4171-b88e-3b3a915d1673> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Quelle"@de,
+        "Source"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/amerikanische-debatte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/argumentationsmap>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/aussagen-pruefen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/begruenden-nach-schema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bild-leitfrage>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/british-parliamentary-debate>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/codierendes-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deliberation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dynamische-urteilsbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/experteninterview>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fall-in-etappen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fallstudie>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gerichtssimulation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenarbeit-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenpuzzle>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karikatur-bildanalyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-simulationsdialog>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterienurteil>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrkunst>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/model-united-nations>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parallelgruppen-synthese>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parlamentssimulation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/podiumsdiskussion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pro-contra-debatte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quelleninterpretation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quellenkritik-faktencheck>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sq3r-lesemethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storyline-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-kontroverse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/text-exzerpieren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/zeitstrahl> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/3469a5e7-86d1-4376-bd3d-1f2b183ed94a> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/3469a5e7-86d1-4376-bd3d-1f2b183ed94a> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Lernobjekt / -pfad"@de,
+        "Learning object / path"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/37a3ad9c-727f-4b74-bbab-27d59015c695> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/37a3ad9c-727f-4b74-bbab-27d59015c695> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Tool"@de,
+        "Tool"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/belehrbarer-ki-agent>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/digitale-messwerterfassung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/interaktives-whiteboard>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-lernbegleiter-adaptiv>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-prompt-werkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/live-coding-uebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pair-programming>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/planspiel-simulation-computer>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/podcast-produktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stop-motion-erklaerfilm>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/virtuelle-ortserkundung> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/38774279-af36-4ec2-8e70-811d5a51a6a1> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/38774279-af36-4ec2-8e70-811d5a51a6a1> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Video"@de,
+        "Video"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/amerikanische-debatte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ankerfall>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/blended-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cognitive-apprenticeship>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cornell-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deduktives-erlaeutern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deliberation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/demonstration-nachmachen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/demonstrationsexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dilemmadiskussion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/direkte-instruktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dynamische-urteilsbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/erklaervideo>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/experteninterview>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/flipped>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fuenf-e-zyklus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gebundene-musik-rhythmus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gradual-release>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenpuzzle>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/hoeren-hoerauftraege>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/impulsreferat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/input-anwendungs-wechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/just-in-time-teaching>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriteriengeleitete-beobachtung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrervortrag>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrfilm-rezeption>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrgang>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernen-am-modell>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernen-durch-lehren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/microlearning-impuls>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/microlearning-spaced>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mooc-kursformat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/podiumsdiskussion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/poe-hoersaalexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pro-contra-debatte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sketchnotes>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/station-rotation-blended>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationsrotation-getaktet>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storytelling>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vbe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vermutungen-sammeln>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vier-stufen-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorhersage-aufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorlesung-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vortrag-prompts> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/39197d6f-dfb1-4e82-92e5-79f906e9d2a9> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/39197d6f-dfb1-4e82-92e5-79f906e9d2a9> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Audio"@de,
+        "Audio"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/bewegungslied-geschichte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/chorsprechen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fantasiereise>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gebundene-musik-rhythmus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/hoeren-hoerauftraege>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klanggeschichte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klassenmusizieren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernpodcast-hoeren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/musik-bewegung-hoeren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/podcast-produktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storytelling> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/3927fdb6-0477-422c-9f5a-6285948aeaf4> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/3927fdb6-0477-422c-9f5a-6285948aeaf4> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "(Lehr-)Buch"@de,
+        "(Text)book"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/bewegungslied-geschichte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bibliolog>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/codierendes-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/comic-fotostory>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/epochenunterricht>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freies-stoebern-leseecke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/global-selektiv-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lautleseverfahren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrkunst>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernende-erstellen-aufgaben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lesetagebuch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/literaturkreis>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storytelling>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/szenische-interpretation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorlesen-lesung> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/41eaccae-899b-4209-8a54-c793a3cdf538> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/41eaccae-899b-4209-8a54-c793a3cdf538> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Fallstudie"@de,
+        "Case study"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ankerfall>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/begruenden-nach-schema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/blitz-anwendung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/case-based-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/catwoe-analyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/concept-mapping>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dilemmadiskussion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entscheidungsmatrix>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fall-in-etappen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fall-simulation-osce>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fallstudie>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gerichtssimulation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenarbeit-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenbildung-zufall>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterien-kartensortierung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernfeld-curriculum>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesungsschema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mystery-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parallelgruppen-synthese>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/placemat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/planspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/problemorientiertes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rollenspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sechs-denkhuete>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/siebensprung-pbl>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/soll-ist-folgerung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-uebergabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/swot-analyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/team-based-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/transferaufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/transferauftrag-variation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/versuchsplanung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wirkungskette> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/55761ec6-0cd4-4677-86ee-6f395934dae7> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/55761ec6-0cd4-4677-86ee-6f395934dae7> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Webseite"@de,
+        "Website"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/freie-internetrecherche>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quellenkritik-faktencheck>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/virtuelle-ortserkundung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/webquest> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/57bfc743-4c94-4bdd-bdfa-c638a062d151> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/57bfc743-4c94-4bdd-bdfa-c638a062d151> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Kreative, offene Aktivität"@de,
+        "Creative, open activity"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/620a3fee-ac87-40e6-8408-20b48b430eca> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/620a3fee-ac87-40e6-8408-20b48b430eca> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Daten"@de,
+        "Data"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ankerfall>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/aussagen-pruefen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/case-based-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/diagramm-auswerten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entscheidungsmatrix>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/erfindungsaufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fallstudie>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karten-auswerten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterienurteil>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernplakat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/messreihe-auswertung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/persona>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/soll-ist-folgerung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/swot-analyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/szenario-technik> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/6b6786df-9ce9-44bf-8a04-caebd4456fcf> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/6b6786df-9ce9-44bf-8a04-caebd4456fcf> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Bildungsangebot"@de,
+        "Educational offering"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/6f669beb-273a-4153-bdb6-4c6d59b2366d> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/6f669beb-273a-4153-bdb6-4c6d59b2366d> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Wiki"@de,
+        "Wiki"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/71c71f72-fc8d-4263-902f-abf1366a73ca> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/71c71f72-fc8d-4263-902f-abf1366a73ca> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Projekt-Material"@de,
+        "Project material"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/handlungsorientiertes-projekt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernfeld-curriculum>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/projektmethode> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/8526273b-2b21-46f2-ac8d-bbf362c8a690> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/8526273b-2b21-46f2-ac8d-bbf362c8a690> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Unterrichtsplan"@de,
+        "Lesson plan"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/854e5bcf-d898-43ca-bc70-caf2a7e33673> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/854e5bcf-d898-43ca-bc70-caf2a7e33673> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Noten"@de,
+        "Sheet music"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/gebundene-musik-rhythmus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/hoeren-hoerauftraege>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klassenmusizieren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/musik-bewegung-hoeren> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/90a082d8-ee5f-4b33-bd5c-f1738262c47d> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/90a082d8-ee5f-4b33-bd5c-f1738262c47d> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Recherche, Lernauftrag"@de,
+        "Research, learning assignment"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/forschendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freie-internetrecherche>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gemeinschaftliche-wissenskonstruktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/handlungsorientiertes-projekt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/leittextmethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/problemorientiertes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/projektmethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/referat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/webquest> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9337a93e-777d-4d76-99a5-51f5e9935e63> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/9337a93e-777d-4d76-99a5-51f5e9935e63> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Wort-/Vokabelliste"@de,
+        "Word/vocabulary list"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/chorsprechen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/drei-stufen-lektion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lautleseverfahren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/praxistraining-schamfrei>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rollenskript-leitfaden>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/saetze-bauen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/satzmuster-redemittel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schreiben-mit-schreibrahmen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/tafelabschrift-abschreiben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/tandem-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vokabeltest-kurzkontrolle> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/99f3bb30-22c0-4b46-871c-43ab4b6baf6f> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/99f3bb30-22c0-4b46-871c-43ab4b6baf6f> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Checkliste"@de,
+        "Checklist"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9abf6ace-85bc-44e2-af4f-93a6bd255a21> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/9abf6ace-85bc-44e2-af4f-93a6bd255a21> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Handout"@de,
+        "Handout"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/argumentationsmap>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deduktives-erlaeutern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-prompt-werkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kompetenzraster-checkliste>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriteriales-rubric>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/leittextmethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/praxisunterweisung-visuell>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pruefen-mit-checkliste>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rollenskript-leitfaden>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/tafelabschrift-abschreiben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/tandem-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vier-stufen-methode> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9bbb50a2-10c5-4a8b-9e0e-6a5fc86c40fe> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/9bbb50a2-10c5-4a8b-9e0e-6a5fc86c40fe> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "News"@de,
+        "News"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9c2acd39-7207-4e28-87a5-06e60d59c9e1> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/9c2acd39-7207-4e28-87a5-06e60d59c9e1> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Orientierungsinstrumente"@de,
+        "Orientation instruments"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/a0b83e5a-eaa4-4df8-9eec-3678abd60c25> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/a0b83e5a-eaa4-4df8-9eec-3678abd60c25> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Tabellen"@de,
+        "Tables"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ac4987d7-5d09-4a21-82c6-268ed6cdc7eb> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ac4987d7-5d09-4a21-82c6-268ed6cdc7eb> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Webblog"@de,
+        "Weblog"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ac925aae-1f3c-4817-a9dd-b9b24c336b0d> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ac925aae-1f3c-4817-a9dd-b9b24c336b0d> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Regularien, Handbuch"@de,
+        "Regulations, handbook"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/b06c5816-60c7-4f1b-bcd7-95d70aaa4740> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/b06c5816-60c7-4f1b-bcd7-95d70aaa4740> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Event, Wettbewerb"@de,
+        "Event, competition"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/b1e25325-d403-44f0-814a-ff2f5d866931> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/b1e25325-d403-44f0-814a-ff2f5d866931> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Persönlichkeit"@de,
+        "Personality"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/b8fb5fb2-d8bf-4bbe-ab68-358b65a26bed> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/b8fb5fb2-d8bf-4bbe-ab68-358b65a26bed> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Bild"@de,
+        "Image"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ablaufkarten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/advance-organizer>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ampelspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/analogiebildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bestimmungsuebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bewegungsspiel-signal>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bild-leitfrage>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bildkarten-zuordnung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bisoziation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/chorsprechen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/comic-fotostory>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/concept-cartoon>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/darstellungswechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/diagramm-auswerten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/drei-stufen-lektion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/erklaervideo>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/feldprotokoll-kartierung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gedankenexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gefuehlskarten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/impulsreferat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/informationsluecke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karikatur-bildanalyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karten-auswerten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klanggeschichte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klassen-glossar>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kontrastvergleich>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/korrektives-feedback>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kreatives-schreiben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterien-kartensortierung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriteriengeleitete-beobachtung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrervortrag>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrgespraech>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernplakat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/museumsgang>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/musik-bewegung-hoeren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/partneruebung-rollenwechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pecha-kucha>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/praxistraining-schamfrei>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/praxisunterweisung-visuell>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quelleninterpretation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/redestabrunde>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/saetze-bauen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schnitzeljagd>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sechs-denkhuete>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sketchnotes>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/soziometrie-aufstellung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/standbild>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stegreiftheater>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storyline-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storytelling>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturlegetechnik>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stummer-impuls>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/training-sozialer-fertigkeiten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vermutungen-sammeln>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorhersage-aufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorlesen-lesung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wandzeitung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wirkungskette>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/zeitstrahl> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/c2fc554c-a7ae-4af7-a785-d727c5a8d0db> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/c2fc554c-a7ae-4af7-a785-d727c5a8d0db> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Formel"@de,
+        "Formula"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/c77df53a-2611-4029-9712-f9c0eeb032a3> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/c77df53a-2611-4029-9712-f9c0eeb032a3> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Artikel"@de,
+        "Article"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/amerikanische-debatte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ankerfall>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/argumentationsmap>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/aussagen-pruefen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/begruenden-nach-schema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bibliolog>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/british-parliamentary-debate>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/codierendes-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/comic-fotostory>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cornell-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deliberation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/diktat-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dilemmadiskussion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dynamische-urteilsbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entscheidungsmatrix>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/experteninterview>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fallstudie>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fantasiereise>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/flipped>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freies-stoebern-leseecke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gedankenexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gemeinschaftliche-wissenskonstruktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/global-selektiv-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenarbeit-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenpuzzle>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/just-in-time-teaching>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-simulationsdialog>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klanggeschichte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kontrastvergleich>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kooperatives-skript>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kreatives-schreiben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterienurteil>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/laufdiktat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lautleseverfahren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/leittextmethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernen-durch-lehren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernende-erstellen-aufgaben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernplakat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lesetagebuch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/literaturkreis>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/model-united-nations>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parallelgruppen-synthese>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parlamentssimulation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/partnerpuzzle>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/persona>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/podiumsdiskussion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pro-contra-debatte>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/problemorientiertes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quelleninterpretation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quellenkritik-faktencheck>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/referat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/reziprokes-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schreiben-mit-schreibrahmen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sechs-denkhuete>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/selbstorganisiertes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/siebensprung-pbl>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sketchnotes>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sos-modell>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sq3r-lesemethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/standbild>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/storyline-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-kontroverse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/szenario-technik>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/szenische-interpretation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/team-based-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/text-exzerpieren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorlesen-lesung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wandzeitung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wirkungskette> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/c8e52242-361b-4a2a-b95d-25e516b28b45> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/c8e52242-361b-4a2a-b95d-25e516b28b45> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Arbeitsblatt"@de,
+        "Worksheet"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ablaufkarten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/abrufquiz>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/analogiebildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/argumentationsmap>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/aussagen-pruefen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bedingung-veraendern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/begruenden-nach-schema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/belehrbarer-ki-agent>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/beobachtungsbogen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bestimmungsuebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bildkarten-zuordnung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/blended-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/blitz-anwendung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/case-based-learning>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/codierendes-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cognitive-apprenticeship>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/concept-mapping>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/cooperatives-offenes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/daltonplan>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/darstellungswechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/deduktives-erlaeutern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/design-thinking>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/diagramm-auswerten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/dialogisches-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/digitale-messwerterfassung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/diktat-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/direkte-instruktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/einzelarbeit-uebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entdeckendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entry-ticket>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entscheidungsmatrix>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/epochenunterricht>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/erfindungsaufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/erklaervideo>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/exit-ticket>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/exkursion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/experiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fall-in-etappen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fall-simulation-osce>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fehleranalyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/feldprotokoll-kartierung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freiarbeit>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fuenf-e-zyklus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gedankenexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/global-selektiv-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gradual-release>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenarbeit-klassisch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenbildung-zufall>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenpuzzle>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenrallye>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/handlungsorientiertes-projekt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/heimexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/hoeren-hoerauftraege>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/induktives-entdecken>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/informationsluecke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/input-anwendungs-wechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/interaktives-whiteboard>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/karikatur-bildanalyse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/ki-prompt-werkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/klassenarbeit-summativ>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kompetenzraster-checkliste>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kompetenzraster-diagnose>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kontrastvergleich>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kooperatives-skript>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kreatives-schreiben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriteriales-rubric>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterien-kartensortierung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriteriengeleitete-beobachtung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriterienurteil>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/laborfuehrerschein>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/laufdiktat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lautes-denken>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lautleseverfahren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrfilm-rezeption>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrgang>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/leittextmethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lern-bingo>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernbuero>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernen-am-modell>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernen-durch-lehren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernfeld-curriculum>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernplakat>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernpodcast-hoeren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lerntagebuch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lerntempo-duett>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lerntheke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernwerkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lesetagebuch>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/live-coding-uebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesung-selbst-pruefen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesungsbeispiele>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/loesungsschema>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lueckentext>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mastery-learning-bloom>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mathekonferenz>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/messreihe-auswertung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/multiple-choice-test>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mystery-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/nachsteuern-lernstand>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/numbered-heads-together>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pair-programming>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parallelgruppen-synthese>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/partnerarbeit>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/partnerpuzzle>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/partneruebung-rollenwechsel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/peer-assessment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/peer-feedback-rubric>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/peer-tutoring>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/planspiel-simulation-computer>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/podcast-produktion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/praxistraining-schamfrei>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/productive-failure>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/programmierte-unterweisung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/pruefen-mit-checkliste>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quelleninterpretation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/quellenkritik-faktencheck>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/referenz-selbstabgleich>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/reflexionsprompt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/reziprokes-lesen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rollenskript-leitfaden>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/saetze-bauen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/satzmuster-redemittel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/scaffolding-hilfen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schaetzen-nachmessen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schreiben-mit-schreibrahmen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sechs-denkhuete>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/selbstevaluation-bogen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/selbstorganisiertes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/soll-ist-folgerung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sos-modell>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sportmotorischer-test>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/sq3r-lesemethode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/station-rotation-blended>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationenlernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationsrotation-getaktet>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-gruppenreflexion>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-kontroverse>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-uebergabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturlegetechnik>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/tafelabschrift-abschreiben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/tandem-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/text-exzerpieren>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/transferaufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/transferauftrag-variation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/uebung-variation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vbe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/verschachteltes-ueben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/versuchsplanung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/versuchsprotokoll>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vier-stufen-methode>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorhersage-aufgabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/werkstattunterricht>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wirkungskette>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/wochenplanarbeit> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/cf8929a7-d521-4f17-bbe3-96748c862486> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/cf8929a7-d521-4f17-bbe3-96748c862486> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Nachschlagewerk"@de,
+        "Reference work"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/lernende-erstellen-aufgaben>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/referat> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/d0c115e4-848d-4aea-8e31-23869e9add3e> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/d0c115e4-848d-4aea-8e31-23869e9add3e> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Rollenspiel"@de,
+        "Role play"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/fall-simulation-osce>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gerichtssimulation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/informationsluecke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/model-united-nations>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/parlamentssimulation>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/planspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rollenskript-leitfaden>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/rollenspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/simulation-globale>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/strukturierte-uebergabe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/training-sozialer-fertigkeiten> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ded96854-280a-45ac-ad3a-f5b9b8dd0a03> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ded96854-280a-45ac-ad3a-f5b9b8dd0a03> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Lernspiel"@de,
+        "Learning game"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/ablaufkarten>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bildkarten-zuordnung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freiarbeit>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freispiel-primar>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gamification>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/gruppenturnier>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lern-bingo>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lerntheke>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernwerkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/planspiel>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/saetze-bauen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schnitzeljagd>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/serious-game>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationenlernen> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/e10e9add-700e-4b57-a9c5-8f1088bb0545> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/e10e9add-700e-4b57-a9c5-8f1088bb0545> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Kurs"@de,
+        "Course"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/epochenunterricht>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mooc-kursformat> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ec402e87-c623-47e2-8d2e-1c4ea6923409> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ec402e87-c623-47e2-8d2e-1c4ea6923409> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Entdeckendes Lernen"@de,
+        "Discovery learning"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/entdeckendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/forschendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/induktives-entdecken>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/mathekonferenz> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/f1341358-3f91-449b-b6eb-f58636f756a0> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/f1341358-3f91-449b-b6eb-f58636f756a0> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Unterrichtsbaustein/-reihe"@de,
+        "Teaching building block/series"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/fece0442-c686-4496-b97e-06d87782009b> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/fece0442-c686-4496-b97e-06d87782009b> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Schülerarbeit"@de,
+        "Student work"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ffe4d8e8-3cfd-4e9a-b025-83f129eb5c9d> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ffe4d8e8-3cfd-4e9a-b025-83f129eb5c9d> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> ;
+    skos:prefLabel "Experiment"@de,
+        "Experiment"@en ;
+    skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/methode/bedingung-veraendern>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/bestimmungsuebung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/black-box-experiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/demonstrationsexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/digitale-messwerterfassung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/entdeckendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/experiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/forschendes-lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/freihandexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/fuenf-e-zyklus>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/heimexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/kriteriengeleitete-beobachtung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/laborfuehrerschein>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lehrkunst>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/lernwerkstatt>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/messreihe-auswertung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/modellexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/poe-hoersaalexperiment>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schaetzen-nachmessen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/schuelerlabor-frei>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/soll-ist-folgerung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/stationenlernen>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vbe>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vermutungen-sammeln>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/versuchsplanung>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/versuchsprotokoll>,
+        <https://w3id.org/szenariobaukasten/vocab/methode/vorhersage-aufgabe> ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/> a skos:ConceptScheme ;
+    dct:creator "OpenEduHub / WirLernenOnline" ;
+    dct:description "Übernommen aus dem OpenEduHub-Vokabular http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ (CC0 1.0). Jeder Begriff verweist mit skos:exactMatch auf das Original; Verweise auf Vokabulare des Szenariobaukastens zeigen, was ihm dort entspricht."@de,
+        "Taken over from the OpenEduHub vocabulary http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/ (CC0 1.0). Every concept points to the original with skos:exactMatch; links to Szenariobaukasten vocabularies show what corresponds to it there."@en ;
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:source <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/> ;
+    dct:title "Materialtyp, zusammengefasst (OpenEduHub)"@de,
+        "Resource type, aggregated (OpenEduHub)"@en ;
+    vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/" ;
+    owl:versionInfo "4.1.0" ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/new_lrt_aggregated/> ;
+    skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/02bfd0fe-96ab-4dd6-a306-ec362ec25ea0>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/05aa0f49-7e1b-498b-a7d5-c5fc8e73b2e2>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/0b2d7dec-8eb1-4a28-9cf2-4f3a4f5a511b>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/0d1f8d25-7a81-44d5-b250-1c42bb71c167>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/101c0c66-5202-4eba-9ebf-79f4903752b9>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/11f438d7-cb11-49c2-8e67-2dd7df677092>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/1c610f61-9bf0-4d77-8536-b713a3733510>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/1e300ea3-a687-45a3-b215-9c240c1666dc>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/25957b6b-338e-4379-ba4f-67fc7654ef34>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/2c151a4e-556e-42db-9e44-3a581deb5834>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/2e678af3-1026-4171-b88e-3b3a915d1673>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/3469a5e7-86d1-4376-bd3d-1f2b183ed94a>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/37a3ad9c-727f-4b74-bbab-27d59015c695>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/38774279-af36-4ec2-8e70-811d5a51a6a1>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/39197d6f-dfb1-4e82-92e5-79f906e9d2a9>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/3927fdb6-0477-422c-9f5a-6285948aeaf4>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/41eaccae-899b-4209-8a54-c793a3cdf538>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/55761ec6-0cd4-4677-86ee-6f395934dae7>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/57bfc743-4c94-4bdd-bdfa-c638a062d151>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/620a3fee-ac87-40e6-8408-20b48b430eca>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/6b6786df-9ce9-44bf-8a04-caebd4456fcf>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/6f669beb-273a-4153-bdb6-4c6d59b2366d>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/71c71f72-fc8d-4263-902f-abf1366a73ca>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/8526273b-2b21-46f2-ac8d-bbf362c8a690>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/854e5bcf-d898-43ca-bc70-caf2a7e33673>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/90a082d8-ee5f-4b33-bd5c-f1738262c47d>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9337a93e-777d-4d76-99a5-51f5e9935e63>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/99f3bb30-22c0-4b46-871c-43ab4b6baf6f>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9abf6ace-85bc-44e2-af4f-93a6bd255a21>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9bbb50a2-10c5-4a8b-9e0e-6a5fc86c40fe>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/9c2acd39-7207-4e28-87a5-06e60d59c9e1>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/a0b83e5a-eaa4-4df8-9eec-3678abd60c25>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ac4987d7-5d09-4a21-82c6-268ed6cdc7eb>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ac925aae-1f3c-4817-a9dd-b9b24c336b0d>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/b06c5816-60c7-4f1b-bcd7-95d70aaa4740>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/b1e25325-d403-44f0-814a-ff2f5d866931>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/b8fb5fb2-d8bf-4bbe-ab68-358b65a26bed>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/c2fc554c-a7ae-4af7-a785-d727c5a8d0db>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/c77df53a-2611-4029-9712-f9c0eeb032a3>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/c8e52242-361b-4a2a-b95d-25e516b28b45>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/cf8929a7-d521-4f17-bbe3-96748c862486>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/d0c115e4-848d-4aea-8e31-23869e9add3e>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ded96854-280a-45ac-ad3a-f5b9b8dd0a03>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/e10e9add-700e-4b57-a9c5-8f1088bb0545>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ec402e87-c623-47e2-8d2e-1c4ea6923409>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/f1341358-3f91-449b-b6eb-f58636f756a0>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/fece0442-c686-4496-b97e-06d87782009b>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/new_lrt_aggregated/ffe4d8e8-3cfd-4e9a-b025-83f129eb5c9d> .
+

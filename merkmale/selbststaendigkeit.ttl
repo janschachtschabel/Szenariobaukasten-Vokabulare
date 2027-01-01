@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> a skos:ConceptScheme ;
+  dct:title "Selbstständigkeit"@de ;
+  dct:title "Independence"@en ;
+  dct:description "Wie viel Übung im selbstständigen Arbeiten setzt das Element voraus?"@de ;
+  dct:description "How much practice in independent work does the element require?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/gering>, <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/geuebt> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/gering> a skos:Concept ;
+  skos:prefLabel "ungeübt, braucht Führung"@de ;
+  skos:prefLabel "inexperienced, needs guidance"@en ;
+  skos:notation "gering" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/geuebt> a skos:Concept ;
+  skos:prefLabel "geübt, arbeitet allein weiter"@de ;
+  skos:prefLabel "experienced, continues working alone"@en ;
+  skos:notation "geuebt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/selbststaendigkeit/> .

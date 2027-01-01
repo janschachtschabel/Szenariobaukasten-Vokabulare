@@ -1,0 +1,100 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> a skos:ConceptScheme ;
+  dct:title "Handlungsfolge"@de ;
+  dct:title "Sequence of activities"@en ;
+  dct:description "Welche Tätigkeiten der Lernenden folgen im Element aufeinander? In der Reihenfolge nennen."@de ;
+  dct:description "Which activities of learners follow one another in the element? List them in order."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/aufnehmen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/sammeln>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/erkunden>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/erarbeiten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/ueben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/herstellen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/austauschen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/vorstellen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/diskutieren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/sichern>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/reflektieren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/ueberpruefen> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/aufnehmen> a skos:Concept ;
+  skos:prefLabel "Erklärung, Text oder Vorführung aufnehmen"@de ;
+  skos:prefLabel "taking in an explanation, text or demonstration"@en ;
+  skos:notation "aufnehmen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/sammeln> a skos:Concept ;
+  skos:prefLabel "Ideen, Wissen oder Fragen sammeln"@de ;
+  skos:prefLabel "collecting ideas, knowledge or questions"@en ;
+  skos:notation "sammeln" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/erkunden> a skos:Concept ;
+  skos:prefLabel "ausprobieren, beobachten, untersuchen"@de ;
+  skos:prefLabel "trying out, observing, investigating"@en ;
+  skos:notation "erkunden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/erarbeiten> a skos:Concept ;
+  skos:prefLabel "sich Inhalt selbst erschließen"@de ;
+  skos:prefLabel "working out content independently"@en ;
+  skos:notation "erarbeiten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/ueben> a skos:Concept ;
+  skos:prefLabel "anwenden und wiederholen"@de ;
+  skos:prefLabel "applying and repeating"@en ;
+  skos:notation "ueben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/herstellen> a skos:Concept ;
+  skos:prefLabel "schreiben, bauen, gestalten"@de ;
+  skos:prefLabel "writing, building, designing"@en ;
+  skos:notation "herstellen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/austauschen> a skos:Concept ;
+  skos:prefLabel "Ergebnisse oder Gedanken austauschen"@de ;
+  skos:prefLabel "exchanging results or thoughts"@en ;
+  skos:notation "austauschen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/vorstellen> a skos:Concept ;
+  skos:prefLabel "anderen zeigen oder vortragen"@de ;
+  skos:prefLabel "showing or presenting to others"@en ;
+  skos:notation "vorstellen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/diskutieren> a skos:Concept ;
+  skos:prefLabel "Positionen begründen und abwägen"@de ;
+  skos:prefLabel "justifying and weighing positions"@en ;
+  skos:notation "diskutieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/sichern> a skos:Concept ;
+  skos:prefLabel "Ergebnisse festhalten und ordnen"@de ;
+  skos:prefLabel "recording and organizing results"@en ;
+  skos:notation "sichern" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/reflektieren> a skos:Concept ;
+  skos:prefLabel "über Ergebnis oder Vorgehen nachdenken"@de ;
+  skos:prefLabel "reflecting on the result or approach"@en ;
+  skos:notation "reflektieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/ueberpruefen> a skos:Concept ;
+  skos:prefLabel "Lernstand oder Ergebnis prüfen"@de ;
+  skos:prefLabel "checking learning level or result"@en ;
+  skos:notation "ueberpruefen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/handlungsfolge/> .

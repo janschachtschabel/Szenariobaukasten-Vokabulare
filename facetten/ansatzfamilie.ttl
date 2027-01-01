@@ -1,0 +1,423 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> a skos:ConceptScheme ;
+  dct:title "Ansatzfamilie"@de ;
+  dct:title "Approach family"@en ;
+  dct:description "Welcher didaktische Ansatz prägt die Stunde als Ganzes? Es zählt, was am Anfang steht, wer den Lernweg steuert, was die Lernenden hauptsächlich tun und ob das Ergebnis offen ist."@de ;
+  dct:description "Which didactic approach shapes the lesson as a whole? What counts is what comes at the start, who steers the learning path, what the learners mainly do and whether the outcome is open."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.spielbasiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.situationsorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.selbstbildungsorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.sinnlich-aesthetisch>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.handlungsorientiert-werkstueck>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.entdeckend>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.forschend>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.projektorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.problemorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.fallbasiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.genetisch>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kooperativ>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kollaborativ>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.peer-gestuetzt>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.lernen-durch-lehren>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.individualisiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.reflexiv>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.arbeitsprozessorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.arbeitsplatzbezogen>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.simulationsbasiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.service-learning>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.selbstgesteuert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.selbstorganisiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.transformativ>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.biografieorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.erfahrungsorientiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.situiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.adaptiv>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.direkte-instruktion>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.offener-unterricht>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.montessori>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.freinet>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.aufgabenbasiert>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.gesicherter-transfer>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kontrastbildung>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.rueckmeldegestuetzte-revision>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.konzeptwechsel-konflikt>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.schrittweise-verhaltensformung>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kommunikativ-sprache>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.bilingualer-sachfachunterricht>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.diskursiv>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.uebend>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.fragend-entwickelnd>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.flipped>, <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/keiner> .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.spielbasiert> a skos:Concept ;
+  skos:prefLabel "Spielbasiert"@de ;
+  skos:prefLabel "Play-based"@en ;
+  skos:notation "approach.spielbasiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Kinder lernen im Spiel: Sie wählen frei, erproben Rollen, Regeln und Materialien und bauen dabei Wissen und Fähigkeiten auf. Die Fachkraft gestaltet die Umgebung und begleitet das Spiel. Kennzeichen: freiwillige Beteiligung der Kinder; vorbereitete Spielumgebung; Fachkraft beobachtet, begleitet und erweitert."@de ;
+  skos:definition "Children learn through play: they choose freely, try out roles, rules and materials, and build knowledge and skills in the process. The educator designs the environment and accompanies the play. Characteristics: voluntary participation of the children; prepared play environment; educator observes, accompanies and extends."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.situationsorientiert> a skos:Concept ;
+  skos:prefLabel "Situationsorientiert"@de ;
+  skos:prefLabel "Situation-oriented"@en ;
+  skos:notation "approach.situationsorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Ausgangspunkt sind Situationen aus dem Leben der Kinder. Gemeinsam wird daraus ein Vorhaben, das an die Erfahrungen der Kinder anknüpft und sie im Alltag handlungsfähig macht. Kennzeichen: Thema aus der Lebenswelt der Kinder; Initiative und Mitbestimmung der Kinder; Vorhaben statt Lehrgang."@de ;
+  skos:definition "The starting point is situations from the children's lives. Together, these become a project that builds on the children's experiences and enables them to act in everyday life. Characteristics: topic from the children's lifeworld; children's initiative and participation; project instead of a structured course."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.selbstbildungsorientiert> a skos:Concept ;
+  skos:prefLabel "Selbstbildungsorientiert"@de ;
+  skos:prefLabel "Self-education-oriented"@en ;
+  skos:notation "approach.selbstbildungsorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Kinder bilden sich vor allem selbst, indem sie ihre Welt erkunden. Die Fachkraft beobachtet, deutet das Beobachtete und antwortet mit Anregungen und Material. Kennzeichen: Kreislauf Beobachten, Deuten, Antworten; Interessen des Kindes als Ausgangspunkt; Dokumentation der Lernwege."@de ;
+  skos:definition "Children educate themselves primarily by exploring their world. The educator observes, interprets what is observed and responds with suggestions and materials. Characteristics: cycle of observing, interpreting, responding; the child's interests as the starting point; documentation of learning paths."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.sinnlich-aesthetisch> a skos:Concept ;
+  skos:prefLabel "Sinnlich-ästhetisch"@de ;
+  skos:prefLabel "Sensory-aesthetic"@en ;
+  skos:notation "approach.sinnlich-aesthetisch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernen beginnt mit genauem Wahrnehmen mit allen Sinnen. Aus der Wahrnehmung entstehen eigene Gestaltungen, die ausgestellt und besprochen werden. Kennzeichen: Wahrnehmen als eigener Schritt; eigene Gestaltung statt Nachmachen; Austausch über die Werke."@de ;
+  skos:definition "Learning begins with careful perception using all the senses. Perception gives rise to the learners' own creations, which are exhibited and discussed. Characteristics: perceiving as a separate step; own creation instead of copying; exchange about the works."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.handlungsorientiert-werkstueck> a skos:Concept ;
+  skos:prefLabel "Handlungsorientiert (Werkstück)"@de ;
+  skos:prefLabel "Action-oriented (workpiece)"@en ;
+  skos:notation "approach.handlungsorientiert-werkstueck" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende planen, bauen und prüfen ein eigenes Werkstück. Das Produkt steuert den Lernweg; Fehler beim Bauen werden zum Anlass für die nächste Verbesserung. Kennzeichen: vereinbartes, greifbares Produkt als Ziel; Planen, Herstellen, Prüfen, Verbessern; Werkzeug- und Materialerfahrung."@de ;
+  skos:definition "Learners plan, build and test their own workpiece. The product steers the learning path; mistakes in building become the occasion for the next improvement. Characteristics: agreed, tangible product as the goal; planning, making, testing, improving; experience with tools and materials."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.entdeckend> a skos:Concept ;
+  skos:prefLabel "Entdeckend"@de ;
+  skos:prefLabel "Discovery-based"@en ;
+  skos:notation "approach.entdeckend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende erschließen Zusammenhänge selbst, statt sie fertig zu erhalten. Die Lehrkraft stellt eine Ausgangssituation bereit und gibt Rückmeldung und Hilfen. Kennzeichen: Erkunden vor dem Erklären; Vermutungen äußern und prüfen; Rückmeldung und gestufte Hilfen."@de ;
+  skos:definition "Learners work out relationships themselves instead of receiving them ready-made. The teacher provides an initial situation and gives feedback and support. Characteristics: exploring before explaining; stating and testing conjectures; feedback and graduated support."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.forschend> a skos:Concept ;
+  skos:prefLabel "Forschend"@de ;
+  skos:prefLabel "Inquiry-based"@en ;
+  skos:notation "approach.forschend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende gehen einer Frage nach wie Forschende: Sie vermuten, planen eine Untersuchung, erheben Daten, werten aus und berichten. Die Lehrkraft leitet das Untersuchen an. Kennzeichen: eigene oder gemeinsame Fragestellung; Untersuchung planen und durchführen; Ergebnis begründen und darstellen."@de ;
+  skos:definition "Learners pursue a question like researchers: they form hypotheses, plan an investigation, collect data, analyze it and report. The teacher guides the investigation. Characteristics: own or shared research question; planning and conducting an investigation; justifying and presenting the result."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.projektorientiert> a skos:Concept ;
+  skos:prefLabel "Projektorientiert"@de ;
+  skos:prefLabel "Project-based"@en ;
+  skos:notation "approach.projektorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Eine Gruppe bearbeitet ein Vorhaben über längere Zeit von der Idee bis zum Ergebnis. Planung, Arbeitsteilung und Präsentation gehören zum Lernen dazu. Kennzeichen: gemeinsames Vorhaben mit Ergebnis; Lernende planen mit; Präsentation und Rückschau am Ende."@de ;
+  skos:definition "A group works on a project over an extended period, from the idea to the outcome. Planning, division of labor and presentation are part of the learning. Characteristics: shared project with an outcome; learners share in the planning; presentation and review at the end."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.problemorientiert> a skos:Concept ;
+  skos:prefLabel "Problemorientiert"@de ;
+  skos:prefLabel "Problem-based"@en ;
+  skos:notation "approach.problemorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Ein offenes, bedeutsames Problem steht am Anfang. Lernende klären, was sie wissen und was ihnen fehlt, erarbeiten das Fehlende und lösen damit das Problem. Kennzeichen: Problem vor der Instruktion; Lernfragen aus dem Problem ableiten; Rückbezug auf das Ausgangsproblem."@de ;
+  skos:definition "An open, meaningful problem comes first. Learners clarify what they know and what they are missing, work out what is missing and use it to solve the problem. Characteristics: problem before instruction; deriving learning questions from the problem; returning to the initial problem."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.fallbasiert> a skos:Concept ;
+  skos:prefLabel "Fallbasiert"@de ;
+  skos:prefLabel "Case-based"@en ;
+  skos:notation "approach.fallbasiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende arbeiten an einem realistischen Fall, der eine Entscheidung oder Diagnose verlangt. Sie analysieren den Fall, wägen Lösungen ab und begründen ihre Wahl. Kennzeichen: realer oder realistischer Fall; Entscheidung oder Diagnose als Ziel; Abwägen und Begründen."@de ;
+  skos:definition "Learners work on a realistic case that requires a decision or diagnosis. They analyze the case, weigh solutions and justify their choice. Characteristics: real or realistic case; decision or diagnosis as the goal; weighing and justifying."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.genetisch> a skos:Concept ;
+  skos:prefLabel "Genetisch"@de ;
+  skos:prefLabel "Genetic"@en ;
+  skos:notation "approach.genetisch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Wissen wird so entwickelt, wie es entstanden ist: Ausgehend von einer ursprünglichen Frage vollziehen Lernende den Weg zur Erkenntnis im Gespräch nach. Kennzeichen: Ausgangsfrage aus der Entstehung des Wissens; Erkenntnis im Gespräch entwickeln; Begriff am Ende, nicht am Anfang."@de ;
+  skos:definition "Knowledge is developed the way it originated: starting from an original question, learners retrace the path to insight through discussion. Characteristics: initial question drawn from the origin of the knowledge; developing insight through discussion; concept at the end, not at the beginning."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kooperativ> a skos:Concept ;
+  skos:prefLabel "Kooperativ"@de ;
+  skos:prefLabel "Cooperative"@en ;
+  skos:notation "approach.kooperativ" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende arbeiten in strukturierten Gruppen auf ein gemeinsames Ziel hin. Jede Person ist für den eigenen Beitrag und für das Lernen der Gruppe verantwortlich. Kennzeichen: gegenseitige Abhängigkeit in der Gruppe; individuelle Verantwortung; festgelegte Rollen und Schritte."@de ;
+  skos:definition "Learners work in structured groups toward a common goal. Each person is responsible for their own contribution and for the group's learning. Characteristics: mutual interdependence within the group; individual accountability; defined roles and steps."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kollaborativ> a skos:Concept ;
+  skos:prefLabel "Kollaborativ"@de ;
+  skos:prefLabel "Collaborative"@en ;
+  skos:notation "approach.kollaborativ" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende erarbeiten gemeinsam ein Produkt, das keiner allein hätte erstellen können. Anders als beim kooperativen Lernen wird die Arbeit weniger aufgeteilt, sondern zusammen ausgehandelt. Kennzeichen: ein gemeinsames Produkt; Aushandeln statt Aufteilen; geteilte Verantwortung für das Ergebnis."@de ;
+  skos:definition "Learners jointly create a product that none of them could have created alone. Unlike in cooperative learning, the work is not so much divided up as negotiated together. Characteristics: one shared product; negotiating instead of dividing up; shared responsibility for the outcome."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.peer-gestuetzt> a skos:Concept ;
+  skos:prefLabel "Peer-gestützt"@de ;
+  skos:prefLabel "Peer-supported"@en ;
+  skos:notation "approach.peer-gestuetzt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende unterstützen sich gegenseitig: Sie geben Rückmeldung zu Entwürfen, erklären einander oder üben zu zweit. Die Lehrkraft gibt dafür Kriterien und Abläufe vor. Kennzeichen: Rückmeldung unter Lernenden nach Kriterien; gegenseitig erklären oder zu zweit üben; Überarbeiten nach der Rückmeldung."@de ;
+  skos:definition "Learners support each other: they give feedback on drafts, explain things to each other or practice in pairs. The teacher provides criteria and procedures for this. Characteristics: feedback among learners based on criteria; explaining to each other or practicing in pairs; revising after the feedback."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.lernen-durch-lehren> a skos:Concept ;
+  skos:prefLabel "Lernen durch Lehren"@de ;
+  skos:prefLabel "Learning by teaching"@en ;
+  skos:notation "approach.lernen-durch-lehren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende übernehmen die Rolle der Lehrenden: Sie erarbeiten einen Teil des Stoffs und vermitteln ihn anderen. Das Erklären vertieft das eigene Verständnis. Kennzeichen: Expertenrolle für einen Teilbereich; Vorbereitung auf das Erklären; Vermitteln an Mitlernende."@de ;
+  skos:definition "Learners take on the role of teachers: they work out part of the content and teach it to others. Explaining deepens their own understanding. Characteristics: expert role for a sub-area; preparation for explaining; teaching fellow learners."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.individualisiert> a skos:Concept ;
+  skos:prefLabel "Individualisiert"@de ;
+  skos:prefLabel "Individualized"@en ;
+  skos:notation "approach.individualisiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Jede lernende Person arbeitet an eigenen Zielen in eigenem Tempo. Lernstand, Plan und Rückmeldung werden für die einzelne Person geführt. Kennzeichen: Lernstand als Ausgangspunkt; eigener Plan und eigenes Tempo; regelmäßige Rückmeldung zum Fortschritt."@de ;
+  skos:definition "Each learner works on their own goals at their own pace. Learning level, plan and feedback are kept for each individual. Characteristics: learning level as the starting point; individual plan and own pace; regular feedback on progress."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.reflexiv> a skos:Concept ;
+  skos:prefLabel "Reflexiv"@de ;
+  skos:prefLabel "Reflective"@en ;
+  skos:notation "approach.reflexiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende denken regelmäßig über ihr eigenes Lernen nach: was sie gelernt haben, wie sie vorgegangen sind und was sie als Nächstes tun. Kennzeichen: feste Zeiten für Rückschau; eigene Lernwege dokumentieren; nächste Schritte selbst planen."@de ;
+  skos:definition "Learners regularly reflect on their own learning: what they have learned, how they went about it and what they will do next. Characteristics: fixed times for review; documenting their own learning paths; planning next steps themselves."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.arbeitsprozessorientiert> a skos:Concept ;
+  skos:prefLabel "Arbeitsprozessorientiert"@de ;
+  skos:prefLabel "Work-process-oriented"@en ;
+  skos:notation "approach.arbeitsprozessorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Ausgangspunkt sind reale Arbeits- und Geschäftsprozesse des Berufs. Lernende bearbeiten daraus Aufträge und durchlaufen die vollständige Handlung: informieren, planen, entscheiden, ausführen, kontrollieren, bewerten. Kennzeichen: Auftrag aus einem realen Arbeitsprozess; vollständige Handlung; Selbstkontrolle und Bewertung."@de ;
+  skos:definition "The starting point is real work and business processes of the occupation. From these, learners work on assignments and go through the complete action cycle: informing, planning, deciding, executing, checking, evaluating. Characteristics: assignment from a real work process; complete action cycle; self-checking and evaluation."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.arbeitsplatzbezogen> a skos:Concept ;
+  skos:prefLabel "Arbeitsplatzbezogen"@de ;
+  skos:prefLabel "Workplace-based"@en ;
+  skos:notation "approach.arbeitsplatzbezogen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernen findet am oder nahe am Arbeitsplatz statt. Eine erfahrene Person macht vor, Lernende machen nach und übernehmen schrittweise mehr Verantwortung. Kennzeichen: Vormachen und Nachmachen; schrittweise Übergabe der Verantwortung; echte Arbeitsaufgaben."@de ;
+  skos:definition "Learning takes place at or near the workplace. An experienced person demonstrates, learners imitate and gradually take on more responsibility. Characteristics: demonstrating and imitating; gradual handover of responsibility; real work tasks."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.simulationsbasiert> a skos:Concept ;
+  skos:prefLabel "Simulationsbasiert"@de ;
+  skos:prefLabel "Simulation-based"@en ;
+  skos:notation "approach.simulationsbasiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende handeln in einer nachgebildeten Situation, etwa einem Planspiel oder einer Software. Fehler haben keine echten Folgen und werden in der Auswertung genutzt. Kennzeichen: realitätsnahe, geschützte Situation; Handeln mit Folgen im Modell; Auswertung nach dem Durchlauf."@de ;
+  skos:definition "Learners act in a simulated situation, such as a simulation game or software. Mistakes have no real consequences and are used in the debriefing. Characteristics: realistic, protected situation; acting with consequences within the model; debriefing after the run."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.service-learning> a skos:Concept ;
+  skos:prefLabel "Service Learning"@de ;
+  skos:prefLabel "Service learning"@en ;
+  skos:notation "approach.service-learning" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende verbinden fachliches Lernen mit einem Engagement für die Gemeinschaft. Ihr Ergebnis wird für andere sichtbar und nützlich. Kennzeichen: Einsatz für einen realen Bedarf; Verknüpfung mit fachlichem Lernen; Reflexion des Engagements."@de ;
+  skos:definition "Learners combine subject learning with engagement for the community. Their outcome becomes visible and useful to others. Characteristics: commitment to a real need; link with subject learning; reflection on the engagement."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.selbstgesteuert> a skos:Concept ;
+  skos:prefLabel "Selbstgesteuert"@de ;
+  skos:prefLabel "Self-directed"@en ;
+  skos:notation "approach.selbstgesteuert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende bestimmen Ziele, Wege und Zeitpunkte ihres Lernens weitgehend selbst und überprüfen ihren Fortschritt. Begleitung gibt es auf Anfrage. Kennzeichen: eigene Lernziele; eigene Wahl der Wege und Mittel; Selbstkontrolle des Fortschritts."@de ;
+  skos:definition "Learners largely determine the goals, paths and timing of their learning themselves and check their own progress. Support is available on request. Characteristics: own learning goals; own choice of paths and means; self-monitoring of progress."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.selbstorganisiert> a skos:Concept ;
+  skos:prefLabel "Selbstorganisiert"@de ;
+  skos:prefLabel "Self-organized"@en ;
+  skos:notation "approach.selbstorganisiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Ein Team organisiert seine Arbeit selbst in kurzen Zyklen mit Planung, Umsetzung und Rückschau. Die Lehrperson setzt den Rahmen und berät. Kennzeichen: kurze Arbeitszyklen; Team plant und verteilt Aufgaben; regelmäßige Rückschau."@de ;
+  skos:definition "A team organizes its own work in short cycles with planning, implementation and review. The teacher sets the framework and advises. Characteristics: short work cycles; the team plans and distributes tasks; regular review."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.transformativ> a skos:Concept ;
+  skos:prefLabel "Transformativ"@de ;
+  skos:prefLabel "Transformative"@en ;
+  skos:notation "approach.transformativ" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende hinterfragen eigene Annahmen und Sichtweisen, etwa an einem Dilemma, und entwickeln daraus neue Haltungen und einen Plan für ihr Handeln. Kennzeichen: Irritation eigener Annahmen; kritische Reflexion im Austausch; Handlungsplan als Ergebnis."@de ;
+  skos:definition "Learners question their own assumptions and perspectives, for example by means of a dilemma, and from this develop new attitudes and a plan for their actions. Characteristics: disruption of one's own assumptions; critical reflection in exchange with others; action plan as the outcome."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.biografieorientiert> a skos:Concept ;
+  skos:prefLabel "Biografieorientiert"@de ;
+  skos:prefLabel "Biography-oriented"@en ;
+  skos:notation "approach.biografieorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Die eigene Lebens- und Lerngeschichte wird zum Ausgangspunkt. Lernende verknüpfen neue Inhalte mit ihren Erfahrungen. Persönliche Angaben brauchen Schutz. Kennzeichen: eigene Erfahrungen als Material; Verknüpfung mit neuen Inhalten; Schutz persönlicher Daten."@de ;
+  skos:definition "One's own life and learning history becomes the starting point. Learners connect new content with their experiences. Personal information needs protection. Characteristics: own experiences as material; connection with new content; protection of personal data."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.erfahrungsorientiert> a skos:Concept ;
+  skos:prefLabel "Erfahrungsorientiert"@de ;
+  skos:prefLabel "Experiential"@en ;
+  skos:notation "approach.erfahrungsorientiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernen geht von einer konkreten Erfahrung aus, die reflektiert, verallgemeinert und in neuen Situationen erprobt wird. Kennzeichen: konkrete Erfahrung als Anfang; Reflexion und Verallgemeinerung; Erprobung in neuen Situationen."@de ;
+  skos:definition "Learning starts from a concrete experience that is reflected upon, generalized and tested in new situations. Characteristics: concrete experience as the beginning; reflection and generalization; testing in new situations."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.situiert> a skos:Concept ;
+  skos:prefLabel "Situiert"@de ;
+  skos:prefLabel "Situated"@en ;
+  skos:notation "approach.situiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernen findet in authentischen Zusammenhängen statt, in denen das Wissen später gebraucht wird. So bleibt es nicht träge, sondern anwendbar. Kennzeichen: authentischer Anwendungszusammenhang; mehrere Kontexte und Perspektiven; Austausch in einer Gemeinschaft."@de ;
+  skos:definition "Learning takes place in authentic contexts in which the knowledge will later be needed. This keeps it from remaining inert and makes it applicable. Characteristics: authentic context of application; multiple contexts and perspectives; exchange within a community."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.adaptiv> a skos:Concept ;
+  skos:prefLabel "Adaptiv"@de ;
+  skos:prefLabel "Adaptive"@en ;
+  skos:notation "approach.adaptiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Ein System passt Aufgaben, Hilfen und Reihenfolge laufend an den Lernstand an. Lernende üben, bis ein Ziel erreicht ist, und gehen dann weiter. Kennzeichen: Lernpfad vom System gesteuert; laufende Diagnose des Lernstands; Weiter erst nach Erreichen des Ziels."@de ;
+  skos:definition "A system continuously adapts tasks, support and sequence to the learning level. Learners practice until a goal is reached and then move on. Characteristics: learning path controlled by the system; ongoing diagnosis of the learning level; moving on only after the goal has been reached."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.direkte-instruktion> a skos:Concept ;
+  skos:prefLabel "Direkte Instruktion"@de ;
+  skos:prefLabel "Direct instruction"@en ;
+  skos:notation "approach.direkte-instruktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Die Lehrkraft führt planvoll durch kleine Lernschritte: Sie wiederholt Vorwissen, erklärt und zeigt vor, leitet die Übung an und gibt sie schrittweise an die Lernenden ab. Kennzeichen: kleine Schritte mit Modellieren und lautem Denken; angeleitete Übung mit häufiger Verständnisprüfung; Abgabe an selbstständige Übung und Wiederholung."@de ;
+  skos:definition "The teacher leads systematically through small learning steps: they review prior knowledge, explain and demonstrate, guide the practice and gradually hand it over to the learners. Characteristics: small steps with modeling and thinking aloud; guided practice with frequent checks for understanding; handover to independent practice and review."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.offener-unterricht> a skos:Concept ;
+  skos:prefLabel "Offener Unterricht"@de ;
+  skos:prefLabel "Open education"@en ;
+  skos:notation "approach.offener-unterricht" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende bestimmen in einem vorbereiteten Rahmen mit, was, wann, wie und mit wem sie lernen. Der Grad der Öffnung reicht von organisatorischer bis zu inhaltlicher Mitbestimmung. Kennzeichen: Wahl von Aufgaben, Zeit und Sozialform; vorbereitete Lernumgebung und Material; Lehrkraft berät und begleitet."@de ;
+  skos:definition "Within a prepared framework, learners have a say in what, when, how and with whom they learn. The degree of openness ranges from organizational to content-related participation. Characteristics: choice of tasks, time and grouping format; prepared learning environment and materials; the teacher advises and accompanies."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.montessori> a skos:Concept ;
+  skos:prefLabel "Montessori-Pädagogik"@de ;
+  skos:prefLabel "Montessori education"@en ;
+  skos:notation "approach.montessori" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Kinder arbeiten in einer vorbereiteten Umgebung frei mit didaktischem Material, das Fehler selbst sichtbar macht. Die Lehrkraft führt Material in kurzen Lektionen ein und beobachtet. Kennzeichen: vorbereitete Umgebung mit Sinnesmaterial; Freiarbeit mit Fehlerkontrolle im Material; altersgemischte Gruppen."@de ;
+  skos:definition "Children work freely in a prepared environment with didactic materials that make errors visible by themselves. The teacher introduces materials in short lessons and observes. Characteristics: prepared environment with sensorial materials; free work with control of error built into the materials; mixed-age groups."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.freinet> a skos:Concept ;
+  skos:prefLabel "Freinet-Pädagogik"@de ;
+  skos:prefLabel "Freinet pedagogy"@en ;
+  skos:notation "approach.freinet" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende schreiben freie Texte, drucken und veröffentlichen sie, korrespondieren mit anderen Klassen und regeln das Zusammenleben im Klassenrat. Lernen geht von echten Anlässen aus. Kennzeichen: freier Text und Klassendruckerei; Korrespondenz und Veröffentlichung; Klassenrat und Arbeitsplan."@de ;
+  skos:definition "Learners write free texts, print and publish them, correspond with other classes and regulate their life together in the class council. Learning starts from real occasions. Characteristics: free text and class printing press; correspondence and publication; class council and work plan."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.aufgabenbasiert> a skos:Concept ;
+  skos:prefLabel "Aufgabenbasiert (TBLT)"@de ;
+  skos:prefLabel "Task-based (TBLT)"@en ;
+  skos:notation "approach.aufgabenbasiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Im Fremdsprachenunterricht steht eine bedeutungsvolle Aufgabe im Mittelpunkt. Lernende lösen sie mit den Mitteln, die sie haben, berichten darüber und betrachten danach gezielt Sprachformen. Kennzeichen: Aufgabe mit echtem Ergebnis vor der Formarbeit; Bedeutung vor Form; Sprachfokus nach der Aufgabe."@de ;
+  skos:definition "In foreign language teaching, a meaningful task is at the center. Learners complete it with the resources they have, report on it and then focus specifically on language forms. Characteristics: task with a real outcome before work on form; meaning before form; language focus after the task."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.gesicherter-transfer> a skos:Concept ;
+  skos:prefLabel "Transfer nach gemeinsamer Sicherung"@de ;
+  skos:prefLabel "Transfer after joint consolidation"@en ;
+  skos:notation "approach.gesicherter-transfer" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende bearbeiten nach einer Einführung einen ersten Fall. Sie vergleichen die Lösungswege, sichern eine Regel und passen sie an eine veränderte Bedingung an. Eine Einzelaufgabe zeigt, was sie selbstständig übertragen können. Kennzeichen: Erste Anwendung vor dem gemeinsamen Abgleich; Zweiter Fall mit veränderter Bedingung nach der Sicherung; Individuell zurechenbarer Nachweis nach dem Fallwechsel."@de ;
+  skos:definition "After an introduction, learners work on a first case. They compare solution paths, consolidate a rule and adapt it to a changed condition. An individual task shows what they can transfer independently. Characteristics: first application before the joint comparison; second case with a changed condition after consolidation; individually attributable evidence after the change of case."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kontrastbildung> a skos:Concept ;
+  skos:prefLabel "Lernen durch gezielten Kontrast"@de ;
+  skos:prefLabel "Learning through targeted contrast"@en ;
+  skos:notation "approach.kontrastbildung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende untersuchen gezielt ausgewählte Gegenbeispiele und Vergleichsfälle. Sie begründen den entscheidenden Unterschied und prüfen das gewonnene Merkmal an einem weiteren Beispiel. Kennzeichen: Gezielt variierte Merkmale; Begründete Unterscheidung; Prüfung an weiterem Beispiel."@de ;
+  skos:definition "Learners examine deliberately selected counterexamples and comparison cases. They justify the decisive difference and test the feature they have identified on a further example. Characteristics: deliberately varied features; justified distinction; testing on a further example."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.rueckmeldegestuetzte-revision> a skos:Concept ;
+  skos:prefLabel "Lernen durch rückmeldegestützte Revision"@de ;
+  skos:prefLabel "Learning through feedback-based revision"@en ;
+  skos:notation "approach.rueckmeldegestuetzte-revision" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Eine erste Leistung wird anhand eines transparenten Kriteriums besprochen. Lernende setzen einen konkreten Hinweis im nächsten Versuch um und beurteilen die Wirkung der Änderung. Kennzeichen: Erstversuch; Rückmeldung am Kriterium; Überarbeitung und Vergleich."@de ;
+  skos:definition "A first performance is discussed against a transparent criterion. Learners implement a specific suggestion in the next attempt and assess the effect of the change. Characteristics: first attempt; feedback on the criterion; revision and comparison."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.konzeptwechsel-konflikt> a skos:Concept ;
+  skos:prefLabel "Konzeptwechsel durch kognitiven Konflikt"@de ;
+  skos:prefLabel "Conceptual change through cognitive conflict"@en ;
+  skos:notation "approach.konzeptwechsel-konflikt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Die Lernenden machen ihre bisherige Erklärung sichtbar. Ein widersprechender Befund fordert sie heraus, die Erklärung zu revidieren und an einem weiteren Beispiel zu prüfen. Kennzeichen: Ausgangsvorstellung vor dem Gegenbefund; Erklärungsbedürftiger Widerspruch; Begründete Revision und erneute Prüfung."@de ;
+  skos:definition "The learners make their existing explanation visible. A contradictory finding challenges them to revise the explanation and test it on a further example. Characteristics: initial conception before the counter-finding; contradiction that needs explaining; justified revision and renewed testing."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.schrittweise-verhaltensformung> a skos:Concept ;
+  skos:prefLabel "Schrittweise Verhaltensformung (Shaping)"@de ;
+  skos:prefLabel "Gradual behavior shaping (shaping)"@en ;
+  skos:notation "approach.schrittweise-verhaltensformung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Für ein gemeinsam vereinbartes, beobachtbares Ziel wird eine erreichbare Annäherung festgelegt. Die Lehrkraft bestärkt diese unmittelbar. Erst wenn der Schritt gelingt, wird das Kriterium in Richtung des Ziels verändert. Kennzeichen: Beobachtbares Zielverhalten; Gezielte positive Verstärkung der aktuellen Annäherung; Schrittweise Veränderung des Erfolgskriteriums."@de ;
+  skos:definition "For a jointly agreed, observable goal, an achievable approximation is set. The teacher reinforces it immediately. Only when the step succeeds is the criterion shifted toward the goal. Characteristics: observable target behavior; targeted positive reinforcement of the current approximation; gradual change of the success criterion."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.kommunikativ-sprache> a skos:Concept ;
+  skos:prefLabel "Kommunikativer Sprachunterricht"@de ;
+  skos:prefLabel "Communicative language teaching"@en ;
+  skos:notation "approach.kommunikativ-sprache" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Verständigung steht im Mittelpunkt. Grammatik und Korrektur dienen dazu, etwas mitteilen zu können. Kennzeichen: Echte oder glaubhafte Sprechanlässe; Verständlichkeit vor Fehlerfreiheit; Grammatik im Dienst der Mitteilung."@de ;
+  skos:definition "Communication is at the center. Grammar and correction serve the ability to convey something. Characteristics: real or plausible occasions for speaking; intelligibility before accuracy; grammar in the service of communication."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.bilingualer-sachfachunterricht> a skos:Concept ;
+  skos:prefLabel "Bilingualer Sachfachunterricht (CLIL)"@de ;
+  skos:prefLabel "Bilingual subject teaching (CLIL)"@en ;
+  skos:notation "approach.bilingualer-sachfachunterricht" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Ein Sachfach wird ganz oder teilweise in einer Fremdsprache unterrichtet. Fachlernen und Sprachlernen haben eigene Ziele, bewertet wird vor allem die Leistung im Fach. Kennzeichen: Fachziele und Sprachziele getrennt benannt; Sprachliche Hilfen für Fachaufgaben; Deutsch gezielt, wo es dem Verstehen dient."@de ;
+  skos:definition "A content subject is taught wholly or partly in a foreign language. Subject learning and language learning have their own goals; assessment focuses mainly on performance in the subject. Characteristics: subject goals and language goals named separately; language support for subject tasks; German used deliberately where it aids understanding."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.diskursiv> a skos:Concept ;
+  skos:prefLabel "Diskursiv"@de ;
+  skos:prefLabel "Discursive"@en ;
+  skos:notation "approach.diskursiv" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Eine strittige Frage steht im Mittelpunkt. Lernende tauschen Positionen und Gründe aus, wägen ab und kommen zu einem eigenen Urteil. Kennzeichen: Streitfrage oder Dilemma als Anlass; Argumente und Gegenargumente im Austausch; begründetes eigenes Urteil am Ende."@de ;
+  skos:definition "A controversial question is at the center. Learners exchange positions and reasons, weigh them up and arrive at their own judgment. Characteristics: controversial question or dilemma as the occasion; arguments and counterarguments in exchange; a justified judgment of one's own at the end."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.uebend> a skos:Concept ;
+  skos:prefLabel "Übend und festigend"@de ;
+  skos:prefLabel "Practicing and reinforcing"@en ;
+  skos:notation "approach.uebend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Schon Bekanntes wird wiederholt, gefestigt oder abgerufen, zum Beispiel mit Aufgabenserien oder vor einer Prüfung. Kennzeichen: kein neuer Inhalt; viele Gelegenheiten zum Üben und Abrufen; Rückmeldung zur Richtigkeit."@de ;
+  skos:definition "Material that is already known is reviewed, reinforced or retrieved, for example with series of tasks or before an exam. Characteristics: no new content; many opportunities for practice and retrieval; feedback on correctness."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.fragend-entwickelnd> a skos:Concept ;
+  skos:prefLabel "Fragend-entwickelnd"@de ;
+  skos:prefLabel "Guided questioning (fragend-entwickelnd)"@en ;
+  skos:notation "approach.fragend-entwickelnd" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Die Lehrkraft entwickelt den Inhalt mit der Klasse Schritt für Schritt im gelenkten Gespräch, ohne ihn vorher zu erklären. Kennzeichen: Lehrkraft führt mit Fragen und Impulsen; Ergebnis steht vorher fest; gemeinsame Sicherung im Plenum."@de ;
+  skos:definition "The teacher develops the content with the class step by step in a guided discussion, without explaining it beforehand. Characteristics: the teacher leads with questions and prompts; the outcome is fixed in advance; joint consolidation in the whole class."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/approach.flipped> a skos:Concept ;
+  skos:prefLabel "Flipped Classroom"@de ;
+  skos:prefLabel "Flipped classroom"@en ;
+  skos:notation "approach.flipped" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Lernende erarbeiten den neuen Inhalt vor der Stunde selbst. Die gemeinsame Zeit dient Fragen, Anwendung und Vertiefung. Kennzeichen: Vorbereitung mit Video oder Text zu Hause; Klärung offener Fragen zu Beginn; Anwendung in der gemeinsamen Zeit."@de ;
+  skos:definition "Learners work through the new content themselves before the lesson. The time together is used for questions, application and deepening. Characteristics: preparation at home with a video or text; clarification of open questions at the beginning; application during the time together."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/keiner> a skos:Concept ;
+  skos:prefLabel "Kein Ansatz passt"@de ;
+  skos:prefLabel "No approach fits"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatzfamilie/> ;
+  skos:definition "Kein Ansatz der Liste passt, oder der Text gibt dazu nichts her."@de ;
+  skos:definition "No approach on the list fits, or the text provides no information on this."@en .
+

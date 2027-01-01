@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> a skos:ConceptScheme ;
+  dct:title "Kompetenzbereich"@de ;
+  dct:title "Competence area"@en ;
+  dct:description "Welcher Kompetenzbereich steht vorn?"@de ;
+  dct:description "Which competence area comes first?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/fachwissen>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/erkenntnisgewinnung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/kommunikation>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/bewertung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/gestaltung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/personal-sozial> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/fachwissen> a skos:Concept ;
+  skos:prefLabel "Wissen aufbauen und nutzen"@de ;
+  skos:prefLabel "building and using knowledge"@en ;
+  skos:notation "fachwissen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/erkenntnisgewinnung> a skos:Concept ;
+  skos:prefLabel "untersuchen, modellieren, Methoden des Fachs"@de ;
+  skos:prefLabel "investigating, modeling, methods of the subject"@en ;
+  skos:notation "erkenntnisgewinnung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/kommunikation> a skos:Concept ;
+  skos:prefLabel "sprechen, schreiben, verstehen, darstellen"@de ;
+  skos:prefLabel "speaking, writing, understanding, presenting"@en ;
+  skos:notation "kommunikation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/bewertung> a skos:Concept ;
+  skos:prefLabel "urteilen und entscheiden"@de ;
+  skos:prefLabel "judging and deciding"@en ;
+  skos:notation "bewertung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/gestaltung> a skos:Concept ;
+  skos:prefLabel "gestalten, musizieren, bauen, bewegen"@de ;
+  skos:prefLabel "designing, making music, building, moving"@en ;
+  skos:notation "gestaltung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/personal-sozial> a skos:Concept ;
+  skos:prefLabel "mit sich und anderen umgehen"@de ;
+  skos:prefLabel "dealing with oneself and others"@en ;
+  skos:notation "personal-sozial" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/kompetenzbereich/> .

@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> a skos:ConceptScheme ;
+  dct:title "Verschiedenheit der Gruppe"@de ;
+  dct:title "Diversity of the group"@en ;
+  dct:description "Mit welcher Lerngruppe kommt das Element zurecht?"@de ;
+  dct:description "What kind of learning group can the element handle?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/aehnlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/verschieden> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/aehnlich> a skos:Concept ;
+  skos:prefLabel "ähnlicher Stand"@de ;
+  skos:prefLabel "similar level"@en ;
+  skos:notation "aehnlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/verschieden> a skos:Concept ;
+  skos:prefLabel "deutlich verschiedener Stand oder verschiedenes Alter"@de ;
+  skos:prefLabel "clearly different levels or different ages"@en ;
+  skos:notation "verschieden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/heterogenitaet/> .

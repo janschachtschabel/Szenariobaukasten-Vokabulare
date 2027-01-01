@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> a skos:ConceptScheme ;
+  dct:title "Woher das Wissen kommt"@de ;
+  dct:title "Where the knowledge comes from"@en ;
+  dct:description "Woher kommt das Wissen, mit dem gearbeitet wird?"@de ;
+  dct:description "Where does the knowledge that is worked with come from?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/bereitgestellt>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/selbst-gesucht>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/mitlernende>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/eigene-daten>, <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/eigenes-wissen> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/lehrkraft> a skos:Concept ;
+  skos:prefLabel "Erklärung oder Vorführung der Lehrkraft"@de ;
+  skos:prefLabel "the teacher's explanation or demonstration"@en ;
+  skos:notation "lehrkraft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/bereitgestellt> a skos:Concept ;
+  skos:prefLabel "vorbereitete Texte, Filme, Materialien"@de ;
+  skos:prefLabel "prepared texts, films, materials"@en ;
+  skos:notation "bereitgestellt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/selbst-gesucht> a skos:Concept ;
+  skos:prefLabel "eigene Suche in Büchern, Internet, bei Fachleuten"@de ;
+  skos:prefLabel "own search in books, on the internet, with experts"@en ;
+  skos:notation "selbst-gesucht" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/mitlernende> a skos:Concept ;
+  skos:prefLabel "die anderen Lernenden"@de ;
+  skos:prefLabel "the other learners"@en ;
+  skos:notation "mitlernende" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/eigene-daten> a skos:Concept ;
+  skos:prefLabel "eigene Beobachtung, Messung, Befragung"@de ;
+  skos:prefLabel "own observation, measurement, survey"@en ;
+  skos:notation "eigene-daten" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/eigenes-wissen> a skos:Concept ;
+  skos:prefLabel "Vorwissen, Ideen oder Erfahrungen"@de ;
+  skos:prefLabel "prior knowledge, ideas or experiences"@en ;
+  skos:notation "eigenes-wissen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/wissensquelle/> .

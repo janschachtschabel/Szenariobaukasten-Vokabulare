@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> a skos:ConceptScheme ;
+  dct:title "Form des Arbeitens"@de ;
+  dct:title "Form of work"@en ;
+  dct:description "In welcher Form arbeiten oder antworten die Lernenden hauptsächlich?"@de ;
+  dct:description "In what form do learners mainly work or respond?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/muendlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/schriftlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/bildlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/koerperlich>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/hantieren>, <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/digital> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/muendlich> a skos:Concept ;
+  skos:prefLabel "sprechen, erzählen, diskutieren"@de ;
+  skos:prefLabel "speaking, telling, discussing"@en ;
+  skos:notation "muendlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/schriftlich> a skos:Concept ;
+  skos:prefLabel "schreiben, rechnen, notieren"@de ;
+  skos:prefLabel "writing, calculating, taking notes"@en ;
+  skos:notation "schriftlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/bildlich> a skos:Concept ;
+  skos:prefLabel "zeichnen, ordnen, grafisch darstellen"@de ;
+  skos:prefLabel "drawing, arranging, representing graphically"@en ;
+  skos:notation "bildlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/koerperlich> a skos:Concept ;
+  skos:prefLabel "bewegen, darstellen, musizieren"@de ;
+  skos:prefLabel "moving, acting out, making music"@en ;
+  skos:notation "koerperlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/hantieren> a skos:Concept ;
+  skos:prefLabel "bauen, versuchen, Geräte bedienen"@de ;
+  skos:prefLabel "building, experimenting, operating equipment"@en ;
+  skos:notation "hantieren" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/digital> a skos:Concept ;
+  skos:prefLabel "am Gerät erstellen oder bearbeiten"@de ;
+  skos:prefLabel "creating or editing on a device"@en ;
+  skos:notation "digital" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/ausdruck/> .

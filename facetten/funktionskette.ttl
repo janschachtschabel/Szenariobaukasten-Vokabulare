@@ -1,0 +1,2057 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/> a skos:ConceptScheme ;
+  dct:title "Funktionskette"@de ;
+  dct:title "Function chain"@en ;
+  dct:description "Zieltypen mit geordneten Lernfunktionen und Zielzuständen (nach Oser & Baeriswyl)."@de ;
+  dct:description "Goal types with ordered learning functions and goal states (after Oser & Baeriswyl)."@en ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/funktionskette/" ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/prozedur>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/problemloesen>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/faktenwissen>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/kooperatives-lernen>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/produktion>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/projektlernen>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/urteilsbildung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/kondition-training>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnostizieren-foerdern>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/spielbasiert>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/erfahrung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/simulation>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/rezeption>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/aufgabenbasiert>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/quellenarbeit>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/peer-review-feedback>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pruefungsvorbereitung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/flipped-qa>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel-regulation>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/erkundung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/recherche>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/auftakt>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/entscheiden>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau> a skos:Concept ;
+  skos:prefLabel "Konzeptaufbau"@de ;
+  skos:prefLabel "Concept building"@en ;
+  skos:notation "konzeptaufbau" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/k1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/k2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/k3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/k4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/k5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/k1> a skos:Concept ;
+  skos:prefLabel "Vorwissen und Fehlvorstellungen sichtbar machen"@de ;
+  skos:prefLabel "Making prior knowledge and misconceptions visible"@en ;
+  skos:notation "k1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/fehlvorstellungen-sichtbar> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/k2> a skos:Concept ;
+  skos:prefLabel "Konzept generieren oder darbieten und sichern"@de ;
+  skos:prefLabel "Generating or presenting and consolidating a concept"@en ;
+  skos:notation "k2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/k3> a skos:Concept ;
+  skos:prefLabel "Konsolidieren"@de ;
+  skos:prefLabel "Consolidating"@en ;
+  skos:notation "k3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/k4> a skos:Concept ;
+  skos:prefLabel "Transfer"@de ;
+  skos:prefLabel "Transfer"@en ;
+  skos:notation "k4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/k5> a skos:Concept ;
+  skos:prefLabel "Reflexion"@de ;
+  skos:prefLabel "Reflection"@en ;
+  skos:notation "k5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/konzeptaufbau> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/prozedur> a skos:Concept ;
+  skos:prefLabel "Prozedur / Fertigkeit"@de ;
+  skos:prefLabel "Procedure / skill"@en ;
+  skos:notation "prozedur" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/31-4> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/31-5> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/p1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/p2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/p3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/p4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/p1> a skos:Concept ;
+  skos:prefLabel "Vorwissen aktivieren"@de ;
+  skos:prefLabel "Activating prior knowledge"@en ;
+  skos:notation "p1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/prozedur> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/p2> a skos:Concept ;
+  skos:prefLabel "Modellieren und erklären"@de ;
+  skos:prefLabel "Modeling and explaining"@en ;
+  skos:notation "p2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/prozedur> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/p3> a skos:Concept ;
+  skos:prefLabel "Geleitete, dann selbstständige Übung"@de ;
+  skos:prefLabel "Guided, then independent practice"@en ;
+  skos:notation "p3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/prozedur> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/p4> a skos:Concept ;
+  skos:prefLabel "Verteilt und verschachtelt wiederholen"@de ;
+  skos:prefLabel "Spaced and interleaved review"@en ;
+  skos:notation "p4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/prozedur> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/problemloesen> a skos:Concept ;
+  skos:prefLabel "Problemlösen / Transfer"@de ;
+  skos:prefLabel "Problem solving / transfer"@en ;
+  skos:notation "problemloesen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/33> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/q1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/q2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/q3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/q4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/q1> a skos:Concept ;
+  skos:prefLabel "Problem erschließen"@de ;
+  skos:prefLabel "Exploring the problem"@en ;
+  skos:notation "q1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/problemloesen> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/q2> a skos:Concept ;
+  skos:prefLabel "Lösungsversuche"@de ;
+  skos:prefLabel "Solution attempts"@en ;
+  skos:notation "q2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/problemloesen> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/q3> a skos:Concept ;
+  skos:prefLabel "Vergleich und Instruktion"@de ;
+  skos:prefLabel "Comparison and instruction"@en ;
+  skos:notation "q3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/problemloesen> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/q4> a skos:Concept ;
+  skos:prefLabel "Anwendung auf neue Fälle"@de ;
+  skos:prefLabel "Application to new cases"@en ;
+  skos:notation "q4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/problemloesen> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/faktenwissen> a skos:Concept ;
+  skos:prefLabel "Faktenwissen"@de ;
+  skos:prefLabel "Factual knowledge"@en ;
+  skos:notation "faktenwissen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/f1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/f2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/f3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/f4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/f1> a skos:Concept ;
+  skos:prefLabel "Vorwissen aktivieren"@de ;
+  skos:prefLabel "Activating prior knowledge"@en ;
+  skos:notation "f1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/faktenwissen> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/f2> a skos:Concept ;
+  skos:prefLabel "Erwerb"@de ;
+  skos:prefLabel "Acquisition"@en ;
+  skos:notation "f2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/faktenwissen> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/f3> a skos:Concept ;
+  skos:prefLabel "Abrufen und verteilt wiederholen"@de ;
+  skos:prefLabel "Retrieval and spaced review"@en ;
+  skos:notation "f3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/faktenwissen> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/f4> a skos:Concept ;
+  skos:prefLabel "Lernstand prüfen"@de ;
+  skos:prefLabel "Checking the learning level"@en ;
+  skos:notation "f4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/faktenwissen> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e> a skos:Concept ;
+  skos:prefLabel "5E (Engage – Explore – Explain – Elaborate – Evaluate)"@de ;
+  skos:prefLabel "5E (Engage – Explore – Explain – Elaborate – Evaluate)"@en ;
+  skos:notation "fuenf-e" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/32-1> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/e1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/e2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/e3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/e4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/e5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/e1> a skos:Concept ;
+  skos:prefLabel "Engage: Interesse wecken, Vorwissen aktivieren"@de ;
+  skos:prefLabel "Engage: sparking interest, activating prior knowledge"@en ;
+  skos:notation "e1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/e2> a skos:Concept ;
+  skos:prefLabel "Explore: eigenständig erkunden"@de ;
+  skos:prefLabel "Explore: exploring independently"@en ;
+  skos:notation "e2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/e3> a skos:Concept ;
+  skos:prefLabel "Explain: Konzept klären und sichern"@de ;
+  skos:prefLabel "Explain: clarifying and consolidating the concept"@en ;
+  skos:notation "e3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/e4> a skos:Concept ;
+  skos:prefLabel "Elaborate: auf neue Situationen anwenden"@de ;
+  skos:prefLabel "Elaborate: applying to new situations"@en ;
+  skos:notation "e4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/e5> a skos:Concept ;
+  skos:prefLabel "Evaluate: Lernstand feststellen"@de ;
+  skos:prefLabel "Evaluate: determining the learning level"@en ;
+  skos:notation "e5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fuenf-e> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung> a skos:Concept ;
+  skos:prefLabel "Problemorientiertes Lernen (PBL / Siebensprung)"@de ;
+  skos:prefLabel "Problem-based learning (PBL / Seven Jump)"@en ;
+  skos:notation "pbl-siebensprung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl1> a skos:Concept ;
+  skos:prefLabel "Authentischen Problemfall erschließen"@de ;
+  skos:prefLabel "Exploring an authentic problem case"@en ;
+  skos:notation "pbl1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl2> a skos:Concept ;
+  skos:prefLabel "Hypothesen & Lernfragen entwickeln"@de ;
+  skos:prefLabel "Developing hypotheses & learning questions"@en ;
+  skos:notation "pbl2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl3> a skos:Concept ;
+  skos:prefLabel "Synthese & Konzeptsicherung"@de ;
+  skos:prefLabel "Synthesis & concept consolidation"@en ;
+  skos:notation "pbl3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl4> a skos:Concept ;
+  skos:prefLabel "Übertragung auf neuen Problemfall"@de ;
+  skos:prefLabel "Transfer to a new problem case"@en ;
+  skos:notation "pbl4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl5> a skos:Concept ;
+  skos:prefLabel "Prozess- & Lernreflexion"@de ;
+  skos:prefLabel "Process & learning reflection"@en ;
+  skos:notation "pbl5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pbl-siebensprung> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion> a skos:Concept ;
+  skos:prefLabel "Direkte Instruktion (Explicit Teaching / Rosenshine)"@de ;
+  skos:prefLabel "Direct instruction (Explicit Teaching / Rosenshine)"@en ;
+  skos:notation "direkte-instruktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/di1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/di2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/di3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/di4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/di5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/di1> a skos:Concept ;
+  skos:prefLabel "Review & Vorwissen aktivieren"@de ;
+  skos:prefLabel "Review & activating prior knowledge"@en ;
+  skos:notation "di1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/di2> a skos:Concept ;
+  skos:prefLabel "Explizit modellieren & erklären"@de ;
+  skos:prefLabel "Explicit modeling & explanation"@en ;
+  skos:notation "di2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/di3> a skos:Concept ;
+  skos:prefLabel "Geleitete Übung mit Feedback"@de ;
+  skos:prefLabel "Guided practice with feedback"@en ;
+  skos:notation "di3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/di4> a skos:Concept ;
+  skos:prefLabel "Verständnis & Lernstand prüfen"@de ;
+  skos:prefLabel "Checking understanding & learning level"@en ;
+  skos:notation "di4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/di5> a skos:Concept ;
+  skos:prefLabel "Selbstständig festigen & verteilt abrufen"@de ;
+  skos:prefLabel "Independent reinforcement & spaced retrieval"@en ;
+  skos:notation "di5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/direkte-instruktion> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/kooperatives-lernen> a skos:Concept ;
+  skos:prefLabel "Kooperatives Lernen (Individuell → Team → Sicherung)"@de ;
+  skos:prefLabel "Cooperative learning (Individual → Team → Consolidation)"@en ;
+  skos:notation "kooperatives-lernen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/ko1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ko2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ko3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ko4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ko1> a skos:Concept ;
+  skos:prefLabel "Vorwissen & Perspektiven aktivieren"@de ;
+  skos:prefLabel "Activating prior knowledge & perspectives"@en ;
+  skos:notation "ko1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kooperatives-lernen> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ko2> a skos:Concept ;
+  skos:prefLabel "Kooperative Erarbeitung (Team/Experten)"@de ;
+  skos:prefLabel "Cooperative elaboration (team/experts)"@en ;
+  skos:notation "ko2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kooperatives-lernen> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ko3> a skos:Concept ;
+  skos:prefLabel "Gegenseitige Konsolidierung & Abruf"@de ;
+  skos:prefLabel "Mutual consolidation & retrieval"@en ;
+  skos:notation "ko3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kooperatives-lernen> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ko4> a skos:Concept ;
+  skos:prefLabel "Gemeinsame Reflexion & Diagnose"@de ;
+  skos:prefLabel "Joint reflection & diagnosis"@en ;
+  skos:notation "ko4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kooperatives-lernen> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/produktion> a skos:Concept ;
+  skos:prefLabel "Produktion (Schreiben, Gestalten, Programmieren)"@de ;
+  skos:prefLabel "Production (writing, designing, programming)"@en ;
+  skos:notation "produktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/pd1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pd2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pd3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pd4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pd1> a skos:Concept ;
+  skos:prefLabel "Auftrag, Anlass und Kriterien klären"@de ;
+  skos:prefLabel "Clarifying the assignment, occasion and criteria"@en ;
+  skos:notation "pd1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/produktion> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pd2> a skos:Concept ;
+  skos:prefLabel "Vorbilder, Muster und Techniken erschließen"@de ;
+  skos:prefLabel "Exploring models, patterns and techniques"@en ;
+  skos:notation "pd2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/produktion> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pd3> a skos:Concept ;
+  skos:prefLabel "Entwerfen und ausarbeiten"@de ;
+  skos:prefLabel "Drafting and elaborating"@en ;
+  skos:notation "pd3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/produktion> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pd4> a skos:Concept ;
+  skos:prefLabel "Rückmeldung einholen, überarbeiten und reflektieren"@de ;
+  skos:prefLabel "Obtaining feedback, revising and reflecting"@en ;
+  skos:notation "pd4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/produktion> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/projektlernen> a skos:Concept ;
+  skos:prefLabel "Projektbasiertes & handlungsorientiertes Lernen"@de ;
+  skos:prefLabel "Project-based & action-oriented learning"@en ;
+  skos:notation "projektlernen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr1> a skos:Concept ;
+  skos:prefLabel "Projektanlass & Problemstellung klären"@de ;
+  skos:prefLabel "Clarifying the project occasion & problem statement"@en ;
+  skos:notation "pr1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/projektlernen> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr2> a skos:Concept ;
+  skos:prefLabel "Planung, Recherche & Konzeptsicherung"@de ;
+  skos:prefLabel "Planning, research & concept consolidation"@en ;
+  skos:notation "pr2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/projektlernen> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr3> a skos:Concept ;
+  skos:prefLabel "Produktentwicklung, Erprobung & Präsentation"@de ;
+  skos:prefLabel "Product development, testing & presentation"@en ;
+  skos:notation "pr3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/projektlernen> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr4> a skos:Concept ;
+  skos:prefLabel "Projekt- & Prozessreflexion"@de ;
+  skos:prefLabel "Project & process reflection"@en ;
+  skos:notation "pr4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/projektlernen> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/urteilsbildung> a skos:Concept ;
+  skos:prefLabel "Urteilsbildung (Streitfrage – Argumente – Kontroverse – Urteil)"@de ;
+  skos:prefLabel "Forming judgments (controversial question – arguments – controversy – judgment)"@en ;
+  skos:notation "urteilsbildung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/u1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/u2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/u3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/u4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/u1> a skos:Concept ;
+  skos:prefLabel "Streitfrage erschließen und erste Position beziehen"@de ;
+  skos:prefLabel "Exploring the controversial question and taking an initial position"@en ;
+  skos:notation "u1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/urteilsbildung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/u2> a skos:Concept ;
+  skos:prefLabel "Sachwissen und Argumente erarbeiten"@de ;
+  skos:prefLabel "Developing factual knowledge and arguments"@en ;
+  skos:notation "u2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/urteilsbildung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/u3> a skos:Concept ;
+  skos:prefLabel "Kontrovers diskutieren und abwägen"@de ;
+  skos:prefLabel "Discussing controversially and weighing up"@en ;
+  skos:notation "u3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/urteilsbildung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/u4> a skos:Concept ;
+  skos:prefLabel "Urteil begründen und reflektieren"@de ;
+  skos:prefLabel "Justifying and reflecting on the judgment"@en ;
+  skos:notation "u4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/urteilsbildung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung> a skos:Concept ;
+  skos:prefLabel "Bewegung und praktische Fertigkeit (Vormachen – Üben – Anwenden)"@de ;
+  skos:prefLabel "Movement and practical skill (demonstrating – practicing – applying)"@en ;
+  skos:notation "fertigkeit-bewegung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/b1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/b2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/b3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/b4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/b5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/b1> a skos:Concept ;
+  skos:prefLabel "Einstimmen und Bewegungsvorstellung aktivieren"@de ;
+  skos:prefLabel "Tuning in and activating the mental image of the movement"@en ;
+  skos:notation "b1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/b2> a skos:Concept ;
+  skos:prefLabel "Vormachen und erklären"@de ;
+  skos:prefLabel "Demonstrating and explaining"@en ;
+  skos:notation "b2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/b3> a skos:Concept ;
+  skos:prefLabel "Üben mit Rückmeldung"@de ;
+  skos:prefLabel "Practicing with feedback"@en ;
+  skos:notation "b3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/b4> a skos:Concept ;
+  skos:prefLabel "Anwenden in Spiel-, Gestaltungs- oder Ernstform"@de ;
+  skos:prefLabel "Applying in game, creative or real-life form"@en ;
+  skos:notation "b4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/b5> a skos:Concept ;
+  skos:prefLabel "Auswerten"@de ;
+  skos:prefLabel "Evaluating"@en ;
+  skos:notation "b5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/fertigkeit-bewegung> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/kondition-training> a skos:Concept ;
+  skos:prefLabel "Kondition und Training (Aufwärmen – Belastung – Anwenden – Auswerten)"@de ;
+  skos:prefLabel "Conditioning and training (warm-up – load – applying – evaluating)"@en ;
+  skos:notation "kondition-training" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/t1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/t2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/t3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/t4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/t1> a skos:Concept ;
+  skos:prefLabel "Aufwärmen"@de ;
+  skos:prefLabel "Warm-up"@en ;
+  skos:notation "t1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kondition-training> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/t2> a skos:Concept ;
+  skos:prefLabel "Belastung nach Trainingsmethode"@de ;
+  skos:prefLabel "Load according to training method"@en ;
+  skos:notation "t2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kondition-training> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/leistung-trainiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/t3> a skos:Concept ;
+  skos:prefLabel "Anwenden in Spiel- oder Wettkampfform"@de ;
+  skos:prefLabel "Applying in game or competition form"@en ;
+  skos:notation "t3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kondition-training> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/t4> a skos:Concept ;
+  skos:prefLabel "Abwärmen und Belastung auswerten"@de ;
+  skos:prefLabel "Cool-down and evaluating the load"@en ;
+  skos:notation "t4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/kondition-training> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung> a skos:Concept ;
+  skos:prefLabel "Berufliche Handlung (vollständige Handlung)"@de ;
+  skos:prefLabel "Vocational action (complete action cycle)"@en ;
+  skos:notation "vollstaendige-handlung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/h1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/h2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/h3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/h4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/h5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/h1> a skos:Concept ;
+  skos:prefLabel "Auftrag analysieren, informieren"@de ;
+  skos:prefLabel "Analyzing the assignment, gathering information"@en ;
+  skos:notation "h1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/h2> a skos:Concept ;
+  skos:prefLabel "Planen und entscheiden"@de ;
+  skos:prefLabel "Planning and deciding"@en ;
+  skos:notation "h2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/h3> a skos:Concept ;
+  skos:prefLabel "Ausführen"@de ;
+  skos:prefLabel "Executing"@en ;
+  skos:notation "h3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/prozedur-gelaeufig> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/h4> a skos:Concept ;
+  skos:prefLabel "Kontrollieren"@de ;
+  skos:prefLabel "Checking"@en ;
+  skos:notation "h4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/h5> a skos:Concept ;
+  skos:prefLabel "Bewerten und reflektieren"@de ;
+  skos:prefLabel "Evaluating and reflecting"@en ;
+  skos:notation "h5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/vollstaendige-handlung> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment> a skos:Concept ;
+  skos:prefLabel "Experimentieren (Frage – Planen – Durchführen – Auswerten – Sichern)"@de ;
+  skos:prefLabel "Experimenting (question – planning – conducting – evaluating – consolidating)"@en ;
+  skos:notation "experiment" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/x1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/x2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/x3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/x4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/x5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/x1> a skos:Concept ;
+  skos:prefLabel "Frage stellen und Vermutung äußern"@de ;
+  skos:prefLabel "Asking a question and stating a hypothesis"@en ;
+  skos:notation "x1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/x2> a skos:Concept ;
+  skos:prefLabel "Versuch planen"@de ;
+  skos:prefLabel "Planning the experiment"@en ;
+  skos:notation "x2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/x3> a skos:Concept ;
+  skos:prefLabel "Durchführen und beobachten"@de ;
+  skos:prefLabel "Conducting and observing"@en ;
+  skos:notation "x3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/x4> a skos:Concept ;
+  skos:prefLabel "Auswerten und deuten"@de ;
+  skos:prefLabel "Evaluating and interpreting"@en ;
+  skos:notation "x4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/x5> a skos:Concept ;
+  skos:prefLabel "Ergebnis sichern und Lernstand prüfen"@de ;
+  skos:prefLabel "Consolidating the result and checking the learning level"@en ;
+  skos:notation "x5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/experiment> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen> a skos:Concept ;
+  skos:prefLabel "Sprechen üben (Situation – Vorbild – gelenkte Übung – freie Anwendung – Rückmeldung)"@de ;
+  skos:prefLabel "Speaking practice (situation – model – guided practice – free application – feedback)"@en ;
+  skos:notation "sprechen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/s1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/s2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/s3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/s4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/s5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/s1> a skos:Concept ;
+  skos:prefLabel "Situation klären und Redemittel sammeln"@de ;
+  skos:prefLabel "Clarifying the situation and collecting useful phrases"@en ;
+  skos:notation "s1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/s2> a skos:Concept ;
+  skos:prefLabel "Vorbild hören und nachsprechen"@de ;
+  skos:prefLabel "Listening to a model and repeating"@en ;
+  skos:notation "s2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/s3> a skos:Concept ;
+  skos:prefLabel "Gelenkt üben"@de ;
+  skos:prefLabel "Guided practice"@en ;
+  skos:notation "s3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/s4> a skos:Concept ;
+  skos:prefLabel "Frei anwenden"@de ;
+  skos:prefLabel "Applying freely"@en ;
+  skos:notation "s4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/s5> a skos:Concept ;
+  skos:prefLabel "Rückmeldung geben und reflektieren"@de ;
+  skos:prefLabel "Giving feedback and reflecting"@en ;
+  skos:notation "s5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sprechen> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse> a skos:Concept ;
+  skos:prefLabel "Text- und Medienanalyse (Leitfrage – Erschließen – Analysieren – Deuten – Sichern)"@de ;
+  skos:prefLabel "Text and media analysis (guiding question – exploring – analyzing – interpreting – consolidating)"@en ;
+  skos:notation "text-medienanalyse" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/tma1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tma2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tma3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tma4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tma5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tma1> a skos:Concept ;
+  skos:prefLabel "Kontext und Leitfrage klären"@de ;
+  skos:prefLabel "Clarifying context and guiding question"@en ;
+  skos:notation "tma1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tma2> a skos:Concept ;
+  skos:prefLabel "Erstes Erschließen"@de ;
+  skos:prefLabel "Initial exploration"@en ;
+  skos:notation "tma2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tma3> a skos:Concept ;
+  skos:prefLabel "Analysieren nach Kriterien"@de ;
+  skos:prefLabel "Analyzing according to criteria"@en ;
+  skos:notation "tma3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tma4> a skos:Concept ;
+  skos:prefLabel "Deuten und Urteil begründen"@de ;
+  skos:prefLabel "Interpreting and justifying a judgment"@en ;
+  skos:notation "tma4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tma5> a skos:Concept ;
+  skos:prefLabel "Ergebnisse sichern und reflektieren"@de ;
+  skos:prefLabel "Consolidating and reflecting on results"@en ;
+  skos:notation "tma5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/text-medienanalyse> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnostizieren-foerdern> a skos:Concept ;
+  skos:prefLabel "Diagnostizieren und fördern (Lernstand – Auswerten – Fördern – erneut prüfen)"@de ;
+  skos:prefLabel "Diagnosing and supporting (learning level – evaluating – supporting – rechecking)"@en ;
+  skos:notation "diagnostizieren-foerdern" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/dif1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dif2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dif3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dif4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dif1> a skos:Concept ;
+  skos:prefLabel "Lernstand erheben"@de ;
+  skos:prefLabel "Assessing the learning level"@en ;
+  skos:notation "dif1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnostizieren-foerdern> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dif2> a skos:Concept ;
+  skos:prefLabel "Fehler und Bedarf auswerten"@de ;
+  skos:prefLabel "Analyzing errors and needs"@en ;
+  skos:notation "dif2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnostizieren-foerdern> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/fehlvorstellungen-sichtbar> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dif3> a skos:Concept ;
+  skos:prefLabel "Gezielt unterstützen und üben"@de ;
+  skos:prefLabel "Targeted support and practice"@en ;
+  skos:notation "dif3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnostizieren-foerdern> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dif4> a skos:Concept ;
+  skos:prefLabel "Lernfortschritt erneut prüfen"@de ;
+  skos:prefLabel "Rechecking learning progress"@en ;
+  skos:notation "dif4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnostizieren-foerdern> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/spielbasiert> a skos:Concept ;
+  skos:prefLabel "Spielbasiert lernen (Spiel rahmen – Spielen – Erlebtes versprachlichen)"@de ;
+  skos:prefLabel "Game-based learning (framing the game – playing – verbalizing the experience)"@en ;
+  skos:notation "spielbasiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/spi1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/spi2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/spi3> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/spi1> a skos:Concept ;
+  skos:prefLabel "Spiel rahmen und Regeln klären"@de ;
+  skos:prefLabel "Framing the game and clarifying the rules"@en ;
+  skos:notation "spi1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/spielbasiert> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/spi2> a skos:Concept ;
+  skos:prefLabel "Spielen und handelnd üben"@de ;
+  skos:prefLabel "Playing and practicing through action"@en ;
+  skos:notation "spi2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/spielbasiert> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/spi3> a skos:Concept ;
+  skos:prefLabel "Erlebtes versprachlichen und sichern"@de ;
+  skos:prefLabel "Verbalizing and consolidating the experience"@en ;
+  skos:notation "spi3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/spielbasiert> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus> a skos:Concept ;
+  skos:prefLabel "Entwerfen, bauen, testen, verbessern (Designzyklus)"@de ;
+  skos:prefLabel "Design, build, test, improve (design cycle)"@en ;
+  skos:notation "design-zyklus" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/des1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/des2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/des3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/des4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/des5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/des1> a skos:Concept ;
+  skos:prefLabel "Aufgabe und Kriterien klären"@de ;
+  skos:prefLabel "Clarifying the task and criteria"@en ;
+  skos:notation "des1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/des2> a skos:Concept ;
+  skos:prefLabel "Entwerfen"@de ;
+  skos:prefLabel "Designing"@en ;
+  skos:notation "des2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/des3> a skos:Concept ;
+  skos:prefLabel "Bauen und Prototyp erstellen"@de ;
+  skos:prefLabel "Building and creating a prototype"@en ;
+  skos:notation "des3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/des4> a skos:Concept ;
+  skos:prefLabel "Gegen Kriterien testen"@de ;
+  skos:prefLabel "Testing against criteria"@en ;
+  skos:notation "des4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/des5> a skos:Concept ;
+  skos:prefLabel "Verbessern und begründen"@de ;
+  skos:prefLabel "Improving and justifying"@en ;
+  skos:notation "des5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/design-zyklus> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/erfahrung> a skos:Concept ;
+  skos:prefLabel "Erfahrung reflektieren (Impuls – Erfahrungen äußern – austauschen – einordnen)"@de ;
+  skos:prefLabel "Reflecting on experience (prompt – expressing experiences – exchanging – contextualizing)"@en ;
+  skos:notation "erfahrung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/er1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/er2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/er3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/er4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/er1> a skos:Concept ;
+  skos:prefLabel "Impuls aufnehmen und an eigene Erfahrungen anknüpfen"@de ;
+  skos:prefLabel "Taking up a prompt and connecting it to one's own experiences"@en ;
+  skos:notation "er1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erfahrung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/er2> a skos:Concept ;
+  skos:prefLabel "Eigene Erfahrungen und Sichtweisen äußern und austauschen"@de ;
+  skos:prefLabel "Expressing and exchanging one's own experiences and perspectives"@en ;
+  skos:notation "er2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erfahrung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/er3> a skos:Concept ;
+  skos:prefLabel "Einordnen, Perspektiven vergleichen und deuten"@de ;
+  skos:prefLabel "Contextualizing, comparing perspectives and interpreting"@en ;
+  skos:notation "er3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erfahrung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/er4> a skos:Concept ;
+  skos:prefLabel "Konsequenzen für das eigene Handeln ableiten"@de ;
+  skos:prefLabel "Deriving consequences for one's own actions"@en ;
+  skos:notation "er4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erfahrung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/simulation> a skos:Concept ;
+  skos:prefLabel "Simulieren (Szenario einführen – Rollen einarbeiten – Spielen – Auswerten)"@de ;
+  skos:prefLabel "Simulating (introducing the scenario – familiarizing with roles – playing – debriefing)"@en ;
+  skos:notation "simulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/si1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/si2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/si3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/si4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/si1> a skos:Concept ;
+  skos:prefLabel "Szenario, Rollen und Regeln einführen"@de ;
+  skos:prefLabel "Introducing the scenario, roles and rules"@en ;
+  skos:notation "si1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/simulation> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/si2> a skos:Concept ;
+  skos:prefLabel "Rollen einarbeiten und Vorgehen planen"@de ;
+  skos:prefLabel "Familiarizing with roles and planning the approach"@en ;
+  skos:notation "si2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/simulation> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/si3> a skos:Concept ;
+  skos:prefLabel "Simulation spielen"@de ;
+  skos:prefLabel "Playing the simulation"@en ;
+  skos:notation "si3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/simulation> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/si4> a skos:Concept ;
+  skos:prefLabel "Rollen verlassen, auswerten und auf die Wirklichkeit übertragen"@de ;
+  skos:prefLabel "Stepping out of roles, debriefing and transferring to reality"@en ;
+  skos:notation "si4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/simulation> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/rezeption> a skos:Concept ;
+  skos:prefLabel "Werk oder Text erschließen (Erwartung – Begegnung – Verstehen sichern – Deuten – Anschluss)"@de ;
+  skos:prefLabel "Interpreting a work or text (expectation – encounter – consolidating understanding – interpreting – follow-up)"@en ;
+  skos:notation "rezeption" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/re1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/re2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/re3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/re4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/re1> a skos:Concept ;
+  skos:prefLabel "Erwartungen aufbauen und vorentlasten"@de ;
+  skos:prefLabel "Building expectations and pre-teaching"@en ;
+  skos:notation "re1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/rezeption> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/re2> a skos:Concept ;
+  skos:prefLabel "Werk oder Text wahrnehmen: lesen, hören, betrachten"@de ;
+  skos:prefLabel "Perceiving the work or text: reading, listening, viewing"@en ;
+  skos:notation "re2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/rezeption> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/re3> a skos:Concept ;
+  skos:prefLabel "Verstehen sichern und deuten"@de ;
+  skos:prefLabel "Consolidating understanding and interpreting"@en ;
+  skos:notation "re3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/rezeption> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/re4> a skos:Concept ;
+  skos:prefLabel "Persönlichen Bezug herstellen und anschließen"@de ;
+  skos:prefLabel "Establishing a personal connection and following up"@en ;
+  skos:notation "re4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/rezeption> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/aufgabenbasiert> a skos:Concept ;
+  skos:prefLabel "Aufgabenbasiertes Sprachenlernen (Vorbereitung – Aufgabe – Planung und Bericht – Sprachfokus)"@de ;
+  skos:prefLabel "Task-based language learning (pre-task – task – planning and report – language focus)"@en ;
+  skos:notation "aufgabenbasiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/tb1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tb2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tb3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/tb4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tb1> a skos:Concept ;
+  skos:prefLabel "Thema und Aufgabe einführen, Redemittel aktivieren"@de ;
+  skos:prefLabel "Introducing the topic and task, activating useful phrases"@en ;
+  skos:notation "tb1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/aufgabenbasiert> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tb2> a skos:Concept ;
+  skos:prefLabel "Aufgabe in Paaren oder Gruppen lösen"@de ;
+  skos:prefLabel "Completing the task in pairs or groups"@en ;
+  skos:notation "tb2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/aufgabenbasiert> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tb3> a skos:Concept ;
+  skos:prefLabel "Bericht planen und vorstellen"@de ;
+  skos:prefLabel "Planning and presenting the report"@en ;
+  skos:notation "tb3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/aufgabenbasiert> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/tb4> a skos:Concept ;
+  skos:prefLabel "Sprachfokus: Formen bewusst machen und üben"@de ;
+  skos:prefLabel "Language focus: raising awareness of forms and practicing them"@en ;
+  skos:notation "tb4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/aufgabenbasiert> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/quellenarbeit> a skos:Concept ;
+  skos:prefLabel "Quellenarbeit (Fragestellung – Erschließen – Kontext und Vergleich – Deutung und Urteil)"@de ;
+  skos:prefLabel "Working with sources (question – exploring – context and comparison – interpretation and judgment)"@en ;
+  skos:notation "quellenarbeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/qa1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/qa2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/qa3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/qa4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/qa1> a skos:Concept ;
+  skos:prefLabel "Fragestellung klären und Quelle einordnen"@de ;
+  skos:prefLabel "Clarifying the question and contextualizing the source"@en ;
+  skos:notation "qa1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/quellenarbeit> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/qa2> a skos:Concept ;
+  skos:prefLabel "Quelle beschreiben und erschließen"@de ;
+  skos:prefLabel "Describing and exploring the source"@en ;
+  skos:notation "qa2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/quellenarbeit> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/qa3> a skos:Concept ;
+  skos:prefLabel "Analysieren, in den Kontext stellen und mit anderen Quellen vergleichen"@de ;
+  skos:prefLabel "Analyzing, contextualizing and comparing with other sources"@en ;
+  skos:notation "qa3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/quellenarbeit> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/qa4> a skos:Concept ;
+  skos:prefLabel "Deuten und Sach- oder Werturteil begründen"@de ;
+  skos:prefLabel "Interpreting and justifying a factual or value judgment"@en ;
+  skos:notation "qa4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/quellenarbeit> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/peer-review-feedback> a skos:Concept ;
+  skos:prefLabel "Peer-Review und Überarbeitung (Kriterien – Sichten – Rückmelden – Revisionsplan)"@de ;
+  skos:prefLabel "Peer review and revision (criteria – reviewing – giving feedback – revision plan)"@en ;
+  skos:notation "peer-review-feedback" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr1x>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr2x>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr3x>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pr4x> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr1x> a skos:Concept ;
+  skos:prefLabel "Begutachtungskriterien klären"@de ;
+  skos:prefLabel "Clarifying review criteria"@en ;
+  skos:notation "pr1x" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/peer-review-feedback> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr2x> a skos:Concept ;
+  skos:prefLabel "Fremde Entwürfe sichten"@de ;
+  skos:prefLabel "Reviewing others' drafts"@en ;
+  skos:notation "pr2x" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/peer-review-feedback> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr3x> a skos:Concept ;
+  skos:prefLabel "Kriteriengeleitet rückmelden"@de ;
+  skos:prefLabel "Giving criteria-based feedback"@en ;
+  skos:notation "pr3x" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/peer-review-feedback> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pr4x> a skos:Concept ;
+  skos:prefLabel "Überarbeiten und Revision planen"@de ;
+  skos:prefLabel "Revising and planning the revision"@en ;
+  skos:notation "pr4x" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/peer-review-feedback> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pruefungsvorbereitung> a skos:Concept ;
+  skos:prefLabel "Prüfungsvorbereitung (Erwartungen klären – Lernstand – Lücken schließen – Probeabruf)"@de ;
+  skos:prefLabel "Exam preparation (clarifying expectations – learning level – closing gaps – practice retrieval)"@en ;
+  skos:notation "pruefungsvorbereitung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/pv1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pv2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pv3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/pv4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pv1> a skos:Concept ;
+  skos:prefLabel "Prüfungserwartungen klären"@de ;
+  skos:prefLabel "Clarifying exam expectations"@en ;
+  skos:notation "pv1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pruefungsvorbereitung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pv2> a skos:Concept ;
+  skos:prefLabel "Lernstand diagnostizieren"@de ;
+  skos:prefLabel "Diagnosing the learning level"@en ;
+  skos:notation "pv2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pruefungsvorbereitung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pv3> a skos:Concept ;
+  skos:prefLabel "Lücken gezielt schließen"@de ;
+  skos:prefLabel "Closing gaps in a targeted way"@en ;
+  skos:notation "pv3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pruefungsvorbereitung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/pv4> a skos:Concept ;
+  skos:prefLabel "Probeabruf und Sicherheit"@de ;
+  skos:prefLabel "Practice retrieval and confidence"@en ;
+  skos:notation "pv4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/pruefungsvorbereitung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/flipped-qa> a skos:Concept ;
+  skos:prefLabel "Flipped Classroom: Präsenzphase (Fragen erheben – klären – anwenden – sichern)"@de ;
+  skos:prefLabel "Flipped classroom: in-class phase (collecting questions – clarifying – applying – consolidating)"@en ;
+  skos:notation "flipped-qa" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/fq1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/fq2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/fq3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/fq4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/fq1> a skos:Concept ;
+  skos:prefLabel "Verständnisfragen aus dem Input erheben"@de ;
+  skos:prefLabel "Collecting comprehension questions from the input"@en ;
+  skos:notation "fq1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/flipped-qa> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/fq2> a skos:Concept ;
+  skos:prefLabel "Gezielt klären"@de ;
+  skos:prefLabel "Targeted clarification"@en ;
+  skos:notation "fq2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/flipped-qa> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/fq3> a skos:Concept ;
+  skos:prefLabel "Anwenden und vertiefen"@de ;
+  skos:prefLabel "Applying and deepening"@en ;
+  skos:notation "fq3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/flipped-qa> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/fq4> a skos:Concept ;
+  skos:prefLabel "Sichern und Ausblick"@de ;
+  skos:prefLabel "Consolidation and outlook"@en ;
+  skos:notation "fq4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/flipped-qa> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sel-regulation> a skos:Concept ;
+  skos:prefLabel "Sozial-emotionales Training (Wahrnehmen – Strategie modellieren – üben – vereinbaren)"@de ;
+  skos:prefLabel "Social-emotional training (perceiving – modeling a strategy – practicing – agreeing)"@en ;
+  skos:notation "sel-regulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sel1> a skos:Concept ;
+  skos:prefLabel "Gefühle und Auslöser wahrnehmen"@de ;
+  skos:prefLabel "Perceiving feelings and triggers"@en ;
+  skos:notation "sel1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel-regulation> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sel2> a skos:Concept ;
+  skos:prefLabel "Strategie modellieren"@de ;
+  skos:prefLabel "Modeling a strategy"@en ;
+  skos:notation "sel2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel-regulation> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sel3> a skos:Concept ;
+  skos:prefLabel "Geschützt üben"@de ;
+  skos:prefLabel "Practicing in a safe setting"@en ;
+  skos:notation "sel3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel-regulation> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sel4> a skos:Concept ;
+  skos:prefLabel "Kurz reflektieren und vereinbaren"@de ;
+  skos:prefLabel "Brief reflection and agreement"@en ;
+  skos:notation "sel4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sel-regulation> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/erkundung> a skos:Concept ;
+  skos:prefLabel "Erkundung vor Ort (Vorbereiten – Erkunden – Auswerten – Reflektieren)"@de ;
+  skos:prefLabel "On-site exploration (preparing – exploring – evaluating – reflecting)"@en ;
+  skos:notation "erkundung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/ek1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ek2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ek3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ek4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ek1> a skos:Concept ;
+  skos:prefLabel "Erkundung vorbereiten: Fragen und Aufträge"@de ;
+  skos:prefLabel "Preparing the exploration: questions and assignments"@en ;
+  skos:notation "ek1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erkundung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ek2> a skos:Concept ;
+  skos:prefLabel "Vor Ort erkunden und festhalten"@de ;
+  skos:prefLabel "Exploring and recording on site"@en ;
+  skos:notation "ek2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erkundung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ek3> a skos:Concept ;
+  skos:prefLabel "Befunde auswerten und ordnen"@de ;
+  skos:prefLabel "Analyzing and organizing findings"@en ;
+  skos:notation "ek3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erkundung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ek4> a skos:Concept ;
+  skos:prefLabel "Erkundung reflektieren"@de ;
+  skos:prefLabel "Reflecting on the exploration"@en ;
+  skos:notation "ek4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/erkundung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/recherche> a skos:Concept ;
+  skos:prefLabel "Recherchieren (Frage – Suchen – Prüfen – Ordnen – Darstellen)"@de ;
+  skos:prefLabel "Researching (question – searching – checking – organizing – presenting)"@en ;
+  skos:notation "recherche" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/rc1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/rc2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/rc3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/rc4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/rc1> a skos:Concept ;
+  skos:prefLabel "Frage klären und Suchplan aufstellen"@de ;
+  skos:prefLabel "Clarifying the question and drawing up a search plan"@en ;
+  skos:notation "rc1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/recherche> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/rc2> a skos:Concept ;
+  skos:prefLabel "Informationen suchen"@de ;
+  skos:prefLabel "Searching for information"@en ;
+  skos:notation "rc2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/recherche> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/rc3> a skos:Concept ;
+  skos:prefLabel "Quellen prüfen und auswählen"@de ;
+  skos:prefLabel "Checking and selecting sources"@en ;
+  skos:notation "rc3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/recherche> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/konzept-gesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/rc4> a skos:Concept ;
+  skos:prefLabel "Ordnen und darstellen"@de ;
+  skos:prefLabel "Organizing and presenting"@en ;
+  skos:notation "rc4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/recherche> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/auftakt> a skos:Concept ;
+  skos:prefLabel "Auftakt einer Einheit (Ankommen – Erwartungen – Überblick – Vorhaben planen)"@de ;
+  skos:prefLabel "Unit kick-off (arriving – expectations – overview – planning the project)"@en ;
+  skos:notation "auftakt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/au1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/au2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/au3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/au4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/au1> a skos:Concept ;
+  skos:prefLabel "Ankommen und Vorwissen zeigen"@de ;
+  skos:prefLabel "Arriving and showing prior knowledge"@en ;
+  skos:notation "au1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/auftakt> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/au2> a skos:Concept ;
+  skos:prefLabel "Erwartungen und Fragen sammeln"@de ;
+  skos:prefLabel "Collecting expectations and questions"@en ;
+  skos:notation "au2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/auftakt> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/fehlvorstellungen-sichtbar> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/au3> a skos:Concept ;
+  skos:prefLabel "Überblick über das Vorhaben"@de ;
+  skos:prefLabel "Overview of the project"@en ;
+  skos:notation "au3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/auftakt> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/au4> a skos:Concept ;
+  skos:prefLabel "Vorhaben und Ziele vereinbaren"@de ;
+  skos:prefLabel "Agreeing on the project and goals"@en ;
+  skos:notation "au4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/auftakt> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/entscheiden> a skos:Concept ;
+  skos:prefLabel "Gemeinsam entscheiden (Anliegen – Kriterien – Aushandeln – Beschluss festhalten)"@de ;
+  skos:prefLabel "Deciding together (concerns – criteria – negotiating – recording the decision)"@en ;
+  skos:notation "entscheiden" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/ge1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ge2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ge3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ge4> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ge1> a skos:Concept ;
+  skos:prefLabel "Anliegen und Optionen sammeln"@de ;
+  skos:prefLabel "Collecting concerns and options"@en ;
+  skos:notation "ge1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/entscheiden> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/problem-erschlossen> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ge2> a skos:Concept ;
+  skos:prefLabel "Kriterien vereinbaren und Optionen prüfen"@de ;
+  skos:prefLabel "Agreeing on criteria and examining options"@en ;
+  skos:notation "ge2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/entscheiden> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ge3> a skos:Concept ;
+  skos:prefLabel "Aushandeln und beschließen"@de ;
+  skos:prefLabel "Negotiating and deciding"@en ;
+  skos:notation "ge3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/entscheiden> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ge4> a skos:Concept ;
+  skos:prefLabel "Beschluss festhalten und Umsetzung vereinbaren"@de ;
+  skos:prefLabel "Recording the decision and agreeing on implementation"@en ;
+  skos:notation "ge4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/entscheiden> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernen-reflektiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> a skos:Concept ;
+  skos:prefLabel "Anwenden, sichern und auf einen neuen Fall übertragen"@de ;
+  skos:prefLabel "Applying, consolidating and transferring to a new case"@en ;
+  skos:notation "anwendung-sicherung-transfer" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/ast1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ast2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ast3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ast4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ast5>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ast6> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ast1> a skos:Concept ;
+  skos:prefLabel "Anlass und Vorwissen klären"@de ;
+  skos:prefLabel "Clarifying the occasion and prior knowledge"@en ;
+  skos:notation "ast1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ast2> a skos:Concept ;
+  skos:prefLabel "Grundlage oder Verfahren einführen"@de ;
+  skos:prefLabel "Introducing the basics or procedure"@en ;
+  skos:notation "ast2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ast3> a skos:Concept ;
+  skos:prefLabel "An einer ersten Aufgabe anwenden"@de ;
+  skos:prefLabel "Applying to a first task"@en ;
+  skos:notation "ast3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ast4> a skos:Concept ;
+  skos:prefLabel "Lösungswege abgleichen und Regel sichern"@de ;
+  skos:prefLabel "Reconciling solution paths and consolidating the rule"@en ;
+  skos:notation "ast4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ast5> a skos:Concept ;
+  skos:prefLabel "Auf einen veränderten Fall übertragen"@de ;
+  skos:prefLabel "Transferring to a changed case"@en ;
+  skos:notation "ast5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/transfer-gezeigt> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ast6> a skos:Concept ;
+  skos:prefLabel "Verständnis individuell nachweisen"@de ;
+  skos:prefLabel "Demonstrating understanding individually"@en ;
+  skos:notation "ast6" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/anwendung-sicherung-transfer> ;
+  fmt:position 6 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung> a skos:Concept ;
+  skos:prefLabel "Anwenden, gemeinsam sichern und einzeln prüfen"@de ;
+  skos:prefLabel "Applying, consolidating together and checking individually"@en ;
+  skos:notation "abgleich-einzelpruefung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr1> a skos:Concept ;
+  skos:prefLabel "Anlass und Vorwissen klären"@de ;
+  skos:prefLabel "Clarifying the occasion and prior knowledge"@en ;
+  skos:notation "aepr1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr2> a skos:Concept ;
+  skos:prefLabel "Beispiel erschließen und Vorgehen erklären"@de ;
+  skos:prefLabel "Exploring an example and explaining the procedure"@en ;
+  skos:notation "aepr2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr3> a skos:Concept ;
+  skos:prefLabel "Aufgabe eigenständig bearbeiten"@de ;
+  skos:prefLabel "Working on the task independently"@en ;
+  skos:notation "aepr3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr4> a skos:Concept ;
+  skos:prefLabel "Lösungswege vergleichen und Regel sichern"@de ;
+  skos:prefLabel "Comparing solution paths and consolidating the rule"@en ;
+  skos:notation "aepr4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/aepr5> a skos:Concept ;
+  skos:prefLabel "Lernstand einzeln prüfen"@de ;
+  skos:prefLabel "Checking the learning level individually"@en ;
+  skos:notation "aepr5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/abgleich-einzelpruefung> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> a skos:Concept ;
+  skos:prefLabel "Nach gemeinsamer Sicherung prüfen und gezielt nachbessern"@de ;
+  skos:prefLabel "Checking after joint consolidation and making targeted improvements"@en ;
+  skos:notation "diagnose-nachsteuerung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst5>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst6> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst1> a skos:Concept ;
+  skos:prefLabel "Anlass und Vorwissen klären"@de ;
+  skos:prefLabel "Clarifying the occasion and prior knowledge"@en ;
+  skos:notation "dnst1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst2> a skos:Concept ;
+  skos:prefLabel "Beispiel erschließen und Vorgehen erklären"@de ;
+  skos:prefLabel "Exploring an example and explaining the procedure"@en ;
+  skos:notation "dnst2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst3> a skos:Concept ;
+  skos:prefLabel "Aufgabe eigenständig bearbeiten"@de ;
+  skos:prefLabel "Working on the task independently"@en ;
+  skos:notation "dnst3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst4> a skos:Concept ;
+  skos:prefLabel "Lösungswege vergleichen und Regel sichern"@de ;
+  skos:prefLabel "Comparing solution paths and consolidating the rule"@en ;
+  skos:notation "dnst4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst5> a skos:Concept ;
+  skos:prefLabel "Lernstand einzeln prüfen"@de ;
+  skos:prefLabel "Checking the learning level individually"@en ;
+  skos:notation "dnst5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/dnst6> a skos:Concept ;
+  skos:prefLabel "Befund aufgreifen und Lösung verbessern"@de ;
+  skos:prefLabel "Taking up the findings and improving the solution"@en ;
+  skos:notation "dnst6" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/diagnose-nachsteuerung> ;
+  fmt:position 6 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung> a skos:Concept ;
+  skos:prefLabel "Erarbeiten, gemeinsam sichern, anwenden und einzeln prüfen"@de ;
+  skos:prefLabel "Working out, consolidating together, applying and checking individually"@en ;
+  skos:notation "sicherung-vor-anwendung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/sva1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sva2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sva3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sva4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/sva5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sva1> a skos:Concept ;
+  skos:prefLabel "Ausgangsfrage und Vorwissen klären"@de ;
+  skos:prefLabel "Clarifying the initial question and prior knowledge"@en ;
+  skos:notation "sva1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sva2> a skos:Concept ;
+  skos:prefLabel "Eine Regel an Beispielen erarbeiten"@de ;
+  skos:prefLabel "Working out a rule from examples"@en ;
+  skos:notation "sva2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sva3> a skos:Concept ;
+  skos:prefLabel "Die Regel gemeinsam prüfen und festhalten"@de ;
+  skos:prefLabel "Checking and recording the rule together"@en ;
+  skos:notation "sva3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/wissen-konsolidiert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sva4> a skos:Concept ;
+  skos:prefLabel "Die gesicherte Regel selbstständig anwenden"@de ;
+  skos:prefLabel "Applying the consolidated rule independently"@en ;
+  skos:notation "sva4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/loesungsversuche> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/sva5> a skos:Concept ;
+  skos:prefLabel "Verständnis individuell nachweisen"@de ;
+  skos:prefLabel "Demonstrating understanding individually"@en ;
+  skos:notation "sva5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/sicherung-vor-anwendung> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/lernstand-diagnostiziert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> a skos:Concept ;
+  skos:prefLabel "Angebot für Kinder unter drei (Ankommen – Zeigen – Erkunden – Wiederholen – Ausklingen)"@de ;
+  skos:prefLabel "Activity for children under three (arriving – showing – exploring – repeating – winding down)"@en ;
+  skos:notation "angebot-unter-drei" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd1>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd2>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd3>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd4>, <https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd5> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd1> a skos:Concept ;
+  skos:prefLabel "Ankommen und gemeinsam beginnen"@de ;
+  skos:prefLabel "Arriving and beginning together"@en ;
+  skos:notation "ukd1" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> ;
+  fmt:position 1 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd2> a skos:Concept ;
+  skos:prefLabel "Gegenstand oder Handlung zeigen und Neugier wecken"@de ;
+  skos:prefLabel "Showing an object or action and sparking curiosity"@en ;
+  skos:notation "ukd2" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> ;
+  fmt:position 2 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd3> a skos:Concept ;
+  skos:prefLabel "Frei erkunden und mitmachen, Zuschauen ist erlaubt"@de ;
+  skos:prefLabel "Exploring freely and joining in, watching is allowed"@en ;
+  skos:notation "ukd3" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> ;
+  fmt:position 3 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd4> a skos:Concept ;
+  skos:prefLabel "In einem weiteren Zugang wiederholen"@de ;
+  skos:prefLabel "Repeating via another mode of access"@en ;
+  skos:notation "ukd4" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> ;
+  fmt:position 4 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/erstwissen-ungesichert> .
+
+<https://w3id.org/szenariobaukasten/vocab/funktionskette/ukd5> a skos:Concept ;
+  skos:prefLabel "Ruhig ausklingen, aufräumen und verabschieden"@de ;
+  skos:prefLabel "Winding down calmly, tidying up and saying goodbye"@en ;
+  skos:notation "ukd5" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/funktionskette/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/funktionskette/angebot-unter-drei> ;
+  fmt:position 5 ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> ;
+  fmt:lernfunktion <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> ;
+  fmt:zielzustand <https://w3id.org/szenariobaukasten/vocab/lernzustand/vorwissen-aktiviert> .
+

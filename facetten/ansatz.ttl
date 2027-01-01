@@ -1,0 +1,126 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/> a skos:ConceptScheme ;
+  dct:title "Didaktischer Ansatz / Bereich"@de ;
+  dct:title "Didactic approach / area"@en ;
+  dct:description "Katalog-Einstieg nach didaktischen Traditionen und Praxisfeldern (Ebene Einordnung)."@de ;
+  dct:description "Catalog entry point by didactic traditions and fields of practice (classification level)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/ansatz/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/ansatz/instruktion>, <https://w3id.org/szenariobaukasten/vocab/ansatz/kooperativ>, <https://w3id.org/szenariobaukasten/vocab/ansatz/forschend>, <https://w3id.org/szenariobaukasten/vocab/ansatz/offen>, <https://w3id.org/szenariobaukasten/vocab/ansatz/diskurs>, <https://w3id.org/szenariobaukasten/vocab/ansatz/kreativ>, <https://w3id.org/szenariobaukasten/vocab/ansatz/visualisierung>, <https://w3id.org/szenariobaukasten/vocab/ansatz/uebung>, <https://w3id.org/szenariobaukasten/vocab/ansatz/diagnose-feedback>, <https://w3id.org/szenariobaukasten/vocab/ansatz/reflexion>, <https://w3id.org/szenariobaukasten/vocab/ansatz/spiel-simulation>, <https://w3id.org/szenariobaukasten/vocab/ansatz/digital-ki> .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/instruktion> a skos:Concept ;
+  skos:prefLabel "Instruktion & Darbietung"@de ;
+  skos:prefLabel "Instruction & presentation"@en ;
+  skos:notation "instruktion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Strukturierte Vermittlung, Modellierung und angeleitetes Üben"@de ;
+  skos:definition "Structured teaching, modeling and guided practice"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/kooperativ> a skos:Concept ;
+  skos:prefLabel "Kooperatives Lernen"@de ;
+  skos:prefLabel "Cooperative learning"@en ;
+  skos:notation "kooperativ" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Strukturierte Zusammenarbeit mit positiver Interdependenz und Verantwortlichkeit"@de ;
+  skos:definition "Structured collaboration with positive interdependence and accountability"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/forschend> a skos:Concept ;
+  skos:prefLabel "Forschendes & problemorientiertes Lernen"@de ;
+  skos:prefLabel "Inquiry-based & problem-based learning"@en ;
+  skos:notation "forschend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Erkunden, Hypothesen prüfen, Probleme und authentische Fälle lösen"@de ;
+  skos:definition "Exploring, testing hypotheses, solving problems and authentic cases"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/offen> a skos:Concept ;
+  skos:prefLabel "Offener Unterricht & Freiarbeit"@de ;
+  skos:prefLabel "Open instruction & free work"@en ;
+  skos:notation "offen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Lernendengesteuerte Arbeitsformen, Stationen, Projekte und Werkstattformate"@de ;
+  skos:definition "Learner-directed work formats, stations, projects and workshop formats"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/diskurs> a skos:Concept ;
+  skos:prefLabel "Diskurs & Debatte"@de ;
+  skos:prefLabel "Discourse & debate"@en ;
+  skos:notation "diskurs" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Gesprächs-, Argumentations- und Perspektivenwechsel-Methoden"@de ;
+  skos:definition "Discussion, argumentation and perspective-taking methods"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/kreativ> a skos:Concept ;
+  skos:prefLabel "Kreativität & Ideenfindung"@de ;
+  skos:prefLabel "Creativity & idea generation"@en ;
+  skos:notation "kreativ" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Ideengenerierung, Assoziation und divergentes Denken"@de ;
+  skos:definition "Idea generation, association and divergent thinking"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/visualisierung> a skos:Concept ;
+  skos:prefLabel "Visualisierung & Textarbeit"@de ;
+  skos:prefLabel "Visualization & text work"@en ;
+  skos:notation "visualisierung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Begriffsnetze, Strukturierung, Lesestrategien und grafische Aufbereitung"@de ;
+  skos:definition "Concept networks, structuring, reading strategies and graphic organization"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/uebung> a skos:Concept ;
+  skos:prefLabel "Übung & Abruf"@de ;
+  skos:prefLabel "Practice & retrieval"@en ;
+  skos:notation "uebung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Konsolidierung, verteiltes und verschachteltes Üben sowie Abruftraining"@de ;
+  skos:definition "Consolidation, spaced and interleaved practice, and retrieval practice"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/diagnose-feedback> a skos:Concept ;
+  skos:prefLabel "Diagnose & Feedback"@de ;
+  skos:prefLabel "Diagnosis & feedback"@en ;
+  skos:notation "diagnose-feedback" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Formatives Assessment, Lernstandsdiagnose und Rückmeldeverfahren"@de ;
+  skos:definition "Formative assessment, diagnosis of learning level and feedback procedures"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/reflexion> a skos:Concept ;
+  skos:prefLabel "Reflexion & Metakognition"@de ;
+  skos:prefLabel "Reflection & metacognition"@en ;
+  skos:notation "reflexion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Planung, Überwachung und Auswertung des eigenen Lernprozesses"@de ;
+  skos:definition "Planning, monitoring and evaluating one's own learning process"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/spiel-simulation> a skos:Concept ;
+  skos:prefLabel "Spiel, Rolle & Simulation"@de ;
+  skos:prefLabel "Game, role & simulation"@en ;
+  skos:notation "spiel-simulation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Handlungsorientierte Rollenspiele, Planspiele, Szenarien und Exkursionen"@de ;
+  skos:definition "Action-oriented role plays, simulation games, scenarios and field trips"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ansatz/digital-ki> a skos:Concept ;
+  skos:prefLabel "Digitales & KI-gestütztes Lernen"@de ;
+  skos:prefLabel "Digital & AI-supported learning"@en ;
+  skos:notation "digital-ki" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ansatz/> ;
+  skos:definition "Digital unterstützte, hybride und KI-begleitete Lernarrangements"@de ;
+  skos:definition "Digitally supported, hybrid and AI-assisted learning arrangements"@en .
+

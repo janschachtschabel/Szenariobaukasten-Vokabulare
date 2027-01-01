@@ -1,0 +1,72 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> a skos:ConceptScheme ;
+  dct:title "Stelle im Lernweg"@de ;
+  dct:title "Position in the learning path"@en ;
+  dct:description "An welcher Stelle im Lernweg passt das Element?"@de ;
+  dct:description "At which point in the learning path does the element fit?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/einfuehrung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/erarbeitung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/ueben>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/vertiefung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/transfer>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/pruefungsvorbereitung>, <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/diagnose> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/einfuehrung> a skos:Concept ;
+  skos:prefLabel "Einführung"@de ;
+  skos:prefLabel "Introduction"@en ;
+  skos:notation "einfuehrung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/einfuehrung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/erarbeitung> a skos:Concept ;
+  skos:prefLabel "Erarbeitung"@de ;
+  skos:prefLabel "Elaboration"@en ;
+  skos:notation "erarbeitung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/erarbeitung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/ueben> a skos:Concept ;
+  skos:prefLabel "Üben"@de ;
+  skos:prefLabel "Practice"@en ;
+  skos:notation "ueben" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/ueben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/vertiefung> a skos:Concept ;
+  skos:prefLabel "Vertiefung"@de ;
+  skos:prefLabel "Deepening"@en ;
+  skos:notation "vertiefung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/vertiefung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/transfer> a skos:Concept ;
+  skos:prefLabel "Transfer"@de ;
+  skos:prefLabel "Transfer"@en ;
+  skos:notation "transfer" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/transfer> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/pruefungsvorbereitung> a skos:Concept ;
+  skos:prefLabel "Prüfungsvorbereitung"@de ;
+  skos:prefLabel "Exam preparation"@en ;
+  skos:notation "pruefungsvorbereitung" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/pruefungsvorbereitung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/diagnose> a skos:Concept ;
+  skos:prefLabel "Diagnose"@de ;
+  skos:prefLabel "Diagnosis"@en ;
+  skos:notation "diagnose" ;
+  skos:exactMatch <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/diagnose> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/stundenfunktion/> .

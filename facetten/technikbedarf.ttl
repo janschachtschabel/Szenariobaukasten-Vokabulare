@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/technikbedarf/> a skos:ConceptScheme ;
+  dct:title "Technikbedarf"@de ;
+  dct:title "Technology requirements"@en ;
+  dct:description "Bedarf: Geräte, die die Methode mindestens braucht. Geordnet von wenig nach viel."@de ;
+  dct:description "Requirement: devices that the method needs at a minimum. Ordered from few to many."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/technikbedarf/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-keine>, <https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-projektion>, <https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-geteilt>, <https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-einzeln> .
+
+<https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-keine> a skos:Concept ;
+  skos:prefLabel "keine Geräte"@de ;
+  skos:prefLabel "no devices"@en ;
+  skos:notation "t-keine" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:definition "Tafel und Papier genügen"@de ;
+  skos:definition "board and paper are enough"@en ;
+  fmt:rang 0 .
+
+<https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-projektion> a skos:Concept ;
+  skos:prefLabel "Projektion"@de ;
+  skos:prefLabel "Projection"@en ;
+  skos:notation "t-projektion" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:definition "Ein Gerät der Lehrkraft mit Projektion"@de ;
+  skos:definition "One teacher device with projection"@en ;
+  fmt:rang 1 .
+
+<https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-geteilt> a skos:Concept ;
+  skos:prefLabel "Geräte je Gruppe"@de ;
+  skos:prefLabel "Devices per group"@en ;
+  skos:notation "t-geteilt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:definition "Ein Endgerät je Tandem oder Gruppe"@de ;
+  skos:definition "One device per tandem or group"@en ;
+  fmt:rang 2 .
+
+<https://w3id.org/szenariobaukasten/vocab/technikbedarf/t-einzeln> a skos:Concept ;
+  skos:prefLabel "Gerät je Person"@de ;
+  skos:prefLabel "Device per person"@en ;
+  skos:notation "t-einzeln" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/technikbedarf/> ;
+  skos:definition "Ein Endgerät für jede lernende Person"@de ;
+  skos:definition "One device for each learner"@en ;
+  fmt:rang 3 .
+

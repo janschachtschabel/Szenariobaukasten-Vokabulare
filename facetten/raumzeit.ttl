@@ -1,0 +1,146 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/> a skos:ConceptScheme ;
+  dct:title "Raum-Zeit-Modus"@de ;
+  dct:title "Space-time mode"@en ;
+  dct:description "Ort und Synchronität, unabhängig vom Medium (Facette C3). Blended und Flipped sind Kompositionen, keine Werte."@de ;
+  dct:description "Place and synchronicity, independent of the medium (facet C3). Blended and flipped are compositions, not values."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/raumzeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/raumzeit/ort>, <https://w3id.org/szenariobaukasten/vocab/raumzeit/zeit> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/ort> a skos:Concept ;
+  skos:prefLabel "Ort"@de ;
+  skos:prefLabel "Place"@en ;
+  skos:notation "ort" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/raumzeit/praesenz>, <https://w3id.org/szenariobaukasten/vocab/raumzeit/distanz> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/praesenz> a skos:Concept ;
+  skos:prefLabel "Präsenz"@de ;
+  skos:prefLabel "In person"@en ;
+  skos:notation "praesenz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/raumzeit/ort> ;
+  skos:definition "Lernende und Lehrkraft am selben Ort"@de ;
+  skos:definition "Learners and teacher in the same place"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/distanz> a skos:Concept ;
+  skos:prefLabel "Distanz"@de ;
+  skos:prefLabel "Distance"@en ;
+  skos:notation "distanz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/raumzeit/ort> ;
+  skos:definition "Räumlich getrennt, digital oder analog (auch Hausaufgabe)"@de ;
+  skos:definition "Spatially separated, digital or analog (including homework)"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/zeit> a skos:Concept ;
+  skos:prefLabel "Zeit"@de ;
+  skos:prefLabel "Time"@en ;
+  skos:notation "zeit" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/raumzeit/synchron>, <https://w3id.org/szenariobaukasten/vocab/raumzeit/asynchron> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/synchron> a skos:Concept ;
+  skos:prefLabel "synchron"@de ;
+  skos:prefLabel "synchronous"@en ;
+  skos:notation "synchron" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/raumzeit/zeit> ;
+  skos:definition "Gleichzeitig"@de ;
+  skos:definition "At the same time"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/asynchron> a skos:Concept ;
+  skos:prefLabel "asynchron"@de ;
+  skos:prefLabel "asynchronous"@en ;
+  skos:notation "asynchron" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit/> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/raumzeit/zeit> ;
+  skos:definition "Zeitversetzt, selbst getaktet"@de ;
+  skos:definition "Time-shifted, self-paced"@en .
+
+
+# Teilvokabular raumzeit__ort
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit__ort/> a skos:ConceptScheme ;
+  dct:title "Raum-Zeit-Modus – Ort"@de ;
+  dct:title "Space-time mode – Place"@en ;
+  dct:description "Vokabular „Raum-Zeit-Modus – Ort“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Space-time mode – Place” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/raumzeit/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/raumzeit/praesenz>, <https://w3id.org/szenariobaukasten/vocab/raumzeit/distanz> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/praesenz> a skos:Concept ;
+  skos:prefLabel "Präsenz"@de ;
+  skos:prefLabel "In person"@en ;
+  skos:notation "praesenz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit__ort/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumzeit__ort/> ;
+  skos:definition "Lernende und Lehrkraft am selben Ort"@de ;
+  skos:definition "Learners and teacher in the same place"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/distanz> a skos:Concept ;
+  skos:prefLabel "Distanz"@de ;
+  skos:prefLabel "Distance"@en ;
+  skos:notation "distanz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit__ort/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumzeit__ort/> ;
+  skos:definition "Räumlich getrennt, digital oder analog (auch Hausaufgabe)"@de ;
+  skos:definition "Spatially separated, digital or analog (including homework)"@en .
+
+
+# Teilvokabular raumzeit__zeit
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit__zeit/> a skos:ConceptScheme ;
+  dct:title "Raum-Zeit-Modus – Zeit"@de ;
+  dct:title "Space-time mode – Time"@en ;
+  dct:description "Vokabular „Raum-Zeit-Modus – Zeit“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Space-time mode – Time” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/raumzeit/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/raumzeit/synchron>, <https://w3id.org/szenariobaukasten/vocab/raumzeit/asynchron> .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/synchron> a skos:Concept ;
+  skos:prefLabel "synchron"@de ;
+  skos:prefLabel "synchronous"@en ;
+  skos:notation "synchron" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit__zeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumzeit__zeit/> ;
+  skos:definition "Gleichzeitig"@de ;
+  skos:definition "At the same time"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/raumzeit/asynchron> a skos:Concept ;
+  skos:prefLabel "asynchron"@de ;
+  skos:prefLabel "asynchronous"@en ;
+  skos:notation "asynchron" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/raumzeit__zeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/raumzeit__zeit/> ;
+  skos:definition "Zeitversetzt, selbst getaktet"@de ;
+  skos:definition "Time-shifted, self-paced"@en .
+

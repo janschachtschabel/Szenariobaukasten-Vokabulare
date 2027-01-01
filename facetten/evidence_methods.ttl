@@ -1,0 +1,62 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/evidence_methods/> a skos:ConceptScheme ;
+  dct:title "Art einer geplanten Erhebung"@de ;
+  dct:title "Type of planned evidence collection"@en ;
+  dct:description "Vokabular „Art einer geplanten Erhebung“ der Facettierten Methodentaxonomie."@de ;
+  dct:description "Vocabulary “Type of planned evidence collection” of the Faceted Method Taxonomy."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/evidence_methods/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.work_sample>, <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.performance>, <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.response>, <https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.self_report> .
+
+<https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.work_sample> a skos:Concept ;
+  skos:prefLabel "Arbeitsprodukt erheben"@de ;
+  skos:prefLabel "Collect work product"@en ;
+  skos:notation "evidence.work_sample" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:definition "Ein bezeichnetes Produkt oder ein Ausschnitt wird als möglicher Beleg erhoben."@de ;
+  skos:definition "A specified product or excerpt is collected as possible evidence."@en ;
+  skos:altLabel "Produktnachweis"@de ;
+  skos:altLabel "product evidence"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.performance> a skos:Concept ;
+  skos:prefLabel "Ausführung beobachten"@de ;
+  skos:prefLabel "Observe performance"@en ;
+  skos:notation "evidence.performance" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:definition "Eine bezeichnete Tätigkeit wird unter benannten Bedingungen beobachtet."@de ;
+  skos:definition "A specified activity is observed under named conditions."@en ;
+  skos:altLabel "praktischer Nachweis"@de ;
+  skos:altLabel "practical evidence"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.response> a skos:Concept ;
+  skos:prefLabel "Antwort erheben"@de ;
+  skos:prefLabel "Collect response"@en ;
+  skos:notation "evidence.response" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:definition "Eine Antwort auf eine bezeichnete Aufgabe oder Frage wird erhoben."@de ;
+  skos:definition "A response to a specified task or question is collected."@en ;
+  skos:altLabel "Abfrage"@de ;
+  skos:altLabel "query"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/evidence_methods/evidence.self_report> a skos:Concept ;
+  skos:prefLabel "Selbstauskunft erheben"@de ;
+  skos:prefLabel "Collect self-report"@en ;
+  skos:notation "evidence.self_report" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidence_methods/> ;
+  skos:definition "Eine Person berichtet ihre eigene Einschätzung, Erfahrung oder ihr Vorgehen."@de ;
+  skos:definition "A person reports their own assessment, experience or approach."@en ;
+  skos:altLabel "Selbsteinschätzung"@de ;
+  skos:altLabel "self-assessment"@en .
+

@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/input/> a skos:ConceptScheme ;
+  dct:title "Neuer Input"@de ;
+  dct:title "New input"@en ;
+  dct:description "Wie viel neuen Input gibt das Element?"@de ;
+  dct:description "How much new input does the element provide?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/input/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/input/keiner>, <https://w3id.org/szenariobaukasten/vocab/merkmal/input/kurz>, <https://w3id.org/szenariobaukasten/vocab/merkmal/input/ausfuehrlich> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/input/keiner> a skos:Concept ;
+  skos:prefLabel "Bekanntes wird genutzt"@de ;
+  skos:prefLabel "known content is used"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/input/kurz> a skos:Concept ;
+  skos:prefLabel "ein kurzer Impuls oder eine kurze Erklärung"@de ;
+  skos:prefLabel "a short prompt or a short explanation"@en ;
+  skos:notation "kurz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/input/ausfuehrlich> a skos:Concept ;
+  skos:prefLabel "ein großer Teil der Zeit"@de ;
+  skos:prefLabel "a large part of the time"@en ;
+  skos:notation "ausfuehrlich" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/input/> .

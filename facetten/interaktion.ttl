@@ -1,0 +1,61 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/> a skos:ConceptScheme ;
+  dct:title "Interaktionsstruktur"@de ;
+  dct:title "Interaction structure"@en ;
+  dct:description "Wer mit wem, wie strukturiert (Facette C1)."@de ;
+  dct:description "Who with whom, how structured (facet C1)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/interaktion/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/interaktion/einzel>, <https://w3id.org/szenariobaukasten/vocab/interaktion/partner>, <https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-unstrukturiert>, <https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-kooperativ>, <https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lehrergeleitet>, <https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lernendengeleitet> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/einzel> a skos:Concept ;
+  skos:prefLabel "Einzel"@de ;
+  skos:prefLabel "Individual"@en ;
+  skos:notation "einzel" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/partner> a skos:Concept ;
+  skos:prefLabel "Partner"@de ;
+  skos:prefLabel "Pair"@en ;
+  skos:notation "partner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-unstrukturiert> a skos:Concept ;
+  skos:prefLabel "Kleingruppe unstrukturiert"@de ;
+  skos:prefLabel "Small group, unstructured"@en ;
+  skos:notation "kleingruppe-unstrukturiert" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/kleingruppe-kooperativ> a skos:Concept ;
+  skos:prefLabel "Kleingruppe kooperativ strukturiert"@de ;
+  skos:prefLabel "Small group, cooperatively structured"@en ;
+  skos:notation "kleingruppe-kooperativ" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/18> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lehrergeleitet> a skos:Concept ;
+  skos:prefLabel "Plenum lehrergeleitet"@de ;
+  skos:prefLabel "Whole class, teacher-led"@en ;
+  skos:notation "plenum-lehrergeleitet" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
+
+<https://w3id.org/szenariobaukasten/vocab/interaktion/plenum-lernendengeleitet> a skos:Concept ;
+  skos:prefLabel "Plenum lernendengeleitet"@de ;
+  skos:prefLabel "Whole class, learner-led"@en ;
+  skos:notation "plenum-lernendengeleitet" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/interaktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/interaktion/> .
+

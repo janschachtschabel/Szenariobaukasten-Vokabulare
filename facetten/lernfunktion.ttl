@@ -1,0 +1,140 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/> a skos:ConceptScheme ;
+  dct:title "Lernfunktion"@de ;
+  dct:title "Learning function"@en ;
+  dct:description "Primär adressierte Funktion im Lernprozess (Facette A1). Zielarten wie Einstellungen oder Motorik stehen in D1."@de ;
+  dct:description "Primary function addressed in the learning process (facet A1). Goal types such as attitudes or motor skills are in D1."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/lernfunktion/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition>, <https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/orientierung> a skos:Concept ;
+  skos:prefLabel "Orientierung & Motivierung"@de ;
+  skos:prefLabel "Orientation & motivation"@en ;
+  skos:notation "orientierung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Ziel klären, Vorwissen aktivieren, Interesse wecken"@de ;
+  skos:definition "Clarifying the goal, activating prior knowledge, sparking interest"@en ;
+  skos:altLabel "Einstieg"@de ;
+  skos:altLabel "Lesson opening"@en ;
+  skos:altLabel "Aktivierung"@de ;
+  skos:altLabel "Activation"@en ;
+  skos:altLabel "Hinführung"@de ;
+  skos:altLabel "Lead-in"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/11> ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/12> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/erwerb> a skos:Concept ;
+  skos:prefLabel "Erwerb"@de ;
+  skos:prefLabel "Acquisition"@en ;
+  skos:notation "erwerb" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Neue Information aufnehmen"@de ;
+  skos:definition "Taking in new information"@en ;
+  skos:altLabel "Darbietung"@de ;
+  skos:altLabel "Presentation"@en ;
+  skos:altLabel "Instruktion"@de ;
+  skos:altLabel "Instruction"@en ;
+  skos:altLabel "Input"@de ;
+  skos:altLabel "Input"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/13> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/verstehen> a skos:Concept ;
+  skos:prefLabel "Verstehen & Konzeptaufbau"@de ;
+  skos:prefLabel "Understanding & concept building"@en ;
+  skos:notation "verstehen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Zusammenhänge aufbauen, ein Konzept durcharbeiten"@de ;
+  skos:definition "Building connections, working through a concept"@en ;
+  skos:altLabel "Erarbeitung"@de ;
+  skos:altLabel "Elaboration"@en ;
+  skos:altLabel "Durcharbeiten"@de ;
+  skos:altLabel "Working through"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/14> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/problemloesen> a skos:Concept ;
+  skos:prefLabel "Problemlösen & Transfer"@de ;
+  skos:prefLabel "Problem solving & transfer"@en ;
+  skos:notation "problemloesen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Wissen auf neuartige Probleme übertragen"@de ;
+  skos:definition "Transferring knowledge to novel problems"@en ;
+  skos:altLabel "Transfer"@de ;
+  skos:altLabel "Transfer"@en ;
+  skos:broadMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/16> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/konsolidierung> a skos:Concept ;
+  skos:prefLabel "Konsolidierung (Abruf, Üben)"@de ;
+  skos:prefLabel "Consolidation (retrieval, practice)"@en ;
+  skos:notation "konsolidierung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Behalten und Geläufigkeit durch Abruf und Übung sichern"@de ;
+  skos:definition "Securing retention and fluency through retrieval and practice"@en ;
+  skos:altLabel "Übung"@de ;
+  skos:altLabel "Practice"@en ;
+  skos:altLabel "Festigung"@de ;
+  skos:altLabel "Reinforcement"@en ;
+  skos:altLabel "Sicherung"@de ;
+  skos:altLabel "Consolidation"@en ;
+  skos:altLabel "Wiederholung"@de ;
+  skos:altLabel "Review"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/15> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/anwendung> a skos:Concept ;
+  skos:prefLabel "Anwendung & Produktion"@de ;
+  skos:prefLabel "Application & production"@en ;
+  skos:notation "anwendung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Wissen in bekannten Aufgabentypen nutzen, ein Produkt erstellen"@de ;
+  skos:definition "Using knowledge in familiar task types, creating a product"@en ;
+  skos:altLabel "Produktion"@de ;
+  skos:altLabel "Production"@en ;
+  skos:altLabel "Gestaltung"@de ;
+  skos:altLabel "Creative design"@en ;
+  skos:relatedMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/110> ;
+  skos:broadMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/16> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/metakognition> a skos:Concept ;
+  skos:prefLabel "Metakognition & Reflexion"@de ;
+  skos:prefLabel "Metacognition & reflection"@en ;
+  skos:notation "metakognition" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Eigenes Lernen planen, überwachen und bewerten"@de ;
+  skos:definition "Planning, monitoring and evaluating one's own learning"@en ;
+  skos:altLabel "Reflexion"@de ;
+  skos:altLabel "Reflection"@en ;
+  skos:altLabel "Auswertung"@de ;
+  skos:altLabel "Evaluation"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/111> .
+
+<https://w3id.org/szenariobaukasten/vocab/lernfunktion/diagnose> a skos:Concept ;
+  skos:prefLabel "Diagnose (Lernstand sichtbar machen)"@de ;
+  skos:prefLabel "Diagnosis (making the learning level visible)"@en ;
+  skos:notation "diagnose" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/lernfunktion/> ;
+  skos:definition "Lernstand für Lernende und Lehrkraft sichtbar machen"@de ;
+  skos:definition "Making the learning level visible to learners and the teacher"@en ;
+  skos:altLabel "Formatives Assessment"@de ;
+  skos:altLabel "Formative assessment"@en ;
+  skos:altLabel "Lernstandserhebung"@de ;
+  skos:altLabel "Learning level assessment"@en ;
+  skos:altLabel "Assessment"@de ;
+  skos:altLabel "Assessment"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/112> .
+

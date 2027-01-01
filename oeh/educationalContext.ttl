@@ -1,0 +1,172 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/berufliche_bildung> a skos:Concept ;
+    skos:closeMatch <http://w3id.org/kim/educationalLevel/level_4>,
+        <https://w3id.org/kim/isced-2011/level4>,
+        <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/berufsbildung> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/berufliche_bildung>,
+        <http://w3id.org/openeduhub/vocabs/lom_educational-context/training>,
+        <https://w3id.org/kim/isced-1997/level4> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:prefLabel "Berufliche Bildung"@de,
+        "vocational education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/elementarbereich> a skos:Concept ;
+    skos:altLabel "Elementarstufe"@de,
+        "Pre-primary level"@en,
+        "elementary school"@en ;
+    skos:exactMatch <http://w3id.org/kim/educationalLevel/level_0>,
+        <http://w3id.org/openeduhub/vocabs/educationalContext/elementarbereich>,
+        <https://w3id.org/kim/isced-2011/level0> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <https://w3id.org/kim/isced-1997/level0> ;
+    skos:prefLabel "Elementarbereich"@de,
+        "elementary level"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/erwachsenenbildung> a skos:Concept ;
+    skos:closeMatch <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/erwachsenenbildung> ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/erwachsenenbildung> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/other> ;
+    skos:prefLabel "Erwachsenenbildung"@de,
+        "continuing education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/fernunterricht> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/fernunterricht> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/other> ;
+    skos:prefLabel "Fernunterricht"@de,
+        "Distance Learning"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/foerderschule> a skos:Concept ;
+    skos:altLabel "Sonderpädagogische Förderung"@de,
+        "Special educational needs support"@en ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/foerderschule> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/school> ;
+    skos:prefLabel "Förderschule"@de,
+        "special education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/fortbildung> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/kim/educationalLevel/level_C>,
+        <http://w3id.org/openeduhub/vocabs/educationalContext/fortbildung> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/other> ;
+    skos:prefLabel "Fortbildung"@de,
+        "Further Education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/grundschule> a skos:Concept ;
+    skos:altLabel "Grundschule"@de,
+        "Primary school"@en,
+        "elementary school"@en ;
+    skos:closeMatch <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/primar> ;
+    skos:exactMatch <http://w3id.org/kim/educationalLevel/level_1>,
+        <http://w3id.org/openeduhub/vocabs/educationalContext/grundschule>,
+        <https://w3id.org/kim/isced-1997/level1>,
+        <https://w3id.org/kim/isced-2011/level1> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/school> ;
+    skos:prefLabel "Primarstufe"@de,
+        "primary school"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/hochschule> a skos:Concept ;
+    skos:closeMatch <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/hochschule> ;
+    skos:exactMatch <http://w3id.org/kim/educationalLevel/level_A>,
+        <http://w3id.org/openeduhub/vocabs/educationalContext/hochschule>,
+        <http://w3id.org/openeduhub/vocabs/lom_educational-context/higher_education> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/kim/educationalLevel/level_6>,
+        <http://w3id.org/kim/educationalLevel/level_7>,
+        <http://w3id.org/kim/educationalLevel/level_8>,
+        <https://w3id.org/kim/isced-1997/level5>,
+        <https://w3id.org/kim/isced-1997/level6>,
+        <https://w3id.org/kim/isced-2011/level6>,
+        <https://w3id.org/kim/isced-2011/level7>,
+        <https://w3id.org/kim/isced-2011/level8> ;
+    skos:prefLabel "Hochschule"@de,
+        "Higher Education"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/informelles_lernen> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/informelles_lernen> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:prefLabel "Informelles Lernen"@de,
+        "Informal learning"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/schule> a skos:Concept ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/schule>,
+        <http://w3id.org/openeduhub/vocabs/lom_educational-context/school> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:prefLabel "Schule"@de,
+        "school"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/sekundarstufe_1> a skos:Concept ;
+    skos:altLabel "Sekundarstufe 1"@de,
+        "Secondary level 1"@en,
+        "lower secondary school"@en ;
+    skos:closeMatch <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek1> ;
+    skos:exactMatch <http://w3id.org/kim/educationalLevel/level_2>,
+        <http://w3id.org/openeduhub/vocabs/educationalContext/sekundarstufe_1>,
+        <https://w3id.org/kim/isced-1997/level2>,
+        <https://w3id.org/kim/isced-2011/level2> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/school> ;
+    skos:prefLabel "Sekundarstufe I"@de,
+        "Secondary I"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/sekundarstufe_2> a skos:Concept ;
+    skos:altLabel "Sekundarstufe 2"@de,
+        "Secondary level 2"@en,
+        "upper secondary school"@en ;
+    skos:closeMatch <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek2> ;
+    skos:exactMatch <http://w3id.org/kim/educationalLevel/level_3>,
+        <http://w3id.org/openeduhub/vocabs/educationalContext/sekundarstufe_2>,
+        <https://w3id.org/kim/isced-1997/level3>,
+        <https://w3id.org/kim/isced-2011/level3> ;
+    skos:inScheme <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> ;
+    skos:narrowMatch <http://w3id.org/openeduhub/vocabs/lom_educational-context/school> ;
+    skos:prefLabel "Sekundarstufe II"@de,
+        "Secondary II"@en ;
+    skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> .
+
+<https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/> a skos:ConceptScheme ;
+    dct:creator "OpenEduHub / WirLernenOnline" ;
+    dct:description """Eine Wertelliste für die Bildungsstufe, in der das Lernobjekt genutzt werden kann. Entstanden im Kontext des OpenEduHub.
+
+Übernommen aus dem OpenEduHub-Vokabular http://w3id.org/openeduhub/vocabs/educationalContext/ (CC0 1.0). Jeder Begriff verweist mit skos:exactMatch auf das Original; Verweise auf Vokabulare des Szenariobaukastens zeigen, was ihm dort entspricht."""@de,
+        """A list of values for the educational level at which the learning object can be used. Created in the context of OpenEduHub.
+
+Taken over from the OpenEduHub vocabulary http://w3id.org/openeduhub/vocabs/educationalContext/ (CC0 1.0). Every concept points to the original with skos:exactMatch; links to Szenariobaukasten vocabularies show what corresponds to it there."""@en ;
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:source <http://w3id.org/openeduhub/vocabs/educationalContext/> ;
+    dct:title "Bildungsstufe (OpenEduHub)"@de,
+        "Educational context (OpenEduHub)"@en ;
+    vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/" ;
+    owl:versionInfo "4.1.0" ;
+    skos:exactMatch <http://w3id.org/openeduhub/vocabs/educationalContext/> ;
+    skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/berufliche_bildung>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/elementarbereich>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/erwachsenenbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/fernunterricht>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/foerderschule>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/fortbildung>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/grundschule>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/hochschule>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/informelles_lernen>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/schule>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/sekundarstufe_1>,
+        <https://w3id.org/szenariobaukasten/vocab/oeh/educationalContext/sekundarstufe_2> .
+

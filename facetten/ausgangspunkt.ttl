@@ -1,0 +1,90 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> a skos:ConceptScheme ;
+  dct:title "Ausgangspunkt der Stunde"@de ;
+  dct:title "Starting point of the lesson"@en ;
+  dct:description "Wovon geht die Hauptarbeit aus? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
+  dct:description "What does the main work start from? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/sachfrage>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/erfahrung>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/problemfall>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/streitfrage>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/werk>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/vorhaben>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/koennen>, <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/lernstand> .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/sachfrage> a skos:Concept ;
+  skos:prefLabel "Sachfrage"@de ;
+  skos:prefLabel "Subject-matter question"@en ;
+  skos:notation "sachfrage" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Ein Sachverhalt, Begriff oder Zusammenhang soll verstanden werden."@de ;
+  skos:definition "A fact, concept or relationship is to be understood."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/erfahrung> a skos:Concept ;
+  skos:prefLabel "Erfahrung"@de ;
+  skos:prefLabel "Experience"@en ;
+  skos:notation "erfahrung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Eigene Erfahrungen, Gefühle, Einstellungen oder das Miteinander der Lernenden."@de ;
+  skos:definition "Own experiences, feelings, attitudes or the interaction among the learners."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/problemfall> a skos:Concept ;
+  skos:prefLabel "Problem oder Fall"@de ;
+  skos:prefLabel "Problem or case"@en ;
+  skos:notation "problemfall" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Ein offenes Problem oder ein Fall, für den die Lernenden selbst einen Lösungsweg finden müssen; nicht, wenn ein bekanntes Verfahren nur angewendet wird."@de ;
+  skos:definition "An open problem or a case for which the learners must find a solution path themselves; not when a known procedure is merely applied."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/streitfrage> a skos:Concept ;
+  skos:prefLabel "Streitfrage"@de ;
+  skos:prefLabel "Controversial issue"@en ;
+  skos:notation "streitfrage" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Eine strittige Wert- oder Entscheidungsfrage, zu der Positionen abgewogen werden."@de ;
+  skos:definition "A controversial question of values or decision on which positions are weighed."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/werk> a skos:Concept ;
+  skos:prefLabel "Werk oder Quelle"@de ;
+  skos:prefLabel "Work or source"@en ;
+  skos:notation "werk" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Ein Text, Kunstwerk, Medium oder eine Quelle ist selbst Gegenstand des Verstehens; nicht, wenn Material nur Informationen liefert."@de ;
+  skos:definition "A text, artwork, medium or source is itself the object of understanding; not when material merely supplies information."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/vorhaben> a skos:Concept ;
+  skos:prefLabel "Vorhaben"@de ;
+  skos:prefLabel "Planned undertaking"@en ;
+  skos:notation "vorhaben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Ein eigenes Vorhaben, ein Produkt oder ein Auftrag soll geplant und umgesetzt werden."@de ;
+  skos:definition "An own project, a product or an assignment is to be planned and carried out."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/koennen> a skos:Concept ;
+  skos:prefLabel "Können"@de ;
+  skos:prefLabel "Skill"@en ;
+  skos:notation "koennen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Eine Fertigkeit, ein Verfahren oder eine Bewegung soll sitzen oder verbessert werden."@de ;
+  skos:definition "A skill, procedure or movement is to be mastered or improved."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/lernstand> a skos:Concept ;
+  skos:prefLabel "Lernstand"@de ;
+  skos:prefLabel "Learning level"@en ;
+  skos:notation "lernstand" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/ausgangspunkt/> ;
+  skos:definition "Der Lernstand wird erhoben, oder eine Prüfung wird gezielt vorbereitet."@de ;
+  skos:definition "The learning level is assessed, or an exam is prepared for in a targeted way."@en .
+

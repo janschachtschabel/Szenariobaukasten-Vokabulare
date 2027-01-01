@@ -1,0 +1,74 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> a skos:ConceptScheme ;
+  dct:title "Produkt der Stunde"@de ;
+  dct:title "Product of the lesson"@en ;
+  dct:description "Was steht am Ende der Hauptarbeit? Beschreibt die Hauptarbeit der geplanten Stunde, nicht einzelne Methoden. Verwandte Methodenmerkmale stehen als skos:relatedMatch an den Werten."@de ;
+  dct:description "What is there at the end of the main work? Describes the main work of the planned lesson, not individual methods. Related method features are given as skos:relatedMatch on the values."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/stundenprodukt/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/ergebnissicherung>, <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/loesung>, <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/eigenes-werk>, <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/gemeinsames-vorhaben>, <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/urteil>, <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/keines> .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/ergebnissicherung> a skos:Concept ;
+  skos:prefLabel "Ergebnissicherung"@de ;
+  skos:prefLabel "Securing results"@en ;
+  skos:notation "ergebnissicherung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:definition "Gemeinsam gesicherte Ergebnisse (Tafelbild, Merksatz, Merkblatt, Plakat mit Ergebnissen)."@de ;
+  skos:definition "Jointly consolidated results (board summary, key statement, fact sheet, poster with results)."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/loesung> a skos:Concept ;
+  skos:prefLabel "Lösung"@de ;
+  skos:prefLabel "Solution"@en ;
+  skos:notation "loesung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:definition "Gelöste Aufgaben oder ein gefundener Lösungsweg."@de ;
+  skos:definition "Solved tasks or a solution path found."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/eigenes-werk> a skos:Concept ;
+  skos:prefLabel "Eigenes Werk"@de ;
+  skos:prefLabel "Own work"@en ;
+  skos:notation "eigenes-werk" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:definition "Ein Text, Objekt, Medienprodukt je Person oder Team."@de ;
+  skos:definition "A text, object or media product per person or team."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/nachweisform/produkt> .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/gemeinsames-vorhaben> a skos:Concept ;
+  skos:prefLabel "Gemeinsames Vorhaben"@de ;
+  skos:prefLabel "Joint project"@en ;
+  skos:notation "gemeinsames-vorhaben" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:definition "Ein geplantes oder umgesetztes Projekt mit echtem Nutzen über die Stunde hinaus."@de ;
+  skos:definition "A planned or implemented project with real benefit beyond the lesson."@en ;
+  skos:relatedMatch <https://w3id.org/szenariobaukasten/vocab/nachweisform/produkt> .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/urteil> a skos:Concept ;
+  skos:prefLabel "Urteil"@de ;
+  skos:prefLabel "Judgment"@en ;
+  skos:notation "urteil" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:definition "Eine begründete Position oder Entscheidung."@de ;
+  skos:definition "A justified position or decision."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/stundenprodukt/keines> a skos:Concept ;
+  skos:prefLabel "Kein Produkt"@de ;
+  skos:prefLabel "No product"@en ;
+  skos:notation "keines" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenprodukt/> ;
+  skos:definition "Weder etwas gesichert noch hergestellt (z. B. Training, Spiel, Gespräch ohne Sicherung)."@de ;
+  skos:definition "Nothing consolidated or produced (e.g. training, game, conversation without consolidation)."@en .
+

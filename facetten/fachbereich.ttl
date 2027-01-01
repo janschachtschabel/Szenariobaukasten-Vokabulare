@@ -1,0 +1,146 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/> a skos:ConceptScheme ;
+  dct:title "Fachbereich"@de ;
+  dct:title "Subject area"@en ;
+  dct:description "Eignung: Grobe Fächergruppe, in der eine Methode typischerweise eingesetzt wird. Ergänzt die 13 Facetten für die fachgerechte Auswahl; „übergreifend“ steht für Methoden ohne Fachbindung."@de ;
+  dct:description "Suitability: broad subject group in which a method is typically used. Complements the 13 facets for subject-appropriate selection; “cross-curricular” stands for methods not tied to a subject."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/fachbereich/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/fachbereich/mathe-informatik>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/aesthetik>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/sport>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis>, <https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/mathe-informatik> a skos:Concept ;
+  skos:prefLabel "Mathematik und Informatik"@de ;
+  skos:prefLabel "Mathematics and computer science"@en ;
+  skos:notation "mathe-informatik" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Mathematik, Informatik"@de ;
+  skos:definition "Mathematics, computer science"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/320> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/380> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/nawi-technik> a skos:Concept ;
+  skos:prefLabel "Naturwissenschaften und Technik"@de ;
+  skos:prefLabel "Natural sciences and technology"@en ;
+  skos:notation "nawi-technik" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Physik, Chemie, Biologie, Technik, naturwissenschaftlicher Sachunterricht"@de ;
+  skos:definition "Physics, chemistry, biology, technology, science in primary general studies (Sachunterricht)"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04003> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/080> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/100> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/28010> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/460> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/46014> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/640> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/72003> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/sprachen> a skos:Concept ;
+  skos:prefLabel "Sprachen"@de ;
+  skos:prefLabel "Languages"@en ;
+  skos:notation "sprachen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Deutsch, Fremdsprachen, Deutsch als Zweitsprache, Literatur"@de ;
+  skos:definition "German, foreign languages, German as a second language, literature"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/120> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20001> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20002> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20003> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20004> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20005> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20006> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20007> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20008> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20009> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20041> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/20090> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/28002> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/niederdeutsch> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/gesellschaft> a skos:Concept ;
+  skos:prefLabel "Gesellschaft"@de ;
+  skos:prefLabel "Society"@en ;
+  skos:notation "gesellschaft" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Geschichte, Politik, Erdkunde, Wirtschaft, Ethik, Religion, Philosophie"@de ;
+  skos:definition "History, politics, geography, economics, ethics, religion, philosophy"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/160> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/220> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/240> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/440> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/44006> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/44007> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/450> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/480> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/48005> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/510> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/520> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/700> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/aesthetik> a skos:Concept ;
+  skos:prefLabel "Ästhetische Fächer"@de ;
+  skos:prefLabel "Arts subjects"@en ;
+  skos:notation "aesthetik" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Kunst, Musik, Theater, Gestalten"@de ;
+  skos:definition "Art, music, theater, design"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/060> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/12002> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/420> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/50005> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/sport> a skos:Concept ;
+  skos:prefLabel "Sport und Bewegung"@de ;
+  skos:prefLabel "Sport and movement"@en ;
+  skos:notation "sport" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Sportunterricht und andere Lernsituationen mit Bewegungslernen"@de ;
+  skos:definition "Physical education and other learning situations involving motor learning"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/600> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/beruf-praxis> a skos:Concept ;
+  skos:prefLabel "Beruf und Praxis"@de ;
+  skos:prefLabel "Vocational and practical"@en ;
+  skos:notation "beruf-praxis" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Berufliche Bildung, Lernfelder, praktische Unterweisung, Aus- und Weiterbildung von Fachkräften"@de ;
+  skos:definition "Vocational education and training, learning fields, practical instruction, initial and continuing training of skilled workers"@en ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/020> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04001> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04002> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04005> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04006> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04007> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04009> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04010> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04011> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04012> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04013> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/04014> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/50001> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/72002> ;
+  skos:narrowMatch <http://w3id.org/openeduhub/vocabs/discipline/oeh04010> .
+
+<https://w3id.org/szenariobaukasten/vocab/fachbereich/uebergreifend> a skos:Concept ;
+  skos:prefLabel "Fachübergreifend"@de ;
+  skos:prefLabel "Cross-curricular"@en ;
+  skos:notation "uebergreifend" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/fachbereich/> ;
+  skos:definition "Ohne Fachbindung in allen Fächern einsetzbar"@de ;
+  skos:definition "Usable in all subjects without being tied to a subject"@en .
+

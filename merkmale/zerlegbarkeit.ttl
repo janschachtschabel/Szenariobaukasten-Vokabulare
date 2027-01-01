@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/> a skos:ConceptScheme ;
+  dct:title "Zerlegbarkeit des Themas"@de ;
+  dct:title "Divisibility of the topic"@en ;
+  dct:description "Braucht das Element ein Thema, das sich in Teile zerlegen lässt?"@de ;
+  dct:description "Does the element need a topic that can be divided into parts?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/teilbar>, <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/ganz> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/teilbar> a skos:Concept ;
+  skos:prefLabel "in unabhängige Teile"@de ;
+  skos:prefLabel "into independent parts"@en ;
+  skos:notation "teilbar" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/ganz> a skos:Concept ;
+  skos:prefLabel "die Teile bauen aufeinander auf"@de ;
+  skos:prefLabel "the parts build on one another"@en ;
+  skos:notation "ganz" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/zerlegbarkeit/> .

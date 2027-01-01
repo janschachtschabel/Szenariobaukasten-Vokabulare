@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> a skos:ConceptScheme ;
+  dct:title "Anforderungsbereich"@de ;
+  dct:title "Requirement level (AFB)"@en ;
+  dct:description "Welche Anforderung stellt die Hauptaufgabe?"@de ;
+  dct:description "What requirement does the main task set?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/eins>, <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/zwei>, <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/drei> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/eins> a skos:Concept ;
+  skos:prefLabel "wiedergeben und Bekanntes ausführen"@de ;
+  skos:prefLabel "reproducing and carrying out familiar tasks"@en ;
+  skos:notation "eins" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/zwei> a skos:Concept ;
+  skos:prefLabel "Zusammenhänge erklären, Gelerntes anwenden"@de ;
+  skos:prefLabel "explaining relationships, applying what has been learned"@en ;
+  skos:notation "zwei" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/drei> a skos:Concept ;
+  skos:prefLabel "verallgemeinern, begründet urteilen, eigene Lösungen entwickeln"@de ;
+  skos:prefLabel "generalizing, making reasoned judgments, developing one's own solutions"@en ;
+  skos:notation "drei" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/anforderungsbereich/> .

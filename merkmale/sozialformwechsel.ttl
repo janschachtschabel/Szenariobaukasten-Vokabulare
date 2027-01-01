@@ -1,0 +1,51 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> a skos:ConceptScheme ;
+  dct:title "Wechsel der Sozialform"@de ;
+  dct:title "Change of grouping format"@en ;
+  dct:description "Wie wechselt die Sozialform?"@de ;
+  dct:description "How does the grouping format change?"@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/keiner>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/allein-dann-austausch>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/gruppe-dann-plenum>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/stufenweise>, <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/neue-gruppen> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/keiner> a skos:Concept ;
+  skos:prefLabel "sie bleibt gleich"@de ;
+  skos:prefLabel "it stays the same"@en ;
+  skos:notation "keiner" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/allein-dann-austausch> a skos:Concept ;
+  skos:prefLabel "erst allein, dann zu zweit oder in der Gruppe"@de ;
+  skos:prefLabel "first alone, then in pairs or in a group"@en ;
+  skos:notation "allein-dann-austausch" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/gruppe-dann-plenum> a skos:Concept ;
+  skos:prefLabel "erst Paare oder Gruppen, dann alle"@de ;
+  skos:prefLabel "first pairs or groups, then everyone"@en ;
+  skos:notation "gruppe-dann-plenum" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/stufenweise> a skos:Concept ;
+  skos:prefLabel "allein, dann zu zweit oder in der Gruppe, dann alle"@de ;
+  skos:prefLabel "alone, then in pairs or in a group, then everyone"@en ;
+  skos:notation "stufenweise" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .
+
+<https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/neue-gruppen> a skos:Concept ;
+  skos:prefLabel "die Gruppen werden zwischendurch neu gemischt"@de ;
+  skos:prefLabel "the groups are reshuffled along the way"@en ;
+  skos:notation "neue-gruppen" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/merkmal/sozialformwechsel/> .

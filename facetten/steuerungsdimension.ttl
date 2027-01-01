@@ -1,0 +1,63 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix fmt: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> a skos:ConceptScheme ;
+  dct:title "Steuerungsdimension"@de ;
+  dct:title "Control dimension"@en ;
+  dct:description "Entscheidungsdimensionen in Anlehnung an Peschel (2002: organisatorisch, methodisch, inhaltlich, sozial, persönlich). „Bewertung“ ist ergänzt, „persönliche Offenheit“ nicht übernommen (Facette B2)."@de ;
+  dct:description "Decision dimensions based on Peschel (2002: organizational, methodological, content-related, social, personal). “Assessment” has been added, “personal openness” has not been adopted (facet B2)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/organisation>, <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/lernweg>, <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/inhalt>, <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/sozial>, <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/bewertung> .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/organisation> a skos:Concept ;
+  skos:prefLabel "Organisation"@de ;
+  skos:prefLabel "Organization"@en ;
+  skos:notation "organisation" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:definition "Zeit, Ort, Sozialform"@de ;
+  skos:definition "Time, place, grouping format"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/lernweg> a skos:Concept ;
+  skos:prefLabel "Lernweg"@de ;
+  skos:prefLabel "Learning path"@en ;
+  skos:notation "lernweg" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:definition "Vorgehen und Methode der Bearbeitung"@de ;
+  skos:definition "Procedure and method of working"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/inhalt> a skos:Concept ;
+  skos:prefLabel "Inhalt"@de ;
+  skos:prefLabel "Content"@en ;
+  skos:notation "inhalt" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:definition "Thema und Lernstoff"@de ;
+  skos:definition "Topic and subject matter"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/sozial> a skos:Concept ;
+  skos:prefLabel "Sozialbeziehung"@de ;
+  skos:prefLabel "Social relations"@en ;
+  skos:notation "sozial" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:definition "Regeln, Zusammenarbeit, gemeinsame Vorhaben"@de ;
+  skos:definition "Rules, collaboration, joint projects"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/bewertung> a skos:Concept ;
+  skos:prefLabel "Bewertung"@de ;
+  skos:prefLabel "Assessment"@en ;
+  skos:notation "bewertung" ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/steuerungsdimension/> ;
+  skos:definition "Kriterien und Urteil über die Leistung"@de ;
+  skos:definition "Criteria and judgment of performance"@en .
+
