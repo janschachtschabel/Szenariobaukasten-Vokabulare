@@ -5299,6 +5299,7 @@
   skos:altLabel "PBL"@en ;
   skos:altLabel "Problem-Based Learning"@de ;
   skos:altLabel "Problembasiertes Lernen"@de ;
+  skos:altLabel "Problem-based learning"@en ;
   skos:definition "Kleingruppen erschließen selbstständig ein authentisches, komplexes Problem entlang fester Schritte (z. B. Maastrichter Siebensprung), definieren Lernfragen und führen Wissen zusammen."@de ;
   skos:definition "Small groups independently explore an authentic, complex problem along fixed steps (e.g. Maastricht Seven Jump), define learning questions, and bring knowledge together."@en ;
   skos:notation "problemorientiertes-lernen" ;

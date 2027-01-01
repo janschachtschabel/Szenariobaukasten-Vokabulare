@@ -1,0 +1,1201 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/> a skos:ConceptScheme ;
+  dct:title "Teilgruppen (Binnendifferenzierung)"@de ;
+  dct:title "Subgroups (differentiated instruction)"@en ;
+  dct:description "Merkmale, nach denen der Szenariobaukasten Teilgruppen einer Lerngruppe beschreibt und Hilfen vorschlägt. Lerntypen und Lernstile sind nicht enthalten, weil sie als Grundlage der Methodenwahl nicht belegt sind."@de ;
+  dct:description "Features the Szenariobaukasten uses to describe subgroups of a learning group and to suggest support. Learning types and learning styles are not included because there is no evidence for them as a basis for choosing methods."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/teilgruppe/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-lernpraeferenzen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sozial-emotional>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sprache-kultur>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-organisatorisch>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-technologisch>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-physisch-gesundheitlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> a skos:Concept ;
+  skos:prefLabel "Kognitive und fachliche Lernvoraussetzungen"@de ;
+  skos:prefLabel "Cognitive and subject-related prerequisites"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-vorwissen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-leistungsniveau>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-metakognitive>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernstrategien>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-denkverarbeitung>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-anschauung> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-vorwissen> a skos:Concept ;
+  skos:prefLabel "Vorwissen"@de ;
+  skos:prefLabel "Prior knowledge"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/vorwissen-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/vorwissen-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/vorwissen-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/vorwissen-gering> a skos:Concept ;
+  skos:prefLabel "Vorwissen: gering (kaum Vorwissen)"@de ;
+  skos:prefLabel "Prior knowledge: low (hardly any prior knowledge)"@en ;
+  skos:notation "vorwissen-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-vorwissen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/vorwissen-mittel> a skos:Concept ;
+  skos:prefLabel "Vorwissen: mittel (grundlegendes Vorwissen)"@de ;
+  skos:prefLabel "Prior knowledge: medium (basic prior knowledge)"@en ;
+  skos:notation "vorwissen-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-vorwissen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/vorwissen-hoch> a skos:Concept ;
+  skos:prefLabel "Vorwissen: hoch (umfangreiches Vorwissen)"@de ;
+  skos:prefLabel "Prior knowledge: high (extensive prior knowledge)"@en ;
+  skos:notation "vorwissen-hoch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-vorwissen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-leistungsniveau> a skos:Concept ;
+  skos:prefLabel "Leistungsniveau / Kompetenzstand"@de ;
+  skos:prefLabel "Performance level / competency level"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/leistungsniveau-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/leistungsniveau-durchschnittlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/leistungsniveau-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/leistungsniveau-gering> a skos:Concept ;
+  skos:prefLabel "Leistungsniveau / Kompetenzstand: gering"@de ;
+  skos:prefLabel "Performance level / competency level: low"@en ;
+  skos:notation "leistungsniveau-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-leistungsniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/leistungsniveau-durchschnittlich> a skos:Concept ;
+  skos:prefLabel "Leistungsniveau / Kompetenzstand: durchschnittlich"@de ;
+  skos:prefLabel "Performance level / competency level: average"@en ;
+  skos:notation "leistungsniveau-durchschnittlich" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-leistungsniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/leistungsniveau-hoch> a skos:Concept ;
+  skos:prefLabel "Leistungsniveau / Kompetenzstand: hoch"@de ;
+  skos:prefLabel "Performance level / competency level: high"@en ;
+  skos:notation "leistungsniveau-hoch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-leistungsniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-metakognitive> a skos:Concept ;
+  skos:prefLabel "Metakognitive Fähigkeiten (selbstreguliertes Lernen)"@de ;
+  skos:prefLabel "Metacognitive skills (self-regulated learning)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/metakognitive-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/metakognitive-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/metakognitive-stark> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/metakognitive-gering> a skos:Concept ;
+  skos:prefLabel "Metakognitive Fähigkeiten (selbstreguliertes Lernen): gering ausgeprägt"@de ;
+  skos:prefLabel "Metacognitive skills (self-regulated learning): weakly developed"@en ;
+  skos:notation "metakognitive-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-metakognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/metakognitive-mittel> a skos:Concept ;
+  skos:prefLabel "Metakognitive Fähigkeiten (selbstreguliertes Lernen): mittel ausgeprägt"@de ;
+  skos:prefLabel "Metacognitive skills (self-regulated learning): moderately developed"@en ;
+  skos:notation "metakognitive-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-metakognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/metakognitive-stark> a skos:Concept ;
+  skos:prefLabel "Metakognitive Fähigkeiten (selbstreguliertes Lernen): stark ausgeprägt"@de ;
+  skos:prefLabel "Metacognitive skills (self-regulated learning): strongly developed"@en ;
+  skos:notation "metakognitive-stark" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-metakognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernstrategien> a skos:Concept ;
+  skos:prefLabel "Lernstrategien"@de ;
+  skos:prefLabel "Learning strategies"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernstrategien-kaum>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernstrategien-gelegentlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernstrategien-regelmaessig> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernstrategien-kaum> a skos:Concept ;
+  skos:prefLabel "Lernstrategien: kaum vorhanden"@de ;
+  skos:prefLabel "Learning strategies: hardly present"@en ;
+  skos:notation "lernstrategien-kaum" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernstrategien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernstrategien-gelegentlich> a skos:Concept ;
+  skos:prefLabel "Lernstrategien: gelegentlich angewendet"@de ;
+  skos:prefLabel "Learning strategies: used occasionally"@en ;
+  skos:notation "lernstrategien-gelegentlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernstrategien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernstrategien-regelmaessig> a skos:Concept ;
+  skos:prefLabel "Lernstrategien: regelmäßig und flexibel eingesetzt"@de ;
+  skos:prefLabel "Learning strategies: used regularly and flexibly"@en ;
+  skos:notation "lernstrategien-regelmaessig" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernstrategien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-denkverarbeitung> a skos:Concept ;
+  skos:prefLabel "Denk- und Verarbeitungsfähigkeit"@de ;
+  skos:prefLabel "Thinking and processing ability"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/denkverarbeitung-langsam>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/denkverarbeitung-durchschnittlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/denkverarbeitung-schnell> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/denkverarbeitung-langsam> a skos:Concept ;
+  skos:prefLabel "Denk- und Verarbeitungsfähigkeit: langsam (z. B. niedrige Konzentrations- oder Problemlösefähigkeit)"@de ;
+  skos:prefLabel "Thinking and processing ability: slow (e.g. low concentration or problem-solving ability)"@en ;
+  skos:notation "denkverarbeitung-langsam" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-denkverarbeitung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/denkverarbeitung-durchschnittlich> a skos:Concept ;
+  skos:prefLabel "Denk- und Verarbeitungsfähigkeit: durchschnittlich"@de ;
+  skos:prefLabel "Thinking and processing ability: average"@en ;
+  skos:notation "denkverarbeitung-durchschnittlich" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-denkverarbeitung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/denkverarbeitung-schnell> a skos:Concept ;
+  skos:prefLabel "Denk- und Verarbeitungsfähigkeit: schnell (hohe Konzentrations- oder Problemlösefähigkeit)"@de ;
+  skos:prefLabel "Thinking and processing ability: fast (high concentration or problem-solving ability)"@en ;
+  skos:notation "denkverarbeitung-schnell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-denkverarbeitung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-anschauung> a skos:Concept ;
+  skos:prefLabel "Zugang zu abstrakten Inhalten"@de ;
+  skos:prefLabel "Access to abstract content"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/anschauung-noetig> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-kognitive> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/anschauung-noetig> a skos:Concept ;
+  skos:prefLabel "Zugang zu abstrakten Inhalten: braucht Anschauung (Bilder, Modelle, Material zum Anfassen)"@de ;
+  skos:prefLabel "Access to abstract content: needs concrete illustration (images, models, hands-on materials)"@en ;
+  skos:notation "anschauung-noetig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-anschauung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-lernpraeferenzen> a skos:Concept ;
+  skos:prefLabel "Lernpräferenzen"@de ;
+  skos:prefLabel "Learning preferences"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-strukturierung>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen> a skos:Concept ;
+  skos:prefLabel "Präferierte Arbeitsformen / Soziale Einbindung"@de ;
+  skos:prefLabel "Preferred ways of working / social involvement"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-einzel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-partner>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-gruppe>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-projekt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-wettbewerb> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-lernpraeferenzen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-einzel> a skos:Concept ;
+  skos:prefLabel "Präferierte Arbeitsformen / Soziale Einbindung: Einzelarbeit"@de ;
+  skos:prefLabel "Preferred ways of working / social involvement: individual work"@en ;
+  skos:notation "arbeitsformen-einzel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-partner> a skos:Concept ;
+  skos:prefLabel "Präferierte Arbeitsformen / Soziale Einbindung: Partnerarbeit"@de ;
+  skos:prefLabel "Preferred ways of working / social involvement: pair work"@en ;
+  skos:notation "arbeitsformen-partner" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-gruppe> a skos:Concept ;
+  skos:prefLabel "Präferierte Arbeitsformen / Soziale Einbindung: Gruppenarbeit"@de ;
+  skos:prefLabel "Preferred ways of working / social involvement: group work"@en ;
+  skos:notation "arbeitsformen-gruppe" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-projekt> a skos:Concept ;
+  skos:prefLabel "Präferierte Arbeitsformen / Soziale Einbindung: projektorientiertes Arbeiten"@de ;
+  skos:prefLabel "Preferred ways of working / social involvement: project-oriented work"@en ;
+  skos:notation "arbeitsformen-projekt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/arbeitsformen-wettbewerb> a skos:Concept ;
+  skos:prefLabel "Präferierte Arbeitsformen / Soziale Einbindung: Wettbewerbssituationen"@de ;
+  skos:prefLabel "Preferred ways of working / social involvement: competitive situations"@en ;
+  skos:notation "arbeitsformen-wettbewerb" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-arbeitsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-strukturierung> a skos:Concept ;
+  skos:prefLabel "Strukturierungsbedürfnis"@de ;
+  skos:prefLabel "Need for structure"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/strukturierung-stark>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/strukturierung-moderat>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/strukturierung-offen> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-lernpraeferenzen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/strukturierung-stark> a skos:Concept ;
+  skos:prefLabel "Strukturierungsbedürfnis: stark strukturiert"@de ;
+  skos:prefLabel "Need for structure: highly structured"@en ;
+  skos:notation "strukturierung-stark" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-strukturierung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/strukturierung-moderat> a skos:Concept ;
+  skos:prefLabel "Strukturierungsbedürfnis: moderat strukturiert"@de ;
+  skos:prefLabel "Need for structure: moderately structured"@en ;
+  skos:notation "strukturierung-moderat" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-strukturierung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/strukturierung-offen> a skos:Concept ;
+  skos:prefLabel "Strukturierungsbedürfnis: offen und selbstgesteuert"@de ;
+  skos:prefLabel "Need for structure: open and self-directed"@en ;
+  skos:notation "strukturierung-offen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-strukturierung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> a skos:Concept ;
+  skos:prefLabel "Präferierte Methoden und Formate"@de ;
+  skos:prefLabel "Preferred methods and formats"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-direkt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-entdeckend>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-diskussion>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-praesentation>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-spielerisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-lernpraeferenzen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-direkt> a skos:Concept ;
+  skos:prefLabel "Präferierte Methoden und Formate: direkte Instruktion"@de ;
+  skos:prefLabel "Preferred methods and formats: direct instruction"@en ;
+  skos:notation "methoden-direkt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-entdeckend> a skos:Concept ;
+  skos:prefLabel "Präferierte Methoden und Formate: entdeckendes Lernen"@de ;
+  skos:prefLabel "Preferred methods and formats: discovery learning"@en ;
+  skos:notation "methoden-entdeckend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-diskussion> a skos:Concept ;
+  skos:prefLabel "Präferierte Methoden und Formate: Diskussionen"@de ;
+  skos:prefLabel "Preferred methods and formats: discussions"@en ;
+  skos:notation "methoden-diskussion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-praesentation> a skos:Concept ;
+  skos:prefLabel "Präferierte Methoden und Formate: Präsentationen"@de ;
+  skos:prefLabel "Preferred methods and formats: presentations"@en ;
+  skos:notation "methoden-praesentation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methoden-spielerisch> a skos:Concept ;
+  skos:prefLabel "Präferierte Methoden und Formate: spielerische Elemente"@de ;
+  skos:prefLabel "Preferred methods and formats: playful elements"@en ;
+  skos:notation "methoden-spielerisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational> a skos:Concept ;
+  skos:prefLabel "Motivationale Muster und Engagement"@de ;
+  skos:prefLabel "Motivational patterns and engagement"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-interessen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-werte>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-engagement>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-relevanz>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-selbstwirksamkeit> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-interessen> a skos:Concept ;
+  skos:prefLabel "Interessen und thematische Orientierung"@de ;
+  skos:prefLabel "Interests and topic orientation"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-fachspezifisch>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-thematisch>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-situativ>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-desinteresse> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-fachspezifisch> a skos:Concept ;
+  skos:prefLabel "Interessen und thematische Orientierung: fachspezifische Interessen"@de ;
+  skos:prefLabel "Interests and topic orientation: subject-specific interests"@en ;
+  skos:notation "interessen-fachspezifisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-interessen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-thematisch> a skos:Concept ;
+  skos:prefLabel "Interessen und thematische Orientierung: thematische Vorlieben"@de ;
+  skos:prefLabel "Interests and topic orientation: topic preferences"@en ;
+  skos:notation "interessen-thematisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-interessen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-situativ> a skos:Concept ;
+  skos:prefLabel "Interessen und thematische Orientierung: situatives Interesse"@de ;
+  skos:prefLabel "Interests and topic orientation: situational interest"@en ;
+  skos:notation "interessen-situativ" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-interessen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/interessen-desinteresse> a skos:Concept ;
+  skos:prefLabel "Interessen und thematische Orientierung: Desinteresse"@de ;
+  skos:prefLabel "Interests and topic orientation: lack of interest"@en ;
+  skos:notation "interessen-desinteresse" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-interessen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-werte> a skos:Concept ;
+  skos:prefLabel "Lernbezogene Werte und Ziele"@de ;
+  skos:prefLabel "Learning-related values and goals"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-leistung>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-kompetenz>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-sozial>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-vermeidung> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-leistung> a skos:Concept ;
+  skos:prefLabel "Lernbezogene Werte und Ziele: Leistungsorientierung (Wunsch nach guten Noten)"@de ;
+  skos:prefLabel "Learning-related values and goals: performance orientation (wish for good grades)"@en ;
+  skos:notation "werte-leistung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-werte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-kompetenz> a skos:Concept ;
+  skos:prefLabel "Lernbezogene Werte und Ziele: Kompetenzorientierung (Wunsch nach Wissenserwerb)"@de ;
+  skos:prefLabel "Learning-related values and goals: mastery orientation (wish to gain knowledge)"@en ;
+  skos:notation "werte-kompetenz" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-werte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-sozial> a skos:Concept ;
+  skos:prefLabel "Lernbezogene Werte und Ziele: soziale Orientierung (Lernen für andere)"@de ;
+  skos:prefLabel "Learning-related values and goals: social orientation (learning for others)"@en ;
+  skos:notation "werte-sozial" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-werte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/werte-vermeidung> a skos:Concept ;
+  skos:prefLabel "Lernbezogene Werte und Ziele: Vermeidungsziele (Angst vor Misserfolg)"@de ;
+  skos:prefLabel "Learning-related values and goals: avoidance goals (fear of failure)"@en ;
+  skos:notation "werte-vermeidung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-werte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-engagement> a skos:Concept ;
+  skos:prefLabel "Engagement und Ausdauer"@de ;
+  skos:prefLabel "Engagement and perseverance"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/engagement-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/engagement-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/engagement-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/engagement-gering> a skos:Concept ;
+  skos:prefLabel "Engagement und Ausdauer: gering (niedrige Lernbereitschaft, geringe Ausdauer, niedrige Frustrationstoleranz)"@de ;
+  skos:prefLabel "Engagement and perseverance: low (low willingness to learn, little perseverance, low tolerance for frustration)"@en ;
+  skos:notation "engagement-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-engagement> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/engagement-mittel> a skos:Concept ;
+  skos:prefLabel "Engagement und Ausdauer: mittel (durchschnittliche Lernbereitschaft, etwas Ausdauer, teils ausreichende Frustrationstoleranz)"@de ;
+  skos:prefLabel "Engagement and perseverance: medium (average willingness to learn, some perseverance, partly sufficient tolerance for frustration)"@en ;
+  skos:notation "engagement-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-engagement> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/engagement-hoch> a skos:Concept ;
+  skos:prefLabel "Engagement und Ausdauer: hoch (hohe Lernbereitschaft, viel Ausdauer, hohe Frustrationstoleranz)"@de ;
+  skos:prefLabel "Engagement and perseverance: high (high willingness to learn, strong perseverance, high tolerance for frustration)"@en ;
+  skos:notation "engagement-hoch" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-engagement> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-relevanz> a skos:Concept ;
+  skos:prefLabel "Wahrgenommene Relevanz und Nützlichkeit"@de ;
+  skos:prefLabel "Perceived relevance and usefulness"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/relevanz-hoch>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/relevanz-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/relevanz-extrinsisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/relevanz-hoch> a skos:Concept ;
+  skos:prefLabel "Wahrgenommene Relevanz und Nützlichkeit: hoch (starke Identifikation mit Inhalten, wichtige Ziele)"@de ;
+  skos:prefLabel "Perceived relevance and usefulness: high (strong identification with the content, important goals)"@en ;
+  skos:notation "relevanz-hoch" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-relevanz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/relevanz-gering> a skos:Concept ;
+  skos:prefLabel "Wahrgenommene Relevanz und Nützlichkeit: gering (kaum Verknüpfung mit eigenen Zielen)"@de ;
+  skos:prefLabel "Perceived relevance and usefulness: low (hardly any connection to own goals)"@en ;
+  skos:notation "relevanz-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-relevanz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/relevanz-extrinsisch> a skos:Concept ;
+  skos:prefLabel "Wahrgenommene Relevanz und Nützlichkeit: überwiegend extrinsisch (z. B. Fokus auf Noten, externe Belohnungen)"@de ;
+  skos:prefLabel "Perceived relevance and usefulness: mainly extrinsic (e.g. focus on grades, external rewards)"@en ;
+  skos:notation "relevanz-extrinsisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-relevanz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-selbstwirksamkeit> a skos:Concept ;
+  skos:prefLabel "Selbstwirksamkeit"@de ;
+  skos:prefLabel "Self-efficacy"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/selbstwirksamkeit-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/selbstwirksamkeit-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/selbstwirksamkeit-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-motivational> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/selbstwirksamkeit-gering> a skos:Concept ;
+  skos:prefLabel "Selbstwirksamkeit: gering"@de ;
+  skos:prefLabel "Self-efficacy: low"@en ;
+  skos:notation "selbstwirksamkeit-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-selbstwirksamkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/selbstwirksamkeit-mittel> a skos:Concept ;
+  skos:prefLabel "Selbstwirksamkeit: mittel"@de ;
+  skos:prefLabel "Self-efficacy: medium"@en ;
+  skos:notation "selbstwirksamkeit-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-selbstwirksamkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/selbstwirksamkeit-hoch> a skos:Concept ;
+  skos:prefLabel "Selbstwirksamkeit: hoch"@de ;
+  skos:prefLabel "Self-efficacy: high"@en ;
+  skos:notation "selbstwirksamkeit-hoch" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-selbstwirksamkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sozial-emotional> a skos:Concept ;
+  skos:prefLabel "Soziale und emotionale Entwicklung"@de ;
+  skos:prefLabel "Social and emotional development"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziale-kompetenzen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-resilienz>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-emotionale-stabilitaet>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-herausforderungen> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziale-kompetenzen> a skos:Concept ;
+  skos:prefLabel "Soziale Kompetenzen"@de ;
+  skos:prefLabel "Social skills"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziale-kompetenzen-eingeschraenkt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziale-kompetenzen-angemessen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziale-kompetenzen-ausgepraegt> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sozial-emotional> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziale-kompetenzen-eingeschraenkt> a skos:Concept ;
+  skos:prefLabel "Soziale Kompetenzen: eingeschränkt"@de ;
+  skos:prefLabel "Social skills: limited"@en ;
+  skos:notation "soziale-kompetenzen-eingeschraenkt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziale-kompetenzen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziale-kompetenzen-angemessen> a skos:Concept ;
+  skos:prefLabel "Soziale Kompetenzen: angemessen"@de ;
+  skos:prefLabel "Social skills: adequate"@en ;
+  skos:notation "soziale-kompetenzen-angemessen" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziale-kompetenzen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziale-kompetenzen-ausgepraegt> a skos:Concept ;
+  skos:prefLabel "Soziale Kompetenzen: ausgeprägt"@de ;
+  skos:prefLabel "Social skills: well developed"@en ;
+  skos:notation "soziale-kompetenzen-ausgepraegt" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziale-kompetenzen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-resilienz> a skos:Concept ;
+  skos:prefLabel "Resilienz"@de ;
+  skos:prefLabel "Resilience"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/resilienz-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/resilienz-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/resilienz-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sozial-emotional> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/resilienz-gering> a skos:Concept ;
+  skos:prefLabel "Resilienz: gering (niedrige Bewältigungsfähigkeit)"@de ;
+  skos:prefLabel "Resilience: low (low ability to cope)"@en ;
+  skos:notation "resilienz-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-resilienz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/resilienz-mittel> a skos:Concept ;
+  skos:prefLabel "Resilienz: mittel"@de ;
+  skos:prefLabel "Resilience: medium"@en ;
+  skos:notation "resilienz-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-resilienz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/resilienz-hoch> a skos:Concept ;
+  skos:prefLabel "Resilienz: hoch (hohe Widerstandsfähigkeit)"@de ;
+  skos:prefLabel "Resilience: high (strong ability to cope)"@en ;
+  skos:notation "resilienz-hoch" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-resilienz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-emotionale-stabilitaet> a skos:Concept ;
+  skos:prefLabel "Emotionale Stabilität"@de ;
+  skos:prefLabel "Emotional stability"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/emotionale-stabilitaet-schwankend>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/emotionale-stabilitaet-stabil>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/emotionale-stabilitaet-sehr-stabil> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sozial-emotional> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/emotionale-stabilitaet-schwankend> a skos:Concept ;
+  skos:prefLabel "Emotionale Stabilität: schwankend"@de ;
+  skos:prefLabel "Emotional stability: fluctuating"@en ;
+  skos:notation "emotionale-stabilitaet-schwankend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-emotionale-stabilitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/emotionale-stabilitaet-stabil> a skos:Concept ;
+  skos:prefLabel "Emotionale Stabilität: stabil"@de ;
+  skos:prefLabel "Emotional stability: stable"@en ;
+  skos:notation "emotionale-stabilitaet-stabil" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-emotionale-stabilitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/emotionale-stabilitaet-sehr-stabil> a skos:Concept ;
+  skos:prefLabel "Emotionale Stabilität: sehr stabil"@de ;
+  skos:prefLabel "Emotional stability: very stable"@en ;
+  skos:notation "emotionale-stabilitaet-sehr-stabil" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-emotionale-stabilitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-herausforderungen> a skos:Concept ;
+  skos:prefLabel "Umgang mit Herausforderungen"@de ;
+  skos:prefLabel "Dealing with challenges"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/herausforderungen-vermeidend>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/herausforderungen-anpassungsfaehig>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/herausforderungen-problemloesend> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sozial-emotional> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/herausforderungen-vermeidend> a skos:Concept ;
+  skos:prefLabel "Umgang mit Herausforderungen: vermeidend"@de ;
+  skos:prefLabel "Dealing with challenges: avoidant"@en ;
+  skos:notation "herausforderungen-vermeidend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-herausforderungen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/herausforderungen-anpassungsfaehig> a skos:Concept ;
+  skos:prefLabel "Umgang mit Herausforderungen: anpassungsfähig"@de ;
+  skos:prefLabel "Dealing with challenges: adaptable"@en ;
+  skos:notation "herausforderungen-anpassungsfaehig" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-herausforderungen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/herausforderungen-problemloesend> a skos:Concept ;
+  skos:prefLabel "Umgang mit Herausforderungen: aktiv problemlösend"@de ;
+  skos:prefLabel "Dealing with challenges: actively solving problems"@en ;
+  skos:notation "herausforderungen-problemloesend" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-herausforderungen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sprache-kultur> a skos:Concept ;
+  skos:prefLabel "Sprach- und Kulturmerkmale"@de ;
+  skos:prefLabel "Language and cultural characteristics"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-sprachkompetenz>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-ausdrucksfaehigkeit>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-kultureller-hintergrund> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-sprachkompetenz> a skos:Concept ;
+  skos:prefLabel "Sprachkompetenz (Unterrichtssprache / Fachsprache)"@de ;
+  skos:prefLabel "Language proficiency (language of instruction / academic language)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/sprachkompetenz-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/sprachkompetenz-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/sprachkompetenz-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sprache-kultur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/sprachkompetenz-gering> a skos:Concept ;
+  skos:prefLabel "Sprachkompetenz (Unterrichtssprache / Fachsprache): gering"@de ;
+  skos:prefLabel "Language proficiency (language of instruction / academic language): low"@en ;
+  skos:notation "sprachkompetenz-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-sprachkompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/sprachkompetenz-mittel> a skos:Concept ;
+  skos:prefLabel "Sprachkompetenz (Unterrichtssprache / Fachsprache): mittel"@de ;
+  skos:prefLabel "Language proficiency (language of instruction / academic language): medium"@en ;
+  skos:notation "sprachkompetenz-mittel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-sprachkompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/sprachkompetenz-hoch> a skos:Concept ;
+  skos:prefLabel "Sprachkompetenz (Unterrichtssprache / Fachsprache): hoch"@de ;
+  skos:prefLabel "Language proficiency (language of instruction / academic language): high"@en ;
+  skos:notation "sprachkompetenz-hoch" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-sprachkompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-ausdrucksfaehigkeit> a skos:Concept ;
+  skos:prefLabel "Ausdrucksfähigkeit"@de ;
+  skos:prefLabel "Ability to express oneself"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/ausdrucksfaehigkeit-eingeschraenkt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/ausdrucksfaehigkeit-angemessen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/ausdrucksfaehigkeit-differenziert> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sprache-kultur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/ausdrucksfaehigkeit-eingeschraenkt> a skos:Concept ;
+  skos:prefLabel "Ausdrucksfähigkeit: eingeschränkt"@de ;
+  skos:prefLabel "Ability to express oneself: limited"@en ;
+  skos:notation "ausdrucksfaehigkeit-eingeschraenkt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-ausdrucksfaehigkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/ausdrucksfaehigkeit-angemessen> a skos:Concept ;
+  skos:prefLabel "Ausdrucksfähigkeit: angemessen"@de ;
+  skos:prefLabel "Ability to express oneself: adequate"@en ;
+  skos:notation "ausdrucksfaehigkeit-angemessen" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-ausdrucksfaehigkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/ausdrucksfaehigkeit-differenziert> a skos:Concept ;
+  skos:prefLabel "Ausdrucksfähigkeit: differenziert"@de ;
+  skos:prefLabel "Ability to express oneself: nuanced"@en ;
+  skos:notation "ausdrucksfaehigkeit-differenziert" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-ausdrucksfaehigkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-kultureller-hintergrund> a skos:Concept ;
+  skos:prefLabel "Kultureller Hintergrund / Migrationserfahrungen"@de ;
+  skos:prefLabel "Cultural background / experience of migration"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kultureller-hintergrund-neu>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kultureller-hintergrund-teilweise>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kultureller-hintergrund-vertraut> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-sprache-kultur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kultureller-hintergrund-neu> a skos:Concept ;
+  skos:prefLabel "Kultureller Hintergrund / Migrationserfahrungen: neu in der aktuellen Lernkultur"@de ;
+  skos:prefLabel "Cultural background / experience of migration: new to the current learning culture"@en ;
+  skos:notation "kultureller-hintergrund-neu" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-kultureller-hintergrund> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kultureller-hintergrund-teilweise> a skos:Concept ;
+  skos:prefLabel "Kultureller Hintergrund / Migrationserfahrungen: teilweise vertraut"@de ;
+  skos:prefLabel "Cultural background / experience of migration: partly familiar"@en ;
+  skos:notation "kultureller-hintergrund-teilweise" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-kultureller-hintergrund> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kultureller-hintergrund-vertraut> a skos:Concept ;
+  skos:prefLabel "Kultureller Hintergrund / Migrationserfahrungen: mit der Lernkultur vertraut"@de ;
+  skos:prefLabel "Cultural background / experience of migration: familiar with the learning culture"@en ;
+  skos:notation "kultureller-hintergrund-vertraut" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-kultureller-hintergrund> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-organisatorisch> a skos:Concept ;
+  skos:prefLabel "Organisatorische und ressourcenseitige Faktoren"@de ;
+  skos:prefLabel "Organizational and resource-related factors"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziooekonomisch>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-zeitliche-verfuegbarkeit>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernressourcen> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziooekonomisch> a skos:Concept ;
+  skos:prefLabel "Sozioökonomische Ressourcen"@de ;
+  skos:prefLabel "Socioeconomic resources"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziooekonomisch-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziooekonomisch-durchschnittlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziooekonomisch-umfangreich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-organisatorisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziooekonomisch-gering> a skos:Concept ;
+  skos:prefLabel "Sozioökonomische Ressourcen: gering"@de ;
+  skos:prefLabel "Socioeconomic resources: low"@en ;
+  skos:notation "soziooekonomisch-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziooekonomisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziooekonomisch-durchschnittlich> a skos:Concept ;
+  skos:prefLabel "Sozioökonomische Ressourcen: durchschnittlich"@de ;
+  skos:prefLabel "Socioeconomic resources: average"@en ;
+  skos:notation "soziooekonomisch-durchschnittlich" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziooekonomisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/soziooekonomisch-umfangreich> a skos:Concept ;
+  skos:prefLabel "Sozioökonomische Ressourcen: umfangreich"@de ;
+  skos:prefLabel "Socioeconomic resources: extensive"@en ;
+  skos:notation "soziooekonomisch-umfangreich" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-soziooekonomisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-zeitliche-verfuegbarkeit> a skos:Concept ;
+  skos:prefLabel "Zeitliche Verfügbarkeit / Lerntempo"@de ;
+  skos:prefLabel "Available time / learning pace"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/zeitliche-verfuegbarkeit-eingeschraenkt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/zeitliche-verfuegbarkeit-durchschnittlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/zeitliche-verfuegbarkeit-flexibel> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-organisatorisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/zeitliche-verfuegbarkeit-eingeschraenkt> a skos:Concept ;
+  skos:prefLabel "Zeitliche Verfügbarkeit / Lerntempo: eingeschränkt"@de ;
+  skos:prefLabel "Available time / learning pace: limited"@en ;
+  skos:notation "zeitliche-verfuegbarkeit-eingeschraenkt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-zeitliche-verfuegbarkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/zeitliche-verfuegbarkeit-durchschnittlich> a skos:Concept ;
+  skos:prefLabel "Zeitliche Verfügbarkeit / Lerntempo: durchschnittlich"@de ;
+  skos:prefLabel "Available time / learning pace: average"@en ;
+  skos:notation "zeitliche-verfuegbarkeit-durchschnittlich" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-zeitliche-verfuegbarkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/zeitliche-verfuegbarkeit-flexibel> a skos:Concept ;
+  skos:prefLabel "Zeitliche Verfügbarkeit / Lerntempo: flexibel"@de ;
+  skos:prefLabel "Available time / learning pace: flexible"@en ;
+  skos:notation "zeitliche-verfuegbarkeit-flexibel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-zeitliche-verfuegbarkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernressourcen> a skos:Concept ;
+  skos:prefLabel "Verfügbarkeit von Lernressourcen"@de ;
+  skos:prefLabel "Availability of learning resources"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernressourcen-begrenzt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernressourcen-ausreichend>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernressourcen-vielfaeltig> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-organisatorisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernressourcen-begrenzt> a skos:Concept ;
+  skos:prefLabel "Verfügbarkeit von Lernressourcen: begrenzt"@de ;
+  skos:prefLabel "Availability of learning resources: limited"@en ;
+  skos:notation "lernressourcen-begrenzt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernressourcen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernressourcen-ausreichend> a skos:Concept ;
+  skos:prefLabel "Verfügbarkeit von Lernressourcen: ausreichend"@de ;
+  skos:prefLabel "Availability of learning resources: sufficient"@en ;
+  skos:notation "lernressourcen-ausreichend" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernressourcen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/lernressourcen-vielfaeltig> a skos:Concept ;
+  skos:prefLabel "Verfügbarkeit von Lernressourcen: vielfältig"@de ;
+  skos:prefLabel "Availability of learning resources: varied"@en ;
+  skos:notation "lernressourcen-vielfaeltig" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-lernressourcen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-technologisch> a skos:Concept ;
+  skos:prefLabel "Technologische und methodische Kompetenzen"@de ;
+  skos:prefLabel "Technological and methodological skills"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-tech-kompetenz>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methodenkompetenz> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-tech-kompetenz> a skos:Concept ;
+  skos:prefLabel "Technologische Kompetenz (Medienkompetenz)"@de ;
+  skos:prefLabel "Technological competence (media literacy)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/tech-kompetenz-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/tech-kompetenz-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/tech-kompetenz-hoch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-technologisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/tech-kompetenz-gering> a skos:Concept ;
+  skos:prefLabel "Technologische Kompetenz (Medienkompetenz): gering"@de ;
+  skos:prefLabel "Technological competence (media literacy): low"@en ;
+  skos:notation "tech-kompetenz-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-tech-kompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/tech-kompetenz-mittel> a skos:Concept ;
+  skos:prefLabel "Technologische Kompetenz (Medienkompetenz): mittel"@de ;
+  skos:prefLabel "Technological competence (media literacy): medium"@en ;
+  skos:notation "tech-kompetenz-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-tech-kompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/tech-kompetenz-hoch> a skos:Concept ;
+  skos:prefLabel "Technologische Kompetenz (Medienkompetenz): hoch"@de ;
+  skos:prefLabel "Technological competence (media literacy): high"@en ;
+  skos:notation "tech-kompetenz-hoch" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-tech-kompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methodenkompetenz> a skos:Concept ;
+  skos:prefLabel "Methodenkompetenz"@de ;
+  skos:prefLabel "Methodological competence"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methodenkompetenz-gering>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methodenkompetenz-mittel>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/methodenkompetenz-stark> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-technologisch> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methodenkompetenz-gering> a skos:Concept ;
+  skos:prefLabel "Methodenkompetenz: gering ausgeprägt"@de ;
+  skos:prefLabel "Methodological competence: weakly developed"@en ;
+  skos:notation "methodenkompetenz-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methodenkompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methodenkompetenz-mittel> a skos:Concept ;
+  skos:prefLabel "Methodenkompetenz: mittel ausgeprägt"@de ;
+  skos:prefLabel "Methodological competence: moderately developed"@en ;
+  skos:notation "methodenkompetenz-mittel" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methodenkompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/methodenkompetenz-stark> a skos:Concept ;
+  skos:prefLabel "Methodenkompetenz: stark ausgeprägt"@de ;
+  skos:prefLabel "Methodological competence: strongly developed"@en ;
+  skos:notation "methodenkompetenz-stark" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-methodenkompetenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-physisch-gesundheitlich> a skos:Concept ;
+  skos:prefLabel "Physische und gesundheitliche Aspekte"@de ;
+  skos:prefLabel "Physical and health aspects"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-gesundheitsstatus>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-psychische-gesundheit> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-gesundheitsstatus> a skos:Concept ;
+  skos:prefLabel "Gesundheitsstatus / körperliche Verfassung"@de ;
+  skos:prefLabel "Health status / physical condition"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/gesundheitsstatus-stabil>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/gesundheitsstatus-gelegentlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/gesundheitsstatus-chronisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-physisch-gesundheitlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/gesundheitsstatus-stabil> a skos:Concept ;
+  skos:prefLabel "Gesundheitsstatus / körperliche Verfassung: stabil"@de ;
+  skos:prefLabel "Health status / physical condition: stable"@en ;
+  skos:notation "gesundheitsstatus-stabil" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-gesundheitsstatus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/gesundheitsstatus-gelegentlich> a skos:Concept ;
+  skos:prefLabel "Gesundheitsstatus / körperliche Verfassung: gelegentliche Einschränkungen"@de ;
+  skos:prefLabel "Health status / physical condition: occasional limitations"@en ;
+  skos:notation "gesundheitsstatus-gelegentlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-gesundheitsstatus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/gesundheitsstatus-chronisch> a skos:Concept ;
+  skos:prefLabel "Gesundheitsstatus / körperliche Verfassung: chronische Beeinträchtigung"@de ;
+  skos:prefLabel "Health status / physical condition: chronic impairment"@en ;
+  skos:notation "gesundheitsstatus-chronisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-gesundheitsstatus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-psychische-gesundheit> a skos:Concept ;
+  skos:prefLabel "Psychische Gesundheit"@de ;
+  skos:prefLabel "Mental health"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/psychische-gesundheit-ausgeglichen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/psychische-gesundheit-gelegentlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/psychische-gesundheit-haeufig> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-physisch-gesundheitlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/psychische-gesundheit-ausgeglichen> a skos:Concept ;
+  skos:prefLabel "Psychische Gesundheit: ausgeglichen"@de ;
+  skos:prefLabel "Mental health: balanced"@en ;
+  skos:notation "psychische-gesundheit-ausgeglichen" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-psychische-gesundheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/psychische-gesundheit-gelegentlich> a skos:Concept ;
+  skos:prefLabel "Psychische Gesundheit: gelegentlich belastet"@de ;
+  skos:prefLabel "Mental health: occasionally under strain"@en ;
+  skos:notation "psychische-gesundheit-gelegentlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-psychische-gesundheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/psychische-gesundheit-haeufig> a skos:Concept ;
+  skos:prefLabel "Psychische Gesundheit: häufig belastet"@de ;
+  skos:prefLabel "Mental health: frequently under strain"@en ;
+  skos:notation "psychische-gesundheit-haeufig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-psychische-gesundheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> a skos:Concept ;
+  skos:prefLabel "(Sonder-)Förderbedarf (KMK-Kategorien)"@de ;
+  skos:prefLabel "(Special) educational needs (KMK categories)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-lernen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sprache>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-emotional-sozial>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-geistig>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-koerperlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-hoeren>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sehen>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-autismus> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-lernen> a skos:Concept ;
+  skos:prefLabel "Lernen"@de ;
+  skos:prefLabel "Learning"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-lernen-kein>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-lernen-leicht>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-lernen-umfassend> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-lernen-kein> a skos:Concept ;
+  skos:prefLabel "Lernen: kein Förderbedarf"@de ;
+  skos:prefLabel "Learning: no special educational needs"@en ;
+  skos:notation "foerderbedarf-lernen-kein" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-lernen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-lernen-leicht> a skos:Concept ;
+  skos:prefLabel "Lernen: leichter Förderbedarf"@de ;
+  skos:prefLabel "Learning: mild special educational needs"@en ;
+  skos:notation "foerderbedarf-lernen-leicht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-lernen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-lernen-umfassend> a skos:Concept ;
+  skos:prefLabel "Lernen: umfassender Förderbedarf"@de ;
+  skos:prefLabel "Learning: extensive special educational needs"@en ;
+  skos:notation "foerderbedarf-lernen-umfassend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-lernen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sprache> a skos:Concept ;
+  skos:prefLabel "Sprache"@de ;
+  skos:prefLabel "Language"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sprache-keine>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sprache-gelegentlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sprache-erheblich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sprache-keine> a skos:Concept ;
+  skos:prefLabel "Sprache: keine Einschränkungen"@de ;
+  skos:prefLabel "Language: no limitations"@en ;
+  skos:notation "foerderbedarf-sprache-keine" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sprache> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sprache-gelegentlich> a skos:Concept ;
+  skos:prefLabel "Sprache: gelegentliche Schwierigkeiten"@de ;
+  skos:prefLabel "Language: occasional difficulties"@en ;
+  skos:notation "foerderbedarf-sprache-gelegentlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sprache> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sprache-erheblich> a skos:Concept ;
+  skos:prefLabel "Sprache: erhebliche Schwierigkeiten"@de ;
+  skos:prefLabel "Language: considerable difficulties"@en ;
+  skos:notation "foerderbedarf-sprache-erheblich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sprache> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-emotional-sozial> a skos:Concept ;
+  skos:prefLabel "Emotionale und soziale Entwicklung"@de ;
+  skos:prefLabel "Emotional and social development"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-emotional-sozial-unauffaellig>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-emotional-sozial-gelegentlich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-emotional-sozial-deutlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-emotional-sozial-unauffaellig> a skos:Concept ;
+  skos:prefLabel "Emotionale und soziale Entwicklung: unauffällig"@de ;
+  skos:prefLabel "Emotional and social development: no particular needs"@en ;
+  skos:notation "foerderbedarf-emotional-sozial-unauffaellig" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-emotional-sozial> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-emotional-sozial-gelegentlich> a skos:Concept ;
+  skos:prefLabel "Emotionale und soziale Entwicklung: gelegentliche Herausforderungen"@de ;
+  skos:prefLabel "Emotional and social development: occasional challenges"@en ;
+  skos:notation "foerderbedarf-emotional-sozial-gelegentlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-emotional-sozial> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-emotional-sozial-deutlich> a skos:Concept ;
+  skos:prefLabel "Emotionale und soziale Entwicklung: deutlicher Unterstützungsbedarf"@de ;
+  skos:prefLabel "Emotional and social development: clear need for support"@en ;
+  skos:notation "foerderbedarf-emotional-sozial-deutlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-emotional-sozial> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-geistig> a skos:Concept ;
+  skos:prefLabel "Geistige Entwicklung"@de ;
+  skos:prefLabel "Intellectual development"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-geistig-normbereich>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-geistig-leicht>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-geistig-deutlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-geistig-normbereich> a skos:Concept ;
+  skos:prefLabel "Geistige Entwicklung: im Normbereich"@de ;
+  skos:prefLabel "Intellectual development: within the normal range"@en ;
+  skos:notation "foerderbedarf-geistig-normbereich" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-geistig> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-geistig-leicht> a skos:Concept ;
+  skos:prefLabel "Geistige Entwicklung: leichte Einschränkungen"@de ;
+  skos:prefLabel "Intellectual development: mild limitations"@en ;
+  skos:notation "foerderbedarf-geistig-leicht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-geistig> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-geistig-deutlich> a skos:Concept ;
+  skos:prefLabel "Geistige Entwicklung: deutliche Einschränkungen"@de ;
+  skos:prefLabel "Intellectual development: significant limitations"@en ;
+  skos:notation "foerderbedarf-geistig-deutlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-geistig> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-koerperlich> a skos:Concept ;
+  skos:prefLabel "Körperliche / motorische Entwicklung"@de ;
+  skos:prefLabel "Physical / motor development"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-koerperlich-uneingeschraenkt>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-koerperlich-leicht>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-koerperlich-deutlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-koerperlich-uneingeschraenkt> a skos:Concept ;
+  skos:prefLabel "Körperliche / motorische Entwicklung: uneingeschränkt"@de ;
+  skos:prefLabel "Physical / motor development: no limitations"@en ;
+  skos:notation "foerderbedarf-koerperlich-uneingeschraenkt" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-koerperlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-koerperlich-leicht> a skos:Concept ;
+  skos:prefLabel "Körperliche / motorische Entwicklung: leichte Beeinträchtigungen"@de ;
+  skos:prefLabel "Physical / motor development: mild impairments"@en ;
+  skos:notation "foerderbedarf-koerperlich-leicht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-koerperlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-koerperlich-deutlich> a skos:Concept ;
+  skos:prefLabel "Körperliche / motorische Entwicklung: deutliche Beeinträchtigungen"@de ;
+  skos:prefLabel "Physical / motor development: significant impairments"@en ;
+  skos:notation "foerderbedarf-koerperlich-deutlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-koerperlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-hoeren> a skos:Concept ;
+  skos:prefLabel "Hören"@de ;
+  skos:prefLabel "Hearing"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-hoeren-keine>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-hoeren-beeintraechtigung>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-hoeren-taub> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-hoeren-keine> a skos:Concept ;
+  skos:prefLabel "Hören: keine Einschränkungen"@de ;
+  skos:prefLabel "Hearing: no limitations"@en ;
+  skos:notation "foerderbedarf-hoeren-keine" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-hoeren> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-hoeren-beeintraechtigung> a skos:Concept ;
+  skos:prefLabel "Hören: Hörbeeinträchtigung"@de ;
+  skos:prefLabel "Hearing: hearing impairment"@en ;
+  skos:notation "foerderbedarf-hoeren-beeintraechtigung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-hoeren> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-hoeren-taub> a skos:Concept ;
+  skos:prefLabel "Hören: taub"@de ;
+  skos:prefLabel "Hearing: deaf"@en ;
+  skos:notation "foerderbedarf-hoeren-taub" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-hoeren> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sehen> a skos:Concept ;
+  skos:prefLabel "Sehen"@de ;
+  skos:prefLabel "Vision"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sehen-keine>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sehen-leicht>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sehen-deutlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sehen-keine> a skos:Concept ;
+  skos:prefLabel "Sehen: keine Einschränkungen"@de ;
+  skos:prefLabel "Vision: no limitations"@en ;
+  skos:notation "foerderbedarf-sehen-keine" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sehen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sehen-leicht> a skos:Concept ;
+  skos:prefLabel "Sehen: leichte Sehbeeinträchtigung"@de ;
+  skos:prefLabel "Vision: mild visual impairment"@en ;
+  skos:notation "foerderbedarf-sehen-leicht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sehen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-sehen-deutlich> a skos:Concept ;
+  skos:prefLabel "Sehen: deutliche Sehbeeinträchtigung"@de ;
+  skos:prefLabel "Vision: significant visual impairment"@en ;
+  skos:notation "foerderbedarf-sehen-deutlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-sehen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-autismus> a skos:Concept ;
+  skos:prefLabel "Autismus"@de ;
+  skos:prefLabel "Autism"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-autismus-nicht>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-autismus-leicht>, <https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-autismus-deutlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/bereich-foerderbedarf> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-autismus-nicht> a skos:Concept ;
+  skos:prefLabel "Autismus: nicht diagnostiziert"@de ;
+  skos:prefLabel "Autism: not diagnosed"@en ;
+  skos:notation "foerderbedarf-autismus-nicht" ;
+  skos:scopeNote "Regelfall, für den die App keine Anpassung vorschlägt."@de ;
+  skos:scopeNote "Regular case for which the app does not suggest an adaptation."@en ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-autismus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-autismus-leicht> a skos:Concept ;
+  skos:prefLabel "Autismus: leichte Ausprägung"@de ;
+  skos:prefLabel "Autism: mild form"@en ;
+  skos:notation "foerderbedarf-autismus-leicht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-autismus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/teilgruppe/foerderbedarf-autismus-deutlich> a skos:Concept ;
+  skos:prefLabel "Autismus: deutliche Ausprägung"@de ;
+  skos:prefLabel "Autism: pronounced form"@en ;
+  skos:notation "foerderbedarf-autismus-deutlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/teilgruppe/kategorie-foerderbedarf-autismus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/teilgruppe/> .

@@ -1,0 +1,1570 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/> a skos:ConceptScheme ;
+  dct:title "Hilfen und Anpassungen (Binnendifferenzierung)"@de ;
+  dct:title "Support measures and adaptations (differentiated instruction)"@en ;
+  dct:description "Maßnahmen, mit denen der Szenariobaukasten eine Stunde an Teilgruppen anpasst."@de ;
+  dct:description "Measures the Szenariobaukasten uses to adapt a lesson to subgroups."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  owl:versionInfo "4.1.0" ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/hilfe/" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-inhalte>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernmaterialien>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-methoden>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-sozialformen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernzeit>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernumgebung> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele> a skos:Concept ;
+  skos:prefLabel "Lernziele & Leistungsniveaus"@de ;
+  skos:prefLabel "Learning goals & performance levels"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen> a skos:Concept ;
+  skos:prefLabel "Zieltypen"@de ;
+  skos:prefLabel "Types of goals"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-minimal>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-standard>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-erweitert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-wahlpflicht>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-individuell> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-minimal> a skos:Concept ;
+  skos:prefLabel "Minimalziele"@de ;
+  skos:prefLabel "Minimum goals"@en ;
+  skos:notation "zieltypen-minimal" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-standard> a skos:Concept ;
+  skos:prefLabel "Standardziele"@de ;
+  skos:prefLabel "Standard goals"@en ;
+  skos:notation "zieltypen-standard" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-erweitert> a skos:Concept ;
+  skos:prefLabel "Erweiterte Ziele"@de ;
+  skos:prefLabel "Extended goals"@en ;
+  skos:notation "zieltypen-erweitert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-wahlpflicht> a skos:Concept ;
+  skos:prefLabel "Wahlpflichtziele"@de ;
+  skos:prefLabel "Required elective goals"@en ;
+  skos:notation "zieltypen-wahlpflicht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zieltypen-individuell> a skos:Concept ;
+  skos:prefLabel "Individuell vereinbarte Ziele"@de ;
+  skos:prefLabel "Individually agreed goals"@en ;
+  skos:notation "zieltypen-individuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zieltypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau> a skos:Concept ;
+  skos:prefLabel "Zielniveau"@de ;
+  skos:prefLabel "Goal level"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-grundlegend>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-mittel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-hoch>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-gestuft>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-individuell> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-grundlegend> a skos:Concept ;
+  skos:prefLabel "Grundlegende Anforderungen"@de ;
+  skos:prefLabel "Basic requirements"@en ;
+  skos:notation "zielniveau-grundlegend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-mittel> a skos:Concept ;
+  skos:prefLabel "Mittlere Anforderungen"@de ;
+  skos:prefLabel "Intermediate requirements"@en ;
+  skos:notation "zielniveau-mittel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-hoch> a skos:Concept ;
+  skos:prefLabel "Hohe Anforderungen"@de ;
+  skos:prefLabel "High requirements"@en ;
+  skos:notation "zielniveau-hoch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-gestuft> a skos:Concept ;
+  skos:prefLabel "Gestufte Anforderungen (leicht, mittel, schwer)"@de ;
+  skos:prefLabel "Tiered requirements (easy, medium, difficult)"@en ;
+  skos:notation "zielniveau-gestuft" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielniveau-individuell> a skos:Concept ;
+  skos:prefLabel "Individuelle Anforderungsprofile"@de ;
+  skos:prefLabel "Individual requirement profiles"@en ;
+  skos:notation "zielniveau-individuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielniveau> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung> a skos:Concept ;
+  skos:prefLabel "Zielbestimmung"@de ;
+  skos:prefLabel "Goal setting"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-lehrplan>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-dialog>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-selbst>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-analyse> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-lehrkraft> a skos:Concept ;
+  skos:prefLabel "Lehrkraft-definierte Ziele"@de ;
+  skos:prefLabel "Goals defined by the teacher"@en ;
+  skos:notation "zielbestimmung-lehrkraft" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-lehrplan> a skos:Concept ;
+  skos:prefLabel "Ziele aus Lehrplan abgeleitet"@de ;
+  skos:prefLabel "Goals derived from the curriculum"@en ;
+  skos:notation "zielbestimmung-lehrplan" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-dialog> a skos:Concept ;
+  skos:prefLabel "Ziele im Dialog mit Lernenden festgelegt"@de ;
+  skos:prefLabel "Goals set in dialogue with learners"@en ;
+  skos:notation "zielbestimmung-dialog" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-selbst> a skos:Concept ;
+  skos:prefLabel "Selbstgewählte Ziele der Lernenden"@de ;
+  skos:prefLabel "Goals chosen by the learners themselves"@en ;
+  skos:notation "zielbestimmung-selbst" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zielbestimmung-analyse> a skos:Concept ;
+  skos:prefLabel "Ziele basierend auf individueller Lernstandsanalyse"@de ;
+  skos:prefLabel "Goals based on an individual analysis of learning progress"@en ;
+  skos:notation "zielbestimmung-analyse" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zielbestimmung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich> a skos:Concept ;
+  skos:prefLabel "Kompetenzfokus (fachlich/überfachlich)"@de ;
+  skos:prefLabel "Competency focus (subject-specific/cross-curricular)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-fachwissen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-anwendung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-kommunikation>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-selbststaendig>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-sozial> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-fachwissen> a skos:Concept ;
+  skos:prefLabel "Fachwissen"@de ;
+  skos:prefLabel "Subject knowledge"@en ;
+  skos:notation "kompetenzfokus-fachlich-fachwissen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-anwendung> a skos:Concept ;
+  skos:prefLabel "Anwendung und Problemlösung"@de ;
+  skos:prefLabel "Application and problem solving"@en ;
+  skos:notation "kompetenzfokus-fachlich-anwendung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-kommunikation> a skos:Concept ;
+  skos:prefLabel "Kommunikation und Präsentation"@de ;
+  skos:prefLabel "Communication and presentation"@en ;
+  skos:notation "kompetenzfokus-fachlich-kommunikation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-selbststaendig> a skos:Concept ;
+  skos:prefLabel "Selbstständiges Lernen"@de ;
+  skos:prefLabel "Independent learning"@en ;
+  skos:notation "kompetenzfokus-fachlich-selbststaendig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-fachlich-sozial> a skos:Concept ;
+  skos:prefLabel "Soziale Kompetenzen"@de ;
+  skos:prefLabel "Social skills"@en ;
+  skos:notation "kompetenzfokus-fachlich-sozial" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-fachlich> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> a skos:Concept ;
+  skos:prefLabel "Kompetenzfokus (kognitiver Anforderungsbereich)"@de ;
+  skos:prefLabel "Competency focus (level of cognitive demand)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-reproduktion>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-reorganisation>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-transfer>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-problemloesung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-kreation> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernziele> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-reproduktion> a skos:Concept ;
+  skos:prefLabel "Reproduktion (Wiedergabe von Wissen)"@de ;
+  skos:prefLabel "Reproduction (recalling knowledge)"@en ;
+  skos:notation "kompetenzfokus-kognitiv-reproduktion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-reorganisation> a skos:Concept ;
+  skos:prefLabel "Reorganisation (Umstrukturieren, Ordnen)"@de ;
+  skos:prefLabel "Reorganization (restructuring, ordering)"@en ;
+  skos:notation "kompetenzfokus-kognitiv-reorganisation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-transfer> a skos:Concept ;
+  skos:prefLabel "Transfer (Übertragen auf neue Kontexte)"@de ;
+  skos:prefLabel "Transfer (applying to new contexts)"@en ;
+  skos:notation "kompetenzfokus-kognitiv-transfer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-problemloesung> a skos:Concept ;
+  skos:prefLabel "Problemlösung (Entwicklung eigener Lösungswege)"@de ;
+  skos:prefLabel "Problem solving (developing one's own solution paths)"@en ;
+  skos:notation "kompetenzfokus-kognitiv-problemloesung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kompetenzfokus-kognitiv-kreation> a skos:Concept ;
+  skos:prefLabel "Kreation/Synthese (Eigene Ideen entwickeln, Neues schaffen)"@de ;
+  skos:prefLabel "Creation/synthesis (developing one's own ideas, creating something new)"@en ;
+  skos:notation "kompetenzfokus-kognitiv-kreation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-kompetenzfokus-kognitiv> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-inhalte> a skos:Concept ;
+  skos:prefLabel "Inhalte und Themen"@de ;
+  skos:prefLabel "Content and topics"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-interessengeleitet> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl> a skos:Concept ;
+  skos:prefLabel "Thematische Wahlmöglichkeit"@de ;
+  skos:prefLabel "Choice of topics"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-kern>, <https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-erweiterung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-individuell>, <https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-faecheruebergreifend>, <https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-aktuell> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-inhalte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-kern> a skos:Concept ;
+  skos:prefLabel "Kernthemen (verbindlich für alle)"@de ;
+  skos:prefLabel "Core topics (compulsory for all)"@en ;
+  skos:notation "themenwahl-kern" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-erweiterung> a skos:Concept ;
+  skos:prefLabel "Erweiterungsthemen zur Auswahl"@de ;
+  skos:prefLabel "Optional extension topics"@en ;
+  skos:notation "themenwahl-erweiterung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-individuell> a skos:Concept ;
+  skos:prefLabel "Individuelle Themenwahl nach Interesse"@de ;
+  skos:prefLabel "Individual choice of topic by interest"@en ;
+  skos:notation "themenwahl-individuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-faecheruebergreifend> a skos:Concept ;
+  skos:prefLabel "Fächerübergreifende Themenauswahl"@de ;
+  skos:prefLabel "Cross-curricular choice of topics"@en ;
+  skos:notation "themenwahl-faecheruebergreifend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/themenwahl-aktuell> a skos:Concept ;
+  skos:prefLabel "Aktuelle gesellschaftliche Fragestellungen"@de ;
+  skos:prefLabel "Current social issues"@en ;
+  skos:notation "themenwahl-aktuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-themenwahl> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte> a skos:Concept ;
+  skos:prefLabel "Inhaltliche Schwerpunkte"@de ;
+  skos:prefLabel "Content focus"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-grundlagen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-vertiefung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-spezial>, <https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-praktisch>, <https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-theoretisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-inhalte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-grundlagen> a skos:Concept ;
+  skos:prefLabel "Grundlagen verstehen"@de ;
+  skos:prefLabel "Understanding the basics"@en ;
+  skos:notation "schwerpunkte-grundlagen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-vertiefung> a skos:Concept ;
+  skos:prefLabel "Vertiefung in bestimmten Bereichen"@de ;
+  skos:prefLabel "In-depth study of specific areas"@en ;
+  skos:notation "schwerpunkte-vertiefung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-spezial> a skos:Concept ;
+  skos:prefLabel "Spezialgebiete für interessierte Lernende"@de ;
+  skos:prefLabel "Special fields for interested learners"@en ;
+  skos:notation "schwerpunkte-spezial" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-praktisch> a skos:Concept ;
+  skos:prefLabel "Fokus auf praktische Anwendungen"@de ;
+  skos:prefLabel "Focus on practical applications"@en ;
+  skos:notation "schwerpunkte-praktisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/schwerpunkte-theoretisch> a skos:Concept ;
+  skos:prefLabel "Fokus auf theoretische Grundlagen"@de ;
+  skos:prefLabel "Focus on theoretical foundations"@en ;
+  skos:notation "schwerpunkte-theoretisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-schwerpunkte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite> a skos:Concept ;
+  skos:prefLabel "Thematische Tiefe und Breite"@de ;
+  skos:prefLabel "Depth and breadth of topics"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-ueberblick>, <https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-tief>, <https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-theorie-praxis>, <https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-schluesselkonzepte>, <https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-umfassend> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-inhalte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-ueberblick> a skos:Concept ;
+  skos:prefLabel "Überblick über viele Themen (breites Basiswissen)"@de ;
+  skos:prefLabel "Overview of many topics (broad basic knowledge)"@en ;
+  skos:notation "tiefe-breite-ueberblick" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-tief> a skos:Concept ;
+  skos:prefLabel "Tiefere Einblicke in wenige Themen (intensive Auseinandersetzung)"@de ;
+  skos:prefLabel "Deeper insight into a few topics (intensive engagement)"@en ;
+  skos:notation "tiefe-breite-tief" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-theorie-praxis> a skos:Concept ;
+  skos:prefLabel "Verbindung von Theorie und Praxis"@de ;
+  skos:prefLabel "Linking theory and practice"@en ;
+  skos:notation "tiefe-breite-theorie-praxis" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-schluesselkonzepte> a skos:Concept ;
+  skos:prefLabel "Fokus auf Schlüsselkonzepte"@de ;
+  skos:prefLabel "Focus on key concepts"@en ;
+  skos:notation "tiefe-breite-schluesselkonzepte" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/tiefe-breite-umfassend> a skos:Concept ;
+  skos:prefLabel "Umfassende Behandlung eines Themas"@de ;
+  skos:prefLabel "Comprehensive treatment of one topic"@en ;
+  skos:notation "tiefe-breite-umfassend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-tiefe-breite> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-interessengeleitet> a skos:Concept ;
+  skos:prefLabel "Interessengeleitete Themenwahl"@de ;
+  skos:prefLabel "Interest-led choice of topics"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/interessengeleitet-lebenswelt>, <https://w3id.org/szenariobaukasten/vocab/hilfe/interessengeleitet-persoenlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/interessengeleitet-gesellschaft> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-inhalte> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/interessengeleitet-lebenswelt> a skos:Concept ;
+  skos:prefLabel "Themen mit Bezug zur Lebenswelt der Schüler"@de ;
+  skos:prefLabel "Topics related to the students' everyday lives"@en ;
+  skos:notation "interessengeleitet-lebenswelt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-interessengeleitet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/interessengeleitet-persoenlich> a skos:Concept ;
+  skos:prefLabel "Wahlmöglichkeiten für persönlich relevante Themen"@de ;
+  skos:prefLabel "Options for personally relevant topics"@en ;
+  skos:notation "interessengeleitet-persoenlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-interessengeleitet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/interessengeleitet-gesellschaft> a skos:Concept ;
+  skos:prefLabel "Einbinden aktueller gesellschaftlicher Themen in den Lernstoff"@de ;
+  skos:prefLabel "Integrating current social topics into the subject matter"@en ;
+  skos:notation "interessengeleitet-gesellschaft" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-interessengeleitet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben> a skos:Concept ;
+  skos:prefLabel "Aufgaben"@de ;
+  skos:prefLabel "Tasks"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-umfang>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-offenheit>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-modifikation> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet> a skos:Concept ;
+  skos:prefLabel "Komplexität und Schwierigkeitsgrad"@de ;
+  skos:prefLabel "Complexity and level of difficulty"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-grundlegend>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-mittel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-hoch>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-gestuft> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-grundlegend> a skos:Concept ;
+  skos:prefLabel "Aufgaben mit grundlegenden Anforderungen"@de ;
+  skos:prefLabel "Tasks with basic requirements"@en ;
+  skos:notation "komplexitaet-grundlegend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-mittel> a skos:Concept ;
+  skos:prefLabel "Aufgaben mit mittleren Anforderungen"@de ;
+  skos:prefLabel "Tasks with intermediate requirements"@en ;
+  skos:notation "komplexitaet-mittel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-hoch> a skos:Concept ;
+  skos:prefLabel "Aufgaben mit hohen Anforderungen"@de ;
+  skos:prefLabel "Tasks with high requirements"@en ;
+  skos:notation "komplexitaet-hoch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-gestuft> a skos:Concept ;
+  skos:prefLabel "Gestufte Aufgaben (leicht, mittel, schwer)"@de ;
+  skos:prefLabel "Tiered tasks (easy, medium, difficult)"@en ;
+  skos:notation "komplexitaet-gestuft" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-umfang> a skos:Concept ;
+  skos:prefLabel "Umfang und Anzahl"@de ;
+  skos:prefLabel "Scope and number"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/umfang-reduziert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/umfang-regulaer>, <https://w3id.org/szenariobaukasten/vocab/hilfe/umfang-erweitert> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/umfang-reduziert> a skos:Concept ;
+  skos:prefLabel "reduzierte Aufgabenzahl/-umfang"@de ;
+  skos:prefLabel "reduced number/scope of tasks"@en ;
+  skos:notation "umfang-reduziert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-umfang> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/umfang-regulaer> a skos:Concept ;
+  skos:prefLabel "reguläre Aufgabenzahl/-umfang"@de ;
+  skos:prefLabel "regular number/scope of tasks"@en ;
+  skos:notation "umfang-regulaer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-umfang> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/umfang-erweitert> a skos:Concept ;
+  skos:prefLabel "zusätzliche/erweiterte Aufgaben/-umfang"@de ;
+  skos:prefLabel "additional/extended tasks or scope"@en ;
+  skos:notation "umfang-erweitert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-umfang> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-offenheit> a skos:Concept ;
+  skos:prefLabel "Offenheitsgrad"@de ;
+  skos:prefLabel "Degree of openness"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-detailliert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-halboffen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-offen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-frei> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-detailliert> a skos:Concept ;
+  skos:prefLabel "Aufgaben mit detaillierten Arbeitsanweisungen (stark gelenkt)"@de ;
+  skos:prefLabel "Tasks with detailed instructions (highly guided)"@en ;
+  skos:notation "offenheit-detailliert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-offenheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-halboffen> a skos:Concept ;
+  skos:prefLabel "Halboffene Aufgaben mit Wahlmöglichkeiten"@de ;
+  skos:prefLabel "Semi-open tasks with options"@en ;
+  skos:notation "offenheit-halboffen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-offenheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-offen> a skos:Concept ;
+  skos:prefLabel "Offene Aufgaben mit selbstständiger Planung"@de ;
+  skos:prefLabel "Open tasks with independent planning"@en ;
+  skos:notation "offenheit-offen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-offenheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/offenheit-frei> a skos:Concept ;
+  skos:prefLabel "Freigebende Aufgaben (hohe Eigenverantwortung, z. B. Projekt)"@de ;
+  skos:prefLabel "Self-directed tasks (high personal responsibility, e.g. a project)"@en ;
+  skos:notation "offenheit-frei" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-offenheit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen> a skos:Concept ;
+  skos:prefLabel "Aufgabentypen"@de ;
+  skos:prefLabel "Task types"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-reproduktion>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-reorganisation>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-transfer>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-problemloesung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-kreativ> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-reproduktion> a skos:Concept ;
+  skos:prefLabel "Reproduktionsaufgaben"@de ;
+  skos:prefLabel "Reproduction tasks"@en ;
+  skos:notation "aufgabentypen-reproduktion" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-reorganisation> a skos:Concept ;
+  skos:prefLabel "Reorganisationsaufgaben"@de ;
+  skos:prefLabel "Reorganization tasks"@en ;
+  skos:notation "aufgabentypen-reorganisation" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-transfer> a skos:Concept ;
+  skos:prefLabel "Transferaufgaben"@de ;
+  skos:prefLabel "Transfer tasks"@en ;
+  skos:notation "aufgabentypen-transfer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-problemloesung> a skos:Concept ;
+  skos:prefLabel "Problemlöseaufgaben"@de ;
+  skos:prefLabel "Problem-solving tasks"@en ;
+  skos:notation "aufgabentypen-problemloesung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aufgabentypen-kreativ> a skos:Concept ;
+  skos:prefLabel "Kreative Aufgaben"@de ;
+  skos:prefLabel "Creative tasks"@en ;
+  skos:notation "aufgabentypen-kreativ" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aufgabentypen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-modifikation> a skos:Concept ;
+  skos:prefLabel "Aufgabenmodifikation"@de ;
+  skos:prefLabel "Task modification"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/modifikation-erwartungen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/modifikation-unterschiedlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/modifikation-hilfe> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-aufgaben> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/modifikation-erwartungen> a skos:Concept ;
+  skos:prefLabel "Gleiche Aufgabe mit unterschiedlichen Erwartungen"@de ;
+  skos:prefLabel "Same task with different expectations"@en ;
+  skos:notation "modifikation-erwartungen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-modifikation> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/modifikation-unterschiedlich> a skos:Concept ;
+  skos:prefLabel "Unterschiedliche Aufgaben zum gleichen Lernziel"@de ;
+  skos:prefLabel "Different tasks for the same learning goal"@en ;
+  skos:notation "modifikation-unterschiedlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-modifikation> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/modifikation-hilfe> a skos:Concept ;
+  skos:prefLabel "Gestufte Hilfestellungen"@de ;
+  skos:prefLabel "Tiered support"@en ;
+  skos:notation "modifikation-hilfe" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-modifikation> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernmaterialien> a skos:Concept ;
+  skos:prefLabel "Lernmaterialien und Medien"@de ;
+  skos:prefLabel "Learning materials and media"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zugaenglichkeit> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate> a skos:Concept ;
+  skos:prefLabel "Medienformate"@de ;
+  skos:prefLabel "Media formats"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-text>, <https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-visuell>, <https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-audiovisuell>, <https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-interaktiv>, <https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-haptisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernmaterialien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-text> a skos:Concept ;
+  skos:prefLabel "Textbasierte Materialien (Bücher, Arbeitsblätter)"@de ;
+  skos:prefLabel "Text-based materials (books, worksheets)"@en ;
+  skos:notation "medienformate-text" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-visuell> a skos:Concept ;
+  skos:prefLabel "Visuelle Medien (Bilder, Grafiken, Diagramme)"@de ;
+  skos:prefLabel "Visual media (images, graphics, diagrams)"@en ;
+  skos:notation "medienformate-visuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-audiovisuell> a skos:Concept ;
+  skos:prefLabel "Audiovisuelle Medien (Videos, Animationen)"@de ;
+  skos:prefLabel "Audiovisual media (videos, animations)"@en ;
+  skos:notation "medienformate-audiovisuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-interaktiv> a skos:Concept ;
+  skos:prefLabel "Interaktive digitale Medien (Apps, Lernspiele)"@de ;
+  skos:prefLabel "Interactive digital media (apps, learning games)"@en ;
+  skos:notation "medienformate-interaktiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/medienformate-haptisch> a skos:Concept ;
+  skos:prefLabel "Haptische Materialien (Modelle, Experimentiermaterial)"@de ;
+  skos:prefLabel "Hands-on materials (models, materials for experiments)"@en ;
+  skos:notation "medienformate-haptisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-medienformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur> a skos:Concept ;
+  skos:prefLabel "Komplexität und Struktur"@de ;
+  skos:prefLabel "Complexity and structure"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-einfach>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-mittel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-anspruchsvoll>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-schritt>, <https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-offen> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernmaterialien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-einfach> a skos:Concept ;
+  skos:prefLabel "Einfache Materialien mit klarer Gliederung"@de ;
+  skos:prefLabel "Simple materials with a clear structure"@en ;
+  skos:notation "komplexitaet-struktur-einfach" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-mittel> a skos:Concept ;
+  skos:prefLabel "Mittlere Komplexität mit unterstützenden Elementen"@de ;
+  skos:prefLabel "Medium complexity with supporting elements"@en ;
+  skos:notation "komplexitaet-struktur-mittel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-anspruchsvoll> a skos:Concept ;
+  skos:prefLabel "Anspruchsvolle Materialien ohne zusätzliche Hilfen"@de ;
+  skos:prefLabel "Demanding materials without additional support"@en ;
+  skos:notation "komplexitaet-struktur-anspruchsvoll" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-schritt> a skos:Concept ;
+  skos:prefLabel "Materialien mit Schritt-für-Schritt-Anleitungen"@de ;
+  skos:prefLabel "Materials with step-by-step instructions"@en ;
+  skos:notation "komplexitaet-struktur-schritt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/komplexitaet-struktur-offen> a skos:Concept ;
+  skos:prefLabel "Materialien mit offenen Aufgaben und wenig Struktur"@de ;
+  skos:prefLabel "Materials with open tasks and little structure"@en ;
+  skos:notation "komplexitaet-struktur-offen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-komplexitaet-struktur> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet> a skos:Concept ;
+  skos:prefLabel "Authentizität vs. Anpassung"@de ;
+  skos:prefLabel "Authenticity vs. adaptation"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-original>, <https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-vereinfacht>, <https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-didaktisch>, <https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-simuliert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-standard> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernmaterialien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-original> a skos:Concept ;
+  skos:prefLabel "Originalmaterialien (z. B. Zeitungstexte)"@de ;
+  skos:prefLabel "Original materials (e.g. newspaper texts)"@en ;
+  skos:notation "authentizitaet-original" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-vereinfacht> a skos:Concept ;
+  skos:prefLabel "Leicht vereinfachte Originalmaterialien"@de ;
+  skos:prefLabel "Slightly simplified original materials"@en ;
+  skos:notation "authentizitaet-vereinfacht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-didaktisch> a skos:Concept ;
+  skos:prefLabel "Didaktisch aufbereitete Lernmaterialien"@de ;
+  skos:prefLabel "Learning materials prepared for teaching"@en ;
+  skos:notation "authentizitaet-didaktisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-simuliert> a skos:Concept ;
+  skos:prefLabel "Simulierte Beispiele (z. B. Rollenspiele)"@de ;
+  skos:prefLabel "Simulated examples (e.g. role plays)"@en ;
+  skos:notation "authentizitaet-simuliert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/authentizitaet-standard> a skos:Concept ;
+  skos:prefLabel "Standardmaterialien"@de ;
+  skos:prefLabel "Standard materials"@en ;
+  skos:notation "authentizitaet-standard" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-authentizitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zugaenglichkeit> a skos:Concept ;
+  skos:prefLabel "Zugänglichkeit (Materialien)"@de ;
+  skos:prefLabel "Accessibility (materials)"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-grossdruck>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-audio>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-mehrsprachig>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-barrierefrei> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernmaterialien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-grossdruck> a skos:Concept ;
+  skos:prefLabel "Materialien in Großdruck oder mit visuellen Hilfen"@de ;
+  skos:prefLabel "Materials in large print or with visual aids"@en ;
+  skos:notation "zugaenglichkeit-grossdruck" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zugaenglichkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-audio> a skos:Concept ;
+  skos:prefLabel "Audioversionen für Lernende mit Leseschwierigkeiten"@de ;
+  skos:prefLabel "Audio versions for learners with reading difficulties"@en ;
+  skos:notation "zugaenglichkeit-audio" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zugaenglichkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-mehrsprachig> a skos:Concept ;
+  skos:prefLabel "Mehrsprachige Materialien"@de ;
+  skos:prefLabel "Multilingual materials"@en ;
+  skos:notation "zugaenglichkeit-mehrsprachig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zugaenglichkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zugaenglichkeit-barrierefrei> a skos:Concept ;
+  skos:prefLabel "Barrierefreie Materialien (auch digital)"@de ;
+  skos:prefLabel "Accessible materials (including digital)"@en ;
+  skos:notation "zugaenglichkeit-barrierefrei" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zugaenglichkeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-methoden> a skos:Concept ;
+  skos:prefLabel "Methoden und Lernwege"@de ;
+  skos:prefLabel "Methods and learning paths"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-struktur-lehrersteuerung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aktivitaetsgrad>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodik-lernprozess>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-struktur-lehrersteuerung> a skos:Concept ;
+  skos:prefLabel "Grad der Strukturierung und Lehrersteuerung"@de ;
+  skos:prefLabel "Degree of structure and teacher direction"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-stark>, <https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-teilweise>, <https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-offen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-selbst> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-stark> a skos:Concept ;
+  skos:prefLabel "Stark strukturierte, lehrerzentrierte Methoden (z. B. Frontalunterricht)"@de ;
+  skos:prefLabel "Highly structured, teacher-centered methods (e.g. whole-class teaching)"@en ;
+  skos:notation "struktur-lehrersteuerung-stark" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-struktur-lehrersteuerung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-teilweise> a skos:Concept ;
+  skos:prefLabel "Teilweise strukturierte Methoden (gelenktes Unterrichtsgespräch, Stationenlernen)"@de ;
+  skos:prefLabel "Partly structured methods (guided class discussion, learning stations)"@en ;
+  skos:notation "struktur-lehrersteuerung-teilweise" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-struktur-lehrersteuerung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-offen> a skos:Concept ;
+  skos:prefLabel "Offene, schülerzentrierte Methoden (Projektarbeit, Werkstattunterricht)"@de ;
+  skos:prefLabel "Open, student-centered methods (project work, workshop teaching)"@en ;
+  skos:notation "struktur-lehrersteuerung-offen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-struktur-lehrersteuerung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/struktur-lehrersteuerung-selbst> a skos:Concept ;
+  skos:prefLabel "Selbstorganisiertes Lernen (Wochenplan, Lernjobs)"@de ;
+  skos:prefLabel "Self-organized learning (weekly plan, learning jobs)"@en ;
+  skos:notation "struktur-lehrersteuerung-selbst" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-struktur-lehrersteuerung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aktivitaetsgrad> a skos:Concept ;
+  skos:prefLabel "Aktivitätsgrad der Lernenden"@de ;
+  skos:prefLabel "Level of learner activity"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-rezeptiv>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-teilaktiv>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-aktiv>, <https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-produktiv> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-rezeptiv> a skos:Concept ;
+  skos:prefLabel "Rezeptive Methoden (Vortrag, Zuhören)"@de ;
+  skos:prefLabel "Receptive methods (lecture, listening)"@en ;
+  skos:notation "aktivitaetsgrad-rezeptiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aktivitaetsgrad> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-teilaktiv> a skos:Concept ;
+  skos:prefLabel "Teilaktive Methoden (Unterrichtsgespräch)"@de ;
+  skos:prefLabel "Partly active methods (class discussion)"@en ;
+  skos:notation "aktivitaetsgrad-teilaktiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aktivitaetsgrad> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-aktiv> a skos:Concept ;
+  skos:prefLabel "Aktive Methoden (Experimente, Rollenspiele)"@de ;
+  skos:prefLabel "Active methods (experiments, role plays)"@en ;
+  skos:notation "aktivitaetsgrad-aktiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aktivitaetsgrad> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/aktivitaetsgrad-produktiv> a skos:Concept ;
+  skos:prefLabel "Produktive Methoden (eigene Präsentationen, Portfolios)"@de ;
+  skos:prefLabel "Productive methods (learners' own presentations, portfolios)"@en ;
+  skos:notation "aktivitaetsgrad-produktiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-aktivitaetsgrad> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodik-lernprozess> a skos:Concept ;
+  skos:prefLabel "Methodik & Lernprozessgestaltung"@de ;
+  skos:prefLabel "Methodology & design of the learning process"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-kooperativ>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-handlungsorientiert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-digital>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-fachspezifisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-kooperativ> a skos:Concept ;
+  skos:prefLabel "Kooperative Lernformen (Think-Pair-Share, Gruppenpuzzle)"@de ;
+  skos:prefLabel "Cooperative forms of learning (think-pair-share, jigsaw)"@en ;
+  skos:notation "methodik-lernprozess-kooperativ" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodik-lernprozess> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-handlungsorientiert> a skos:Concept ;
+  skos:prefLabel "Handlungsorientierte Methoden (Planspiele, Fallstudien)"@de ;
+  skos:prefLabel "Action-oriented methods (simulation games, case studies)"@en ;
+  skos:notation "methodik-lernprozess-handlungsorientiert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodik-lernprozess> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-digital> a skos:Concept ;
+  skos:prefLabel "Digitale Methoden (Webquests, Online-Kollaboration)"@de ;
+  skos:prefLabel "Digital methods (webquests, online collaboration)"@en ;
+  skos:notation "methodik-lernprozess-digital" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodik-lernprozess> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodik-lernprozess-fachspezifisch> a skos:Concept ;
+  skos:prefLabel "Fachspezifische Methoden (Textanalyse, Experimente, Feldstudien)"@de ;
+  skos:prefLabel "Subject-specific methods (text analysis, experiments, field studies)"@en ;
+  skos:notation "methodik-lernprozess-fachspezifisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodik-lernprozess> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> a skos:Concept ;
+  skos:prefLabel "Typische methodische Varianten"@de ;
+  skos:prefLabel "Typical methodological variants"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-direkt>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-entdeckend>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-problembasiert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-projektbasiert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-simulationsbasiert> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-methoden> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-direkt> a skos:Concept ;
+  skos:prefLabel "Direkte Instruktion"@de ;
+  skos:prefLabel "Direct instruction"@en ;
+  skos:notation "methodische-varianten-direkt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-entdeckend> a skos:Concept ;
+  skos:prefLabel "Entdeckendes Lernen"@de ;
+  skos:prefLabel "Discovery learning"@en ;
+  skos:notation "methodische-varianten-entdeckend" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-problembasiert> a skos:Concept ;
+  skos:prefLabel "Problembasiertes Lernen"@de ;
+  skos:prefLabel "Problem-based learning"@en ;
+  skos:notation "methodische-varianten-problembasiert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-projektbasiert> a skos:Concept ;
+  skos:prefLabel "Projektbasiertes Lernen"@de ;
+  skos:prefLabel "Project-based learning"@en ;
+  skos:notation "methodische-varianten-projektbasiert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/methodische-varianten-simulationsbasiert> a skos:Concept ;
+  skos:prefLabel "Simulationsbasiertes Lernen"@de ;
+  skos:prefLabel "Simulation-based learning"@en ;
+  skos:notation "methodische-varianten-simulationsbasiert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-methodische-varianten> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-sozialformen> a skos:Concept ;
+  skos:prefLabel "Sozialformen"@de ;
+  skos:prefLabel "Grouping formats"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> a skos:Concept ;
+  skos:prefLabel "Sozialform"@de ;
+  skos:prefLabel "Grouping format"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-einzel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-partner>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-gruppe>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-misch>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-plenum> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-sozialformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-einzel> a skos:Concept ;
+  skos:prefLabel "Einzelarbeit/Stillarbeit"@de ;
+  skos:prefLabel "Individual work/silent work"@en ;
+  skos:notation "sozialform-einzel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-partner> a skos:Concept ;
+  skos:prefLabel "Partnerarbeit"@de ;
+  skos:prefLabel "Pair work"@en ;
+  skos:notation "sozialform-partner" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-gruppe> a skos:Concept ;
+  skos:prefLabel "Gruppenarbeit (unterschiedliche Gruppengrößen)"@de ;
+  skos:prefLabel "Group work (different group sizes)"@en ;
+  skos:notation "sozialform-gruppe" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-misch> a skos:Concept ;
+  skos:prefLabel "Mischformen"@de ;
+  skos:prefLabel "Mixed forms"@en ;
+  skos:notation "sozialform-misch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sozialform-plenum> a skos:Concept ;
+  skos:prefLabel "Plenum/Frontalunterricht"@de ;
+  skos:prefLabel "Whole class/teacher-led instruction"@en ;
+  skos:notation "sozialform-plenum" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sozialform> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernzeit> a skos:Concept ;
+  skos:prefLabel "Lernzeit und Lerntempo"@de ;
+  skos:prefLabel "Learning time and pace"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zeitstrukturen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bearbeitungszeit>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernrhythmus> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zeitstrukturen> a skos:Concept ;
+  skos:prefLabel "Zeitstrukturen"@de ;
+  skos:prefLabel "Time structures"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-flexibel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-verlaengert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-kurz>, <https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-projekt> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernzeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-flexibel> a skos:Concept ;
+  skos:prefLabel "flexible Lernzeiten (z. B. Gleitzeitmodelle, variable Anfangszeiten, offene Lernphasen)"@de ;
+  skos:prefLabel "flexible learning times (e.g. flextime models, variable start times, open learning phases)"@en ;
+  skos:notation "zeitstrukturen-flexibel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zeitstrukturen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-verlaengert> a skos:Concept ;
+  skos:prefLabel "Verlängerte Unterrichtszeiten (z. B. Blockunterricht, Doppelstunden)"@de ;
+  skos:prefLabel "Extended lesson times (e.g. block teaching, double periods)"@en ;
+  skos:notation "zeitstrukturen-verlaengert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zeitstrukturen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-kurz> a skos:Concept ;
+  skos:prefLabel "kurze, fokussierte Lernblöcke (z. B. 20–30-Minuten-Takte mit klaren Pausen)"@de ;
+  skos:prefLabel "short, focused learning blocks (e.g. 20–30-minute intervals with clear breaks)"@en ;
+  skos:notation "zeitstrukturen-kurz" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zeitstrukturen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/zeitstrukturen-projekt> a skos:Concept ;
+  skos:prefLabel "Projektphasen mit selbstgesteuerten Zeitanteilen (z. B. offene Projektwochen, Werkstattarbeit)"@de ;
+  skos:prefLabel "Project phases with self-directed time (e.g. open project weeks, workshop activities)"@en ;
+  skos:notation "zeitstrukturen-projekt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-zeitstrukturen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bearbeitungszeit> a skos:Concept ;
+  skos:prefLabel "Bearbeitungszeit"@de ;
+  skos:prefLabel "Working time"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-langsam>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-beschleunigt>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-individuell>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-selbststaendig> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernzeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-langsam> a skos:Concept ;
+  skos:prefLabel "Langsameres Bearbeiten (Extra-Zeit) (z. B. Nachteilsausgleich, individuelle Fristverlängerung)"@de ;
+  skos:prefLabel "Slower pace (extra time) (e.g. accommodations for disadvantages, individual deadline extensions)"@en ;
+  skos:notation "bearbeitungszeit-langsam" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bearbeitungszeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-beschleunigt> a skos:Concept ;
+  skos:prefLabel "Beschleunigte Lernwege (Schnelleres Voranschreiten) (z. B. Enrichment- oder Akzelerationsprogramme, Überspringen von Inhalten)"@de ;
+  skos:prefLabel "Accelerated learning paths (faster progress) (e.g. enrichment or acceleration programs, skipping content)"@en ;
+  skos:notation "bearbeitungszeit-beschleunigt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bearbeitungszeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-individuell> a skos:Concept ;
+  skos:prefLabel "Individuelles Arbeitstempo (z. B. Wochenplan, Checklisten, personalisierte Deadlines)"@de ;
+  skos:prefLabel "Individual work pace (e.g. weekly plan, checklists, personalized deadlines)"@en ;
+  skos:notation "bearbeitungszeit-individuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bearbeitungszeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bearbeitungszeit-selbststaendig> a skos:Concept ;
+  skos:prefLabel "Selbstständige Zeiteinteilung (z. B. Lernverträge, selbst gesteuerte Lernintervalle, freie Einteilung von Pausen)"@de ;
+  skos:prefLabel "Independent time management (e.g. learning contracts, self-directed learning intervals, free choice of breaks)"@en ;
+  skos:notation "bearbeitungszeit-selbststaendig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bearbeitungszeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernrhythmus> a skos:Concept ;
+  skos:prefLabel "Lernrhythmus / Zeitl. Flexibilität"@de ;
+  skos:prefLabel "Learning rhythm / flexibility of time"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/lernrhythmus-wechsel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernrhythmus-biorhythmen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernrhythmus-anpassbar> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernzeit> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernrhythmus-wechsel> a skos:Concept ;
+  skos:prefLabel "Wechsel zwischen Konzentrations- und Entspannungsphasen (z. B. aktive Pausen, Bewegungsphasen, Entspannungsübungen)"@de ;
+  skos:prefLabel "Alternating phases of concentration and relaxation (e.g. active breaks, movement phases, relaxation exercises)"@en ;
+  skos:notation "lernrhythmus-wechsel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernrhythmus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernrhythmus-biorhythmen> a skos:Concept ;
+  skos:prefLabel "Berücksichtigung individueller Biorhythmen (z. B. Morgenmenschen vs. Spättypen, Lernphasen anpassen)"@de ;
+  skos:prefLabel "Consideration of individual biorhythms (e.g. morning people vs. night owls, adjusting learning phases)"@en ;
+  skos:notation "lernrhythmus-biorhythmen" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernrhythmus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernrhythmus-anpassbar> a skos:Concept ;
+  skos:prefLabel "Anpassbare Fachzeitanteile (z. B. mehr Unterrichtszeit für schwächere Fächer, flexible Schwerpunktsetzung)"@de ;
+  skos:prefLabel "Adjustable time per subject (e.g. more lesson time for weaker subjects, flexible priorities)"@en ;
+  skos:notation "lernrhythmus-anpassbar" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernrhythmus> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> a skos:Concept ;
+  skos:prefLabel "Unterstützungssysteme"@de ;
+  skos:prefLabel "Support systems"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsart>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsakteure>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsformate>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsanpassung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sprachliche-unterstuetzung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernwerkzeuge> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet> a skos:Concept ;
+  skos:prefLabel "Unterstützungsintensität"@de ;
+  skos:prefLabel "Intensity of support"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-basis>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-moderat>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-intensiv>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-temporaer>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-kontinuierlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-basis> a skos:Concept ;
+  skos:prefLabel "Basisunterstützung für alle (z. B. Scaffolding im Klassenunterricht)"@de ;
+  skos:prefLabel "Basic support for all (e.g. scaffolding in class)"@en ;
+  skos:notation "unterstuetzungsintensitaet-basis" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-moderat> a skos:Concept ;
+  skos:prefLabel "Moderate individuelle Förderung"@de ;
+  skos:prefLabel "Moderate individual support"@en ;
+  skos:notation "unterstuetzungsintensitaet-moderat" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-intensiv> a skos:Concept ;
+  skos:prefLabel "Intensive Einzelförderung (z. B. sonderpädagogische Unterstützung)"@de ;
+  skos:prefLabel "Intensive one-to-one support (e.g. special needs support)"@en ;
+  skos:notation "unterstuetzungsintensitaet-intensiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-temporaer> a skos:Concept ;
+  skos:prefLabel "Temporäre Kleingruppenförderung"@de ;
+  skos:prefLabel "Temporary small-group support"@en ;
+  skos:notation "unterstuetzungsintensitaet-temporaer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsintensitaet-kontinuierlich> a skos:Concept ;
+  skos:prefLabel "Kontinuierliche sonderpädagogische Unterstützung"@de ;
+  skos:prefLabel "Continuous special needs support"@en ;
+  skos:notation "unterstuetzungsintensitaet-kontinuierlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsintensitaet> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsart> a skos:Concept ;
+  skos:prefLabel "Art der Unterstützung"@de ;
+  skos:prefLabel "Type of support"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-fachlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-sprachlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-sozial>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-technisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-fachlich> a skos:Concept ;
+  skos:prefLabel "Fachliche Hilfestellung (Inhalt, Methodik)"@de ;
+  skos:prefLabel "Subject-related support (content, methodology)"@en ;
+  skos:notation "unterstuetzungsart-fachlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsart> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-sprachlich> a skos:Concept ;
+  skos:prefLabel "Sprachliche Förderung (Wortschatzhilfen, Sprachsensibler Fachunterricht)"@de ;
+  skos:prefLabel "Language support (vocabulary aids, language-sensitive subject teaching)"@en ;
+  skos:notation "unterstuetzungsart-sprachlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsart> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-sozial> a skos:Concept ;
+  skos:prefLabel "Sozial-emotionale Begleitung (Coaching, Gespräche)"@de ;
+  skos:prefLabel "Social-emotional support (coaching, conversations)"@en ;
+  skos:notation "unterstuetzungsart-sozial" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsart> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsart-technisch> a skos:Concept ;
+  skos:prefLabel "Technologische Hilfsmittel (Assistive Technologien, Lern-Apps)"@de ;
+  skos:prefLabel "Technological aids (assistive technologies, learning apps)"@en ;
+  skos:notation "unterstuetzungsart-technisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsart> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsakteure> a skos:Concept ;
+  skos:prefLabel "Unterstützende Akteure"@de ;
+  skos:prefLabel "People providing support"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-lehrkraft>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-sonderpaed>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-lernbegleiter>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-peer> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-lehrkraft> a skos:Concept ;
+  skos:prefLabel "Klassenlehrkraft / Fachlehrkräfte"@de ;
+  skos:prefLabel "Class teacher / subject teachers"@en ;
+  skos:notation "unterstuetzungsakteure-lehrkraft" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsakteure> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-sonderpaed> a skos:Concept ;
+  skos:prefLabel "Sonderpädagogen / Schulpsychologen"@de ;
+  skos:prefLabel "Special needs teachers / school psychologists"@en ;
+  skos:notation "unterstuetzungsakteure-sonderpaed" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsakteure> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-lernbegleiter> a skos:Concept ;
+  skos:prefLabel "Lernbegleiter / Mentoren"@de ;
+  skos:prefLabel "Learning facilitators / mentors"@en ;
+  skos:notation "unterstuetzungsakteure-lernbegleiter" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsakteure> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsakteure-peer> a skos:Concept ;
+  skos:prefLabel "Peer-Tutoring (Mitschüler als Lernhelfer)"@de ;
+  skos:prefLabel "Peer tutoring (classmates as learning helpers)"@en ;
+  skos:notation "unterstuetzungsakteure-peer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsakteure> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsformate> a skos:Concept ;
+  skos:prefLabel "Unterstützungsformate"@de ;
+  skos:prefLabel "Support formats"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-zusatzstunden>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-beratung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-online>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-nachhilfe> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-zusatzstunden> a skos:Concept ;
+  skos:prefLabel "Zusätzliche Förderstunden (inner- oder außerschulisch)"@de ;
+  skos:prefLabel "Additional support lessons (in or outside school)"@en ;
+  skos:notation "unterstuetzungsformate-zusatzstunden" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-beratung> a skos:Concept ;
+  skos:prefLabel "Individuelle Lernberatung"@de ;
+  skos:prefLabel "Individual learning guidance"@en ;
+  skos:notation "unterstuetzungsformate-beratung" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-online> a skos:Concept ;
+  skos:prefLabel "Online-Lernplattformen (z. B. Foren, Chats, Tutorials)"@de ;
+  skos:prefLabel "Online learning platforms (e.g. forums, chats, tutorials)"@en ;
+  skos:notation "unterstuetzungsformate-online" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsformate-nachhilfe> a skos:Concept ;
+  skos:prefLabel "Nachhilfegruppen oder Hausaufgabenbetreuung"@de ;
+  skos:prefLabel "Tutoring groups or homework supervision"@en ;
+  skos:notation "unterstuetzungsformate-nachhilfe" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsanpassung> a skos:Concept ;
+  skos:prefLabel "Anpassung der Unterstützung"@de ;
+  skos:prefLabel "Adjustment of support"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsanpassung-flexibel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsanpassung-schrittweise>, <https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsanpassung-kontinuierlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsanpassung-flexibel> a skos:Concept ;
+  skos:prefLabel "Flexible Intensität (punktuell vs. kontinuierlich)"@de ;
+  skos:prefLabel "Flexible intensity (occasional vs. continuous)"@en ;
+  skos:notation "unterstuetzungsanpassung-flexibel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsanpassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsanpassung-schrittweise> a skos:Concept ;
+  skos:prefLabel "Schrittweise Reduktion der Hilfestellung (Förderung der Autonomie)"@de ;
+  skos:prefLabel "Gradual reduction of support (promoting autonomy)"@en ;
+  skos:notation "unterstuetzungsanpassung-schrittweise" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsanpassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/unterstuetzungsanpassung-kontinuierlich> a skos:Concept ;
+  skos:prefLabel "Kontinuierliche Evaluation (regelmäßige Lernstandsdiagnosen)"@de ;
+  skos:prefLabel "Continuous evaluation (regular assessment of learning progress)"@en ;
+  skos:notation "unterstuetzungsanpassung-kontinuierlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-unterstuetzungsanpassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sprachliche-unterstuetzung> a skos:Concept ;
+  skos:prefLabel "Sprachliche Unterstützung"@de ;
+  skos:prefLabel "Language support"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-wortschatz>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-fachunterricht>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-zusatz>, <https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-mehrsprachig> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-wortschatz> a skos:Concept ;
+  skos:prefLabel "Bereitstellung von Wortschatzlisten und Formulierungshilfen"@de ;
+  skos:prefLabel "Providing vocabulary lists and phrasing aids"@en ;
+  skos:notation "sprachliche-unterstuetzung-wortschatz" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sprachliche-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-fachunterricht> a skos:Concept ;
+  skos:prefLabel "Sprachsensibler Fachunterricht"@de ;
+  skos:prefLabel "Language-sensitive subject teaching"@en ;
+  skos:notation "sprachliche-unterstuetzung-fachunterricht" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sprachliche-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-zusatz> a skos:Concept ;
+  skos:prefLabel "Zusätzlicher Sprachförderunterricht"@de ;
+  skos:prefLabel "Additional language support lessons"@en ;
+  skos:notation "sprachliche-unterstuetzung-zusatz" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sprachliche-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/sprachliche-unterstuetzung-mehrsprachig> a skos:Concept ;
+  skos:prefLabel "Mehrsprachige Unterrichtsmaterialien"@de ;
+  skos:prefLabel "Multilingual teaching materials"@en ;
+  skos:notation "sprachliche-unterstuetzung-mehrsprachig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-sprachliche-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernwerkzeuge> a skos:Concept ;
+  skos:prefLabel "Lernwerkzeuge"@de ;
+  skos:prefLabel "Learning tools"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/lernwerkzeuge-digital>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernwerkzeuge-assistiv>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernwerkzeuge-lernwerkstaetten> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-unterstuetzung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernwerkzeuge-digital> a skos:Concept ;
+  skos:prefLabel "Digitale Lernplattformen"@de ;
+  skos:prefLabel "Digital learning platforms"@en ;
+  skos:notation "lernwerkzeuge-digital" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernwerkzeuge> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernwerkzeuge-assistiv> a skos:Concept ;
+  skos:prefLabel "Assistive Technologien (Screenreader, Tablets mit Hilfsapps)"@de ;
+  skos:prefLabel "Assistive technologies (screen readers, tablets with support apps)"@en ;
+  skos:notation "lernwerkzeuge-assistiv" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernwerkzeuge> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernwerkzeuge-lernwerkstaetten> a skos:Concept ;
+  skos:prefLabel "Lernwerkstätten / außerschulische Lernorte"@de ;
+  skos:prefLabel "Learning workshops / out-of-school places of learning"@en ;
+  skos:notation "lernwerkzeuge-lernwerkstaetten" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernwerkzeuge> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> a skos:Concept ;
+  skos:prefLabel "Feedback, Leistungserfassung und Bewertung"@de ;
+  skos:prefLabel "Feedback, assessment and grading"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackformen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackfrequenz>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-leistungserfassung>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungskriterien>, <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackformen> a skos:Concept ;
+  skos:prefLabel "Feedbackformen"@de ;
+  skos:prefLabel "Forms of feedback"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-muendlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-schriftlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-selbst>, <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-peer> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-muendlich> a skos:Concept ;
+  skos:prefLabel "Mündliches Feedback im Unterricht (direkt, spontan)"@de ;
+  skos:prefLabel "Oral feedback in class (direct, spontaneous)"@en ;
+  skos:notation "feedbackformen-muendlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-schriftlich> a skos:Concept ;
+  skos:prefLabel "Schriftliche Rückmeldungen (Korrekturen, Kommentare)"@de ;
+  skos:prefLabel "Written feedback (corrections, comments)"@en ;
+  skos:notation "feedbackformen-schriftlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-selbst> a skos:Concept ;
+  skos:prefLabel "Selbstevaluation durch Lernende (Checklisten, Lerntagebuch)"@de ;
+  skos:prefLabel "Self-evaluation by learners (checklists, learning journal)"@en ;
+  skos:notation "feedbackformen-selbst" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackformen-peer> a skos:Concept ;
+  skos:prefLabel "Peer-Feedback (gegenseitige Rückmeldung)"@de ;
+  skos:prefLabel "Peer feedback (mutual feedback)"@en ;
+  skos:notation "feedbackformen-peer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackfrequenz> a skos:Concept ;
+  skos:prefLabel "Feedbackfrequenz und -intensität"@de ;
+  skos:prefLabel "Frequency and intensity of feedback"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-haeufig>, <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-standard>, <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-gering>, <https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-individuell> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-haeufig> a skos:Concept ;
+  skos:prefLabel "Häufiges, formatives Feedback"@de ;
+  skos:prefLabel "Frequent, formative feedback"@en ;
+  skos:notation "feedbackfrequenz-haeufig" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackfrequenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-standard> a skos:Concept ;
+  skos:prefLabel "Standardbewertung"@de ;
+  skos:prefLabel "Standard assessment"@en ;
+  skos:notation "feedbackfrequenz-standard" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackfrequenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-gering> a skos:Concept ;
+  skos:prefLabel "Geringe Frequenz (selten, aber ggf. ausführlich)"@de ;
+  skos:prefLabel "Low frequency (rare, but detailed if needed)"@en ;
+  skos:notation "feedbackfrequenz-gering" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackfrequenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/feedbackfrequenz-individuell> a skos:Concept ;
+  skos:prefLabel "Individuell angepasste Intensität (je nach Bedarf)"@de ;
+  skos:prefLabel "Individually adapted intensity (as needed)"@en ;
+  skos:notation "feedbackfrequenz-individuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-feedbackfrequenz> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-leistungserfassung> a skos:Concept ;
+  skos:prefLabel "Leistungserfassung"@de ;
+  skos:prefLabel "Recording of achievement"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-kontinuierlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-digital>, <https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-kombination>, <https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-ueberfachlich> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-kontinuierlich> a skos:Concept ;
+  skos:prefLabel "Kontinuierliche Beobachtung und Dokumentation"@de ;
+  skos:prefLabel "Continuous observation and documentation"@en ;
+  skos:notation "leistungserfassung-kontinuierlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-leistungserfassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-digital> a skos:Concept ;
+  skos:prefLabel "Einsatz digitaler Bewertungstools (Online-Tests, E-Portfolios)"@de ;
+  skos:prefLabel "Use of digital assessment tools (online tests, e-portfolios)"@en ;
+  skos:notation "leistungserfassung-digital" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-leistungserfassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-kombination> a skos:Concept ;
+  skos:prefLabel "Kombination verschiedener Leistungsnachweise (mündlich, schriftlich, praktisch)"@de ;
+  skos:prefLabel "Combination of different forms of assessment (oral, written, practical)"@en ;
+  skos:notation "leistungserfassung-kombination" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-leistungserfassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/leistungserfassung-ueberfachlich> a skos:Concept ;
+  skos:prefLabel "Berücksichtigung überfachlicher Kompetenzen (Teamwork, Selbstorganisation)"@de ;
+  skos:prefLabel "Consideration of cross-curricular skills (teamwork, self-organization)"@en ;
+  skos:notation "leistungserfassung-ueberfachlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-leistungserfassung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen> a skos:Concept ;
+  skos:prefLabel "Bewertungsformen"@de ;
+  skos:prefLabel "Forms of grading"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-noten>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-punkte>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-verbal>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-kompetenzraster>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-selbst-peer> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-noten> a skos:Concept ;
+  skos:prefLabel "Notenvergabe"@de ;
+  skos:prefLabel "Awarding grades"@en ;
+  skos:notation "bewertungsformen-noten" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-punkte> a skos:Concept ;
+  skos:prefLabel "Punktesysteme"@de ;
+  skos:prefLabel "Point systems"@en ;
+  skos:notation "bewertungsformen-punkte" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-verbal> a skos:Concept ;
+  skos:prefLabel "Verbale Beurteilungen / Entwicklungsberichte"@de ;
+  skos:prefLabel "Verbal assessments / progress reports"@en ;
+  skos:notation "bewertungsformen-verbal" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-kompetenzraster> a skos:Concept ;
+  skos:prefLabel "Kompetenzraster"@de ;
+  skos:prefLabel "Competency grid"@en ;
+  skos:notation "bewertungsformen-kompetenzraster" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungsformen-selbst-peer> a skos:Concept ;
+  skos:prefLabel "Selbst- und Peer-Bewertungen (Mischformen)"@de ;
+  skos:prefLabel "Self- and peer assessment (mixed forms)"@en ;
+  skos:notation "bewertungsformen-selbst-peer" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungsformen> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungskriterien> a skos:Concept ;
+  skos:prefLabel "Bewertungskriterien"@de ;
+  skos:prefLabel "Assessment criteria"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungskriterien-transparent>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungskriterien-kompetenzorientiert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungskriterien-individuell> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungskriterien-transparent> a skos:Concept ;
+  skos:prefLabel "Transparente und einheitliche Bewertungsmaßstäbe"@de ;
+  skos:prefLabel "Transparent and uniform assessment standards"@en ;
+  skos:notation "bewertungskriterien-transparent" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungskriterien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungskriterien-kompetenzorientiert> a skos:Concept ;
+  skos:prefLabel "Kompetenzorientierte Beurteilung"@de ;
+  skos:prefLabel "Competency-based assessment"@en ;
+  skos:notation "bewertungskriterien-kompetenzorientiert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungskriterien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bewertungskriterien-individuell> a skos:Concept ;
+  skos:prefLabel "Individuelle Lernfortschritte (differenzierte Maßstäbe)"@de ;
+  skos:prefLabel "Individual learning progress (differentiated standards)"@en ;
+  skos:notation "bewertungskriterien-individuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-bewertungskriterien> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> a skos:Concept ;
+  skos:prefLabel "Prüfungsformate"@de ;
+  skos:prefLabel "Assessment formats"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-klausuren>, <https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-mc>, <https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-hausarbeiten>, <https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-muendlich>, <https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-praktisch>, <https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-portfolios> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-feedback> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-klausuren> a skos:Concept ;
+  skos:prefLabel "Klausuren mit offenen Fragen"@de ;
+  skos:prefLabel "Written exams with open questions"@en ;
+  skos:notation "pruefungsformate-klausuren" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-mc> a skos:Concept ;
+  skos:prefLabel "Multiple-Choice-Tests"@de ;
+  skos:prefLabel "Multiple-choice tests"@en ;
+  skos:notation "pruefungsformate-mc" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-hausarbeiten> a skos:Concept ;
+  skos:prefLabel "Hausarbeiten / Projektarbeiten"@de ;
+  skos:prefLabel "Term papers / project work"@en ;
+  skos:notation "pruefungsformate-hausarbeiten" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-muendlich> a skos:Concept ;
+  skos:prefLabel "Mündliche Prüfungen / Referate"@de ;
+  skos:prefLabel "Oral exams / presentations"@en ;
+  skos:notation "pruefungsformate-muendlich" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-praktisch> a skos:Concept ;
+  skos:prefLabel "Praktische Leistungsnachweise (Experimente, Aufführungen)"@de ;
+  skos:prefLabel "Practical assessments (experiments, performances)"@en ;
+  skos:notation "pruefungsformate-praktisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/pruefungsformate-portfolios> a skos:Concept ;
+  skos:prefLabel "Portfolios (Langzeitnachweise)"@de ;
+  skos:prefLabel "Portfolios (long-term evidence)"@en ;
+  skos:notation "pruefungsformate-portfolios" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-pruefungsformate> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernumgebung> a skos:Concept ;
+  skos:prefLabel "Lernumgebung"@de ;
+  skos:prefLabel "Learning environment"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/hilfe/> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> a skos:Concept ;
+  skos:prefLabel "Lernumgebung"@de ;
+  skos:prefLabel "Learning environment"@en ;
+  skos:narrower <https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-differenziert>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-flexibel>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-medienvielfalt>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-akustisch-visuell>, <https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-ausserschulisch> ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/bereich-lernumgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-differenziert> a skos:Concept ;
+  skos:prefLabel "Differenzierte Lernorte (z. B. Fachräume, Lerninsel, Bibliothek)"@de ;
+  skos:prefLabel "Differentiated learning spaces (e.g. subject rooms, learning island, library)"@en ;
+  skos:notation "lernumgebung-differenziert" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-flexibel> a skos:Concept ;
+  skos:prefLabel "Flexible Raumgestaltung (variable Sitzordnung, Gruppeninseln)"@de ;
+  skos:prefLabel "Flexible room layout (variable seating, group tables)"@en ;
+  skos:notation "lernumgebung-flexibel" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-medienvielfalt> a skos:Concept ;
+  skos:prefLabel "Medien- und Materialvielfalt (Computer, Tablets, Bastelmaterial)"@de ;
+  skos:prefLabel "Variety of media and materials (computers, tablets, craft materials)"@en ;
+  skos:notation "lernumgebung-medienvielfalt" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-akustisch-visuell> a skos:Concept ;
+  skos:prefLabel "Akustische und visuelle Rahmenbedingungen (ruhige Ecken, gute Beleuchtung)"@de ;
+  skos:prefLabel "Acoustic and visual conditions (quiet corners, good lighting)"@en ;
+  skos:notation "lernumgebung-akustisch-visuell" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
+
+<https://w3id.org/szenariobaukasten/vocab/hilfe/lernumgebung-ausserschulisch> a skos:Concept ;
+  skos:prefLabel "Anreicherung mit außerschulischen Lernorten (Museen, Betriebe, Lernwerkstätten)"@de ;
+  skos:prefLabel "Enrichment with out-of-school places of learning (museums, companies, learning workshops)"@en ;
+  skos:notation "lernumgebung-ausserschulisch" ;
+  skos:broader <https://w3id.org/szenariobaukasten/vocab/hilfe/kategorie-lernumgebung> ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/hilfe/> .
