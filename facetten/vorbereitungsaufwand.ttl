@@ -1,0 +1,41 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> a skos:ConceptScheme ;
+  dct:title "Vorbereitungsaufwand einer Hilfe"@de ;
+  dct:title "Preparation effort of a support measure"@en ;
+  dct:description "Wie viel Vorbereitung eine Hilfe der Binnendifferenzierung braucht."@de ;
+  dct:description "How much preparation a differentiation measure needs."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/sofort>, <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/kurz>, <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/mittel> .
+
+<https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/sofort> a skos:Concept ;
+  skos:prefLabel "Ohne Vorbereitung"@de ;
+  skos:prefLabel "No preparation"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> ;
+  skos:definition "Keine Vorbereitung nötig."@de ;
+  skos:definition "No preparation needed."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/kurz> a skos:Concept ;
+  skos:prefLabel "Kurze Vorbereitung"@de ;
+  skos:prefLabel "Short preparation"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> ;
+  skos:definition "Etwa fünf bis zehn Minuten Vorbereitung."@de ;
+  skos:definition "About five to ten minutes of preparation."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/mittel> a skos:Concept ;
+  skos:prefLabel "Längere Vorbereitung"@de ;
+  skos:prefLabel "Longer preparation"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/vorbereitungsaufwand/> ;
+  skos:definition "Mehr als 15 Minuten Vorbereitung."@de ;
+  skos:definition "More than 15 minutes of preparation."@en .

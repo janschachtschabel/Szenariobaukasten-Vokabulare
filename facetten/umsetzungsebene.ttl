@@ -1,0 +1,41 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> a skos:ConceptScheme ;
+  dct:title "Umsetzungsebene einer Hilfe"@de ;
+  dct:title "Implementation level of a support measure"@en ;
+  dct:description "Auf welcher Ebene eine Hilfe der Binnendifferenzierung umgesetzt wird."@de ;
+  dct:description "The level at which a differentiation measure is implemented."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/unterricht-sofort>, <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/material-planung>, <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/organisation-system> .
+
+<https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/unterricht-sofort> a skos:Concept ;
+  skos:prefLabel "Sofort im Unterricht"@de ;
+  skos:prefLabel "Immediately in class"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> ;
+  skos:definition "Lässt sich in der laufenden Stunde umsetzen."@de ;
+  skos:definition "Can be implemented in the lesson as it runs."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/material-planung> a skos:Concept ;
+  skos:prefLabel "In der Materialplanung"@de ;
+  skos:prefLabel "In material planning"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> ;
+  skos:definition "Braucht vor der Stunde vorbereitetes oder angepasstes Material."@de ;
+  skos:definition "Needs material that is prepared or adapted before the lesson."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/organisation-system> a skos:Concept ;
+  skos:prefLabel "Schulorganisation"@de ;
+  skos:prefLabel "School organisation"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/umsetzungsebene/> ;
+  skos:definition "Braucht Absprachen oder Mittel über die einzelne Stunde hinaus."@de ;
+  skos:definition "Needs agreements or resources beyond the single lesson."@en .

@@ -1,0 +1,41 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> a skos:ConceptScheme ;
+  dct:title "Bezug des Forschungsbefunds"@de ;
+  dct:title "Scope of the research finding"@en ;
+  dct:description "Worauf sich ein Forschungsbefund bezieht, der bei einer Methode angegeben ist."@de ;
+  dct:description "What a research finding stated for a method refers to."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/evidenzbezug/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/methode>, <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/prinzip>, <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/programm> .
+
+<https://w3id.org/szenariobaukasten/vocab/evidenzbezug/methode> a skos:Concept ;
+  skos:prefLabel "Befund zur Methode"@de ;
+  skos:prefLabel "Finding on the method"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> ;
+  skos:definition "Untersucht wurde die Methode selbst."@de ;
+  skos:definition "The method itself was studied."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/evidenzbezug/prinzip> a skos:Concept ;
+  skos:prefLabel "Befund zum Wirkprinzip"@de ;
+  skos:prefLabel "Finding on the underlying principle"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> ;
+  skos:definition "Untersucht wurde das Prinzip, nach dem die Methode wirkt, nicht die Methode selbst."@de ;
+  skos:definition "The principle by which the method works was studied, not the method itself."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/evidenzbezug/programm> a skos:Concept ;
+  skos:prefLabel "Befund zu ganzen Programmen"@de ;
+  skos:prefLabel "Finding on whole programmes"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/evidenzbezug/> ;
+  skos:definition "Untersucht wurden Programme über längere Zeit, nicht die einzelne Phase."@de ;
+  skos:definition "Programmes over a longer period were studied, not the single phase."@en .

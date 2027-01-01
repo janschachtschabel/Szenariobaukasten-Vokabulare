@@ -159,7 +159,7 @@
 
 <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/zweck.erarbeitung> a skos:Concept ;
   skos:prefLabel "Erarbeitung"@de ;
-  skos:prefLabel "Elaboration"@en ;
+  skos:prefLabel "Working out new content"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/typisierung__instrument_purposes/> ;
   skos:definition "Neue Inhalte selbst erschließen, angeleitet oder entdeckend."@de ;

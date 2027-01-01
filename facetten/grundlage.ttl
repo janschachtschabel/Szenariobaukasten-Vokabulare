@@ -1,0 +1,65 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/> a skos:ConceptScheme ;
+  dct:title "Grundlage einer Regel oder Angabe"@de ;
+  dct:title "Basis of a rule or statement"@en ;
+  dct:description "Worauf sich eine Planungsregel oder eine Angabe zur Eignung stützt."@de ;
+  dct:description "What a planning rule or a statement on suitability is based on."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/grundlage/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/grundlage/E>, <https://w3id.org/szenariobaukasten/vocab/grundlage/S>, <https://w3id.org/szenariobaukasten/vocab/grundlage/A>, <https://w3id.org/szenariobaukasten/vocab/grundlage/Recht>, <https://w3id.org/szenariobaukasten/vocab/grundlage/formal>, <https://w3id.org/szenariobaukasten/vocab/grundlage/U> .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/E> a skos:Concept ;
+  skos:prefLabel "Belegt"@de ;
+  skos:prefLabel "Supported by evidence"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:definition "Durch Forschung belegt; die Quelle ist angegeben."@de ;
+  skos:definition "Supported by research; the source is given."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/S> a skos:Concept ;
+  skos:prefLabel "Gefolgert"@de ;
+  skos:prefLabel "Inferred"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:definition "Aus Forschung oder Theorie abgeleitet, aber nicht direkt untersucht."@de ;
+  skos:definition "Derived from research or theory, but not studied directly."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/A> a skos:Concept ;
+  skos:prefLabel "Gesetzt"@de ;
+  skos:prefLabel "Set by judgement"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:definition "Fachliche Festlegung ohne Beleg."@de ;
+  skos:definition "Expert decision without evidence."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/Recht> a skos:Concept ;
+  skos:prefLabel "Recht"@de ;
+  skos:prefLabel "Law"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:definition "Folgt aus einer rechtlichen Vorgabe."@de ;
+  skos:definition "Follows from a legal requirement."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/formal> a skos:Concept ;
+  skos:prefLabel "Formal"@de ;
+  skos:prefLabel "Formal"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:definition "Lässt sich an den Angaben ablesen, etwa an Zeit, Raum oder Gruppengröße."@de ;
+  skos:definition "Can be read from the given information, such as time, room or group size."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/grundlage/U> a skos:Concept ;
+  skos:prefLabel "Ungeklärt"@de ;
+  skos:prefLabel "Unresolved"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/grundlage/> ;
+  skos:definition "Die Grundlage ist noch nicht geklärt."@de ;
+  skos:definition "The basis has not been clarified yet."@en .

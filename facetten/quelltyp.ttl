@@ -1,0 +1,49 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/quelltyp/> a skos:ConceptScheme ;
+  dct:title "Art der Quelle"@de ;
+  dct:title "Type of source"@en ;
+  dct:description "Aus welcher Art von Quelle die Beschreibung einer Methode belegt ist."@de ;
+  dct:description "The type of source that supports the description of a method."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/quelltyp/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/quelltyp/fachliteratur>, <https://w3id.org/szenariobaukasten/vocab/quelltyp/institution>, <https://w3id.org/szenariobaukasten/vocab/quelltyp/oer>, <https://w3id.org/szenariobaukasten/vocab/quelltyp/wikipedia> .
+
+<https://w3id.org/szenariobaukasten/vocab/quelltyp/fachliteratur> a skos:Concept ;
+  skos:prefLabel "Fachliteratur"@de ;
+  skos:prefLabel "Academic literature"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:definition "Buch, Fachartikel oder andere wissenschaftliche Veröffentlichung."@de ;
+  skos:definition "Book, journal article or other academic publication."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/quelltyp/institution> a skos:Concept ;
+  skos:prefLabel "Institution"@de ;
+  skos:prefLabel "Institution"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:definition "Seite oder Handreichung einer Einrichtung, etwa eines Landesinstituts oder einer Hochschule."@de ;
+  skos:definition "Website or guide of an institution, such as a state education institute or a university."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/quelltyp/oer> a skos:Concept ;
+  skos:prefLabel "Offenes Bildungsmaterial"@de ;
+  skos:prefLabel "Open educational resource"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:definition "Frei nachnutzbares Bildungsmaterial, etwa aus ZUM-Unterrichten."@de ;
+  skos:definition "Openly reusable educational material, for example from ZUM-Unterrichten."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/quelltyp/wikipedia> a skos:Concept ;
+  skos:prefLabel "Wikipedia"@de ;
+  skos:prefLabel "Wikipedia"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/quelltyp/> ;
+  skos:definition "Artikel der freien Enzyklopädie Wikipedia."@de ;
+  skos:definition "Article of the free encyclopedia Wikipedia."@en .

@@ -27,7 +27,7 @@
 
 <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/erarbeitung> a skos:Concept ;
   skos:prefLabel "Erarbeitung"@de ;
-  skos:prefLabel "Elaboration"@en ;
+  skos:prefLabel "Working out new content"@en ;
   skos:inScheme <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/stundenfunktion/> ;
   skos:definition "Neuer Inhalt wird in dieser Stunde erarbeitet, auch wenn es die erste Stunde zum Thema ist."@de ;

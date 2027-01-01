@@ -55,7 +55,7 @@
   skos:definition "Zusammenhänge aufbauen, ein Konzept durcharbeiten"@de ;
   skos:definition "Building connections, working through a concept"@en ;
   skos:altLabel "Erarbeitung"@de ;
-  skos:altLabel "Elaboration"@en ;
+  skos:altLabel "Working out new content"@en ;
   skos:altLabel "Durcharbeiten"@de ;
   skos:altLabel "Working through"@en ;
   skos:closeMatch <http://w3id.org/openeduhub/vocabs/didacticPlanningTools/14> .

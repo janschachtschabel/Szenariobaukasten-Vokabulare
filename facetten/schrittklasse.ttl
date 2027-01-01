@@ -1,0 +1,57 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/schrittklasse/> a skos:ConceptScheme ;
+  dct:title "Art eines Eintrags im Ablauf"@de ;
+  dct:title "Kind of entry in the lesson sequence"@en ;
+  dct:description "Ob ein Katalogeintrag einen einzelnen Schritt füllt, mehrere Schritte umfasst oder einen Schritt nur ergänzt."@de ;
+  dct:description "Whether a catalogue entry fills a single step, spans several steps or only supplements a step."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/schrittklasse/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/schrittklasse/methode>, <https://w3id.org/szenariobaukasten/vocab/schrittklasse/grossform>, <https://w3id.org/szenariobaukasten/vocab/schrittklasse/sozialform>, <https://w3id.org/szenariobaukasten/vocab/schrittklasse/werkzeug>, <https://w3id.org/szenariobaukasten/vocab/schrittklasse/hilfe> .
+
+<https://w3id.org/szenariobaukasten/vocab/schrittklasse/methode> a skos:Concept ;
+  skos:prefLabel "Methode"@de ;
+  skos:prefLabel "Method"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:definition "Füllt einen einzelnen Schritt des Ablaufs."@de ;
+  skos:definition "Fills a single step of the lesson sequence."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/schrittklasse/grossform> a skos:Concept ;
+  skos:prefLabel "Großform"@de ;
+  skos:prefLabel "Large-scale format"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:definition "Umfasst mehrere Schritte oder eine ganze Stunde, etwa Stationenlernen oder Projekt."@de ;
+  skos:definition "Spans several steps or a whole lesson, such as learning stations or a project."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/schrittklasse/sozialform> a skos:Concept ;
+  skos:prefLabel "Sozialform"@de ;
+  skos:prefLabel "Grouping format"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:definition "Legt fest, in welcher Gruppierung gearbeitet wird, aber nicht, was die Lernenden tun."@de ;
+  skos:definition "Defines the grouping in which learners work, but not what they do."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/schrittklasse/werkzeug> a skos:Concept ;
+  skos:prefLabel "Werkzeug"@de ;
+  skos:prefLabel "Tool"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:definition "Ordnet, zeigt oder sammelt Inhalte und wird innerhalb einer Methode genutzt."@de ;
+  skos:definition "Organises, shows or collects content and is used within a method."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/schrittklasse/hilfe> a skos:Concept ;
+  skos:prefLabel "Hilfe"@de ;
+  skos:prefLabel "Aid"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/schrittklasse/> ;
+  skos:definition "Ergänzt einen Schritt als Unterstützung und füllt ihn nicht allein."@de ;
+  skos:definition "Supplements a step as support and does not fill it on its own."@en .

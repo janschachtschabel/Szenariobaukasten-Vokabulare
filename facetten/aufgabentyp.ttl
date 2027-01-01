@@ -1,0 +1,65 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> a skos:ConceptScheme ;
+  dct:title "Aufgabentyp eines Schritts"@de ;
+  dct:title "Task type of a step"@en ;
+  dct:description "Welche Art von Aufgabe ein Schritt des Ablaufs stellt und welche Aufgaben eine Methode trägt, nach Leisen (2015)."@de ;
+  dct:description "What kind of task a step of the lesson sequence sets, and which tasks a method can carry, after Leisen (2015)."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/aufgabentyp/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/konfrontation>, <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/erarbeitung>, <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/vertiefung>, <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/uebung>, <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/transfer>, <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/reflexion> .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/konfrontation> a skos:Concept ;
+  skos:prefLabel "Konfrontation"@de ;
+  skos:prefLabel "Confrontation"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:definition "Die Lernenden begegnen einer Frage, einem Problem oder einem Phänomen und machen sichtbar, was sie dazu schon denken."@de ;
+  skos:definition "Learners meet a question, a problem or a phenomenon and make visible what they already think about it."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/erarbeitung> a skos:Concept ;
+  skos:prefLabel "Erarbeitung"@de ;
+  skos:prefLabel "Working out new content"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:definition "Die Lernenden erschließen sich neue Inhalte oder ein neues Verfahren."@de ;
+  skos:definition "Learners work out new content or a new procedure."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/vertiefung> a skos:Concept ;
+  skos:prefLabel "Vertiefung"@de ;
+  skos:prefLabel "Deepening"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:definition "Die Lernenden verknüpfen das Erarbeitete mit anderem Wissen, vergleichen es und klären Zusammenhänge."@de ;
+  skos:definition "Learners connect what they have worked out with other knowledge, compare it and clarify relationships."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/uebung> a skos:Concept ;
+  skos:prefLabel "Übung"@de ;
+  skos:prefLabel "Practice"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:definition "Die Lernenden wiederholen und festigen Gelerntes, bis sie es sicher abrufen oder ausführen."@de ;
+  skos:definition "Learners repeat and consolidate what they have learned until they can recall or perform it reliably."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/transfer> a skos:Concept ;
+  skos:prefLabel "Transfer"@de ;
+  skos:prefLabel "Transfer"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:definition "Die Lernenden wenden Gelerntes in einer neuen Situation an."@de ;
+  skos:definition "Learners apply what they have learned in a new situation."@en .
+
+<https://w3id.org/szenariobaukasten/vocab/aufgabentyp/reflexion> a skos:Concept ;
+  skos:prefLabel "Reflexion"@de ;
+  skos:prefLabel "Reflection"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/aufgabentyp/> ;
+  skos:definition "Die Lernenden schauen auf ihren Lernweg, ihr Ergebnis oder ihr Verständnis zurück."@de ;
+  skos:definition "Learners look back on their learning path, their result or their understanding."@en .

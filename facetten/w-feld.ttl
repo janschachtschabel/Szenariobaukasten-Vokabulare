@@ -1,0 +1,89 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sbk: <https://w3id.org/szenariobaukasten/ns#> .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/> a skos:ConceptScheme ;
+  dct:title "W-Fragen der Planung"@de ;
+  dct:title "Questions of lesson planning"@en ;
+  dct:description "Die neun Fragen, nach denen die Merkmale von Stunde und Methode geordnet sind."@de ;
+  dct:description "The nine questions by which the characteristics of lesson and method are ordered."@en ;
+  dct:creator "Jan Schachtschabel" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/w-feld/" ;
+  owl:versionInfo "4.1.0" ;
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/w-feld/lernziele>, <https://w3id.org/szenariobaukasten/vocab/w-feld/lerninhalte>, <https://w3id.org/szenariobaukasten/vocab/w-feld/lernende>, <https://w3id.org/szenariobaukasten/vocab/w-feld/lernbegleitung>, <https://w3id.org/szenariobaukasten/vocab/w-feld/lernumgebung>, <https://w3id.org/szenariobaukasten/vocab/w-feld/zeit>, <https://w3id.org/szenariobaukasten/vocab/w-feld/methode>, <https://w3id.org/szenariobaukasten/vocab/w-feld/medien>, <https://w3id.org/szenariobaukasten/vocab/w-feld/ueberpruefung> .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/lernziele> a skos:Concept ;
+  skos:prefLabel "Lernziele"@de ;
+  skos:prefLabel "Learning objectives"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Wozu wird gelernt?"@de ;
+  skos:definition "What is the purpose of learning?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/lerninhalte> a skos:Concept ;
+  skos:prefLabel "Lerninhalte"@de ;
+  skos:prefLabel "Learning content"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Was wird gelernt?"@de ;
+  skos:definition "What is learned?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/lernende> a skos:Concept ;
+  skos:prefLabel "Lernende"@de ;
+  skos:prefLabel "Learners"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Wer lernt?"@de ;
+  skos:definition "Who is learning?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/lernbegleitung> a skos:Concept ;
+  skos:prefLabel "Lernbegleitung"@de ;
+  skos:prefLabel "Learning support"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Mit wem, von wem?"@de ;
+  skos:definition "With whom, and guided by whom?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/lernumgebung> a skos:Concept ;
+  skos:prefLabel "Lernumgebung"@de ;
+  skos:prefLabel "Learning environment"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Wo wird gelernt?"@de ;
+  skos:definition "Where does learning take place?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/zeit> a skos:Concept ;
+  skos:prefLabel "Zeit"@de ;
+  skos:prefLabel "Time"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Wann und wie lange?"@de ;
+  skos:definition "When and for how long?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/methode> a skos:Concept ;
+  skos:prefLabel "Lehr- und Lernmethode"@de ;
+  skos:prefLabel "Teaching and learning method"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Wie wird gelernt?"@de ;
+  skos:definition "How is it learned?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/medien> a skos:Concept ;
+  skos:prefLabel "Medien, Materialien, Werkzeuge"@de ;
+  skos:prefLabel "Media, materials, tools"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Womit wird gelernt?"@de ;
+  skos:definition "What is used for learning?"@en .
+
+<https://w3id.org/szenariobaukasten/vocab/w-feld/ueberpruefung> a skos:Concept ;
+  skos:prefLabel "Überprüfung und Feedback"@de ;
+  skos:prefLabel "Assessment and feedback"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/w-feld/> ;
+  skos:definition "Woran zeigt sich der Lernerfolg?"@de ;
+  skos:definition "What shows that learning was successful?"@en .
