@@ -14,7 +14,17 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/bildungsstufe/" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/primar>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek1>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek2>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/berufsbildung>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/hochschule>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/erwachsenenbildung> .
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/elementar>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/primar>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek1>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/sek2>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/berufsbildung>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/hochschule>, <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/erwachsenenbildung> .
+
+<https://w3id.org/szenariobaukasten/vocab/bildungsstufe/elementar> a skos:Concept ;
+  skos:prefLabel "Elementarbereich"@de ;
+  skos:prefLabel "Early childhood education"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/> ;
+  skos:definition "Kindertageseinrichtungen (Krippe, Kindergarten, Kita) bis zum Schuleintritt"@de ;
+  skos:definition "Early childhood education and care (nursery, kindergarten, daycare) up to school entry"@en ;
+  skos:closeMatch <http://w3id.org/openeduhub/vocabs/educationalContext/elementarbereich> ;
+  sbk:rang 0 .
 
 <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/primar> a skos:Concept ;
   skos:prefLabel "Primarstufe"@de ;

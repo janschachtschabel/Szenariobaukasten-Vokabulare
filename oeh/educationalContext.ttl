@@ -19,6 +19,7 @@
     skos:altLabel "Elementarstufe"@de,
         "Pre-primary level"@en,
         "elementary school"@en ;
+    skos:closeMatch <https://w3id.org/szenariobaukasten/vocab/bildungsstufe/elementar> ;
     skos:exactMatch <http://w3id.org/kim/educationalLevel/level_0>,
         <http://w3id.org/openeduhub/vocabs/educationalContext/elementarbereich>,
         <https://w3id.org/kim/isced-2011/level0> ;

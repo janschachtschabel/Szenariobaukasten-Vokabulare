@@ -14,7 +14,13 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   owl:versionInfo "4.1.0" ;
   vann:preferredNamespaceUri "https://w3id.org/szenariobaukasten/vocab/planungsprofil/" ;
-  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/planungsprofil/schule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/berufsschule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/betrieb>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/hochschule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/erwachsenenbildung> .
+  skos:hasTopConcept <https://w3id.org/szenariobaukasten/vocab/planungsprofil/kita>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/schule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/berufsschule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/betrieb>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/hochschule>, <https://w3id.org/szenariobaukasten/vocab/planungsprofil/erwachsenenbildung> .
+
+<https://w3id.org/szenariobaukasten/vocab/planungsprofil/kita> a skos:Concept ;
+  skos:prefLabel "Kita"@de ;
+  skos:prefLabel "Early childhood education and care center"@en ;
+  skos:inScheme <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> ;
+  skos:topConceptOf <https://w3id.org/szenariobaukasten/vocab/planungsprofil/> .
 
 <https://w3id.org/szenariobaukasten/vocab/planungsprofil/schule> a skos:Concept ;
   skos:prefLabel "Schule"@de ;
